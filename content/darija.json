@@ -546,6 +546,36 @@
    "source": "youssef"
   },
   {
+   "id": "shop_tellprice",
+   "topic": "shopping",
+   "darija": "Goul liya t-taman dyal hada / hadi, afak",
+   "arabic": "قول ليا التمن ديال هادا / هادي، عافاك",
+   "arabic_reviewed": false,
+   "tr": {
+    "en": "Tell me the price of this, please",
+    "es": "Dígame el precio de esto, por favor",
+    "fr": "Dis-moi le prix de ça, s'il te plaît",
+    "pt": "Diga-me o preço disto, por favor",
+    "de": "Sagen Sie mir den Preis davon, bitte"
+   },
+   "pron": {
+    "en": "GOOL LEE-ya et-ta-MAN DYAL HAA-da / HAA-dee, AA-fak",
+    "es": "GUL LI-ya et-ta-MAN DYAL HA-da / HA-di, AA-fak",
+    "fr": "GOUL LI-ya et-ta-MAN DYAL HA-da / HA-di, AA-fak",
+    "pt": "GUL LI-ya et-ta-MAN DYAL HA-da / HA-di, AA-fak",
+    "de": "GUL LI-ja et-ta-MAN DJAL HA-da / HA-di, AA-fak"
+   },
+   "note": {
+    "en": "“hada” for a masculine thing, “hadi” for a feminine thing.",
+    "es": "“hada” para algo masculino, “hadi” para algo femenino.",
+    "fr": "« hada » pour une chose masculine, « hadi » pour une chose féminine.",
+    "pt": "“hada” para uma coisa masculina, “hadi” para uma feminina.",
+    "de": "„hada“ für männliche, „hadi“ für weibliche Dinge."
+   },
+   "reviewed": true,
+   "source": "youssef"
+  },
+  {
    "id": "shop_expensive",
    "topic": "shopping",
    "darija": "Ghali bzaf",
@@ -1531,8 +1561,8 @@
     "pt": "b-x-HAL l…?",
     "de": "b-sch-HAL l…?"
    },
-   "reviewed": false,
-   "source": "draft"
+   "reviewed": true,
+   "source": "youssef"
   },
   {
    "id": "taxi_takeme",

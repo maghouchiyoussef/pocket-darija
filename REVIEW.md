@@ -1,8 +1,7 @@
 # مراجعة الجمل (draft)
 
-باقي **1 جملة** و **4 نصائح**.
+باقي **0 جملة** و **4 نصائح**.
 
-- `taxi_howmuchto`: **Bshhal l…?** = How much to…?
 
 ## النصائح
 - `tip_righthand`: Use your right hand to eat, give and receive things.
