@@ -289,8 +289,8 @@
     "pt": "la-BAS? ki-DAIR?",
     "de": "la-BAS? ki-DAIR?"
    },
-   "reviewed": false,
-   "source": "draft"
+   "reviewed": true,
+   "source": "youssef"
   },
   {
    "id": "greet_fine",
@@ -312,8 +312,8 @@
     "pt": "la-BAS, el-ham-du-LIL-lah",
     "de": "la-BAS, el-ham-du-LIL-lah"
    },
-   "reviewed": false,
-   "source": "draft"
+   "reviewed": true,
+   "source": "youssef"
   },
   {
    "id": "greet_myname",
@@ -335,13 +335,13 @@
     "pt": "SMI-ti…",
     "de": "SMI-ti…"
    },
-   "reviewed": false,
-   "source": "draft"
+   "reviewed": true,
+   "source": "youssef"
   },
   {
    "id": "greet_yourname",
    "topic": "greetings",
-   "darija": "Shnu smitek?",
+   "darija": "Shnou smiytek?",
    "arabic": "شنو سميتك؟",
    "arabic_reviewed": false,
    "tr": {
@@ -352,14 +352,14 @@
     "de": "Wie heißt du?"
    },
    "pron": {
-    "en": "SHNOO smee-TEK?",
-    "es": "CHNU smi-TEK?",
-    "fr": "CHNOU smi-TEK?",
-    "pt": "XNU smi-TEK?",
-    "de": "SCHNU smi-TEK?"
+    "en": "SHNOO smey-TEK?",
+    "es": "CHNU smey-TEK?",
+    "fr": "CHNOU smey-TEK?",
+    "pt": "XNU smey-TEK?",
+    "de": "SCHNU smej-TEK?"
    },
-   "reviewed": false,
-   "source": "draft"
+   "reviewed": true,
+   "source": "youssef"
   },
   {
    "id": "greet_nice",
@@ -381,13 +381,13 @@
     "pt": "txa-RRAF-na",
     "de": "tscha-RRAF-na"
    },
-   "reviewed": false,
-   "source": "draft"
+   "reviewed": true,
+   "source": "youssef"
   },
   {
    "id": "greet_welcome",
    "topic": "greetings",
-   "darija": "Mrehba",
+   "darija": "Merhba",
    "arabic": "مرحبا",
    "arabic_reviewed": false,
    "tr": {
@@ -398,14 +398,14 @@
     "de": "Willkommen"
    },
    "pron": {
-    "en": "m-REH-ba",
-    "es": "m-REH-ba",
-    "fr": "m-REH-ba",
-    "pt": "m-REH-ba",
-    "de": "m-REH-ba"
+    "en": "mer-HBA",
+    "es": "mer-HBA",
+    "fr": "mer-HBA",
+    "pt": "mer-HBA",
+    "de": "mer-HBA"
    },
-   "reviewed": false,
-   "source": "draft"
+   "reviewed": true,
+   "source": "youssef"
   },
   {
    "id": "greet_morning",
@@ -427,8 +427,8 @@
     "pt": "SBAH el-KHIR",
     "de": "SBAH el-CHIR"
    },
-   "reviewed": false,
-   "source": "draft"
+   "reviewed": true,
+   "source": "youssef"
   },
   {
    "id": "greet_evening",
@@ -450,8 +450,8 @@
     "pt": "MSA el-KHIR",
     "de": "MSA el-CHIR"
    },
-   "reviewed": false,
-   "source": "draft"
+   "reviewed": true,
+   "source": "youssef"
   },
   {
    "id": "no_thanks",
@@ -634,8 +634,8 @@
     "pt": "GHA-di na-KHOD JUJ",
     "de": "RA-di na-CHOD DSCHUDSCH"
    },
-   "reviewed": false,
-   "source": "draft"
+   "reviewed": true,
+   "source": "youssef"
   },
   {
    "id": "shop_giveme",
@@ -657,8 +657,8 @@
     "pt": "A-ti-ni…",
     "de": "A-ti-ni…"
    },
-   "reviewed": false,
-   "source": "draft"
+   "reviewed": true,
+   "source": "youssef"
   },
   {
    "id": "shop_lastprice",
@@ -680,8 +680,8 @@
     "pt": "A-khir ta-MAN?",
     "de": "A-chir ta-MAN?"
    },
-   "reviewed": false,
-   "source": "draft"
+   "reviewed": true,
+   "source": "youssef"
   },
   {
    "id": "shop_looking",
@@ -703,8 +703,8 @@
     "pt": "GHIR kan-XUF",
     "de": "RIR kan-SCHUF"
    },
-   "reviewed": false,
-   "source": "draft"
+   "reviewed": true,
+   "source": "youssef"
   },
   {
    "id": "shop_this",
@@ -726,8 +726,8 @@
     "pt": "HA-di",
     "de": "HA-di"
    },
-   "reviewed": false,
-   "source": "draft"
+   "reviewed": true,
+   "source": "youssef"
   },
   {
    "id": "shop_card",
@@ -749,8 +749,8 @@
     "pt": "UAX kat-KBEL la-KART?",
     "de": "WASCH kat-KBEL la-KART?"
    },
-   "reviewed": false,
-   "source": "draft"
+   "reviewed": true,
+   "source": "youssef"
   },
   {
    "id": "price_2",
@@ -937,98 +937,6 @@
    "source": "youssef"
   },
   {
-   "id": "num_0",
-   "topic": "numbers",
-   "darija": "Sifr",
-   "arabic": "صفر",
-   "arabic_reviewed": false,
-   "tr": {
-    "en": "0 (zero)",
-    "es": "0 (cero)",
-    "fr": "0 (zéro)",
-    "pt": "0 (zero)",
-    "de": "0 (null)"
-   },
-   "pron": {
-    "en": "SEEFR",
-    "es": "SIFR",
-    "fr": "SIFR",
-    "pt": "SIFR",
-    "de": "SIFR"
-   },
-   "reviewed": false,
-   "source": "draft"
-  },
-  {
-   "id": "num_1",
-   "topic": "numbers",
-   "darija": "Wahed",
-   "arabic": "واحد",
-   "arabic_reviewed": false,
-   "tr": {
-    "en": "1 (one)",
-    "es": "1 (uno)",
-    "fr": "1 (un)",
-    "pt": "1 (um)",
-    "de": "1 (eins)"
-   },
-   "pron": {
-    "en": "WAA-hed",
-    "es": "UA-hed",
-    "fr": "OUA-hed",
-    "pt": "UA-hed",
-    "de": "WA-hed"
-   },
-   "reviewed": false,
-   "source": "draft"
-  },
-  {
-   "id": "num_2",
-   "topic": "numbers",
-   "darija": "Jouj",
-   "arabic": "جوج",
-   "arabic_reviewed": false,
-   "tr": {
-    "en": "2 (two)",
-    "es": "2 (dos)",
-    "fr": "2 (deux)",
-    "pt": "2 (dois)",
-    "de": "2 (zwei)"
-   },
-   "pron": {
-    "en": "JOOJ",
-    "es": "YUY",
-    "fr": "JOUJ",
-    "pt": "JUJ",
-    "de": "DSCHUDSCH"
-   },
-   "reviewed": false,
-   "source": "draft"
-  },
-  {
-   "id": "num_3",
-   "topic": "numbers",
-   "darija": "Tlata",
-   "arabic": "تلاتة",
-   "arabic_reviewed": false,
-   "tr": {
-    "en": "3 (three)",
-    "es": "3 (tres)",
-    "fr": "3 (trois)",
-    "pt": "3 (três)",
-    "de": "3 (drei)"
-   },
-   "pron": {
-    "en": "TLAA-ta",
-    "es": "TLA-ta",
-    "fr": "TLA-ta",
-    "pt": "TLA-ta",
-    "de": "TLA-ta"
-   },
-   "reviewed": false,
-   "source": "draft"
-  },
-  {
    "id": "num_4",
    "topic": "numbers",
    "darija": "Rb3a",
@@ -1050,98 +958,6 @@
    },
    "reviewed": true,
    "source": "youssef"
-  },
-  {
-   "id": "num_5",
-   "topic": "numbers",
-   "darija": "Khamsa",
-   "arabic": "خمسة",
-   "arabic_reviewed": false,
-   "tr": {
-    "en": "5 (five)",
-    "es": "5 (cinco)",
-    "fr": "5 (cinq)",
-    "pt": "5 (cinco)",
-    "de": "5 (fünf)"
-   },
-   "pron": {
-    "en": "KHAM-sa",
-    "es": "JAM-sa",
-    "fr": "KHAM-sa",
-    "pt": "KHAM-sa",
-    "de": "CHAM-sa"
-   },
-   "reviewed": false,
-   "source": "draft"
-  },
-  {
-   "id": "num_6",
-   "topic": "numbers",
-   "darija": "Stta",
-   "arabic": "ستة",
-   "arabic_reviewed": false,
-   "tr": {
-    "en": "6 (six)",
-    "es": "6 (seis)",
-    "fr": "6 (six)",
-    "pt": "6 (seis)",
-    "de": "6 (sechs)"
-   },
-   "pron": {
-    "en": "STTA",
-    "es": "STTA",
-    "fr": "STTA",
-    "pt": "STTA",
-    "de": "STTA"
-   },
-   "reviewed": false,
-   "source": "draft"
-  },
-  {
-   "id": "num_7",
-   "topic": "numbers",
-   "darija": "Sbaa",
-   "arabic": "سبعة",
-   "arabic_reviewed": false,
-   "tr": {
-    "en": "7 (seven)",
-    "es": "7 (siete)",
-    "fr": "7 (sept)",
-    "pt": "7 (sete)",
-    "de": "7 (sieben)"
-   },
-   "pron": {
-    "en": "SBAA",
-    "es": "SBA",
-    "fr": "SBA",
-    "pt": "SBA",
-    "de": "SBA"
-   },
-   "reviewed": false,
-   "source": "draft"
-  },
-  {
-   "id": "num_8",
-   "topic": "numbers",
-   "darija": "Tmanya",
-   "arabic": "تمنية",
-   "arabic_reviewed": false,
-   "tr": {
-    "en": "8 (eight)",
-    "es": "8 (ocho)",
-    "fr": "8 (huit)",
-    "pt": "8 (oito)",
-    "de": "8 (acht)"
-   },
-   "pron": {
-    "en": "TMAN-ya",
-    "es": "TMAN-ya",
-    "fr": "TMAN-ya",
-    "pt": "TMAN-ya",
-    "de": "TMAN-ja"
-   },
-   "reviewed": false,
-   "source": "draft"
   },
   {
    "id": "num_9",
@@ -1167,6 +983,190 @@
    "source": "youssef"
   },
   {
+   "id": "num_0",
+   "topic": "numbers",
+   "darija": "Zero",
+   "arabic": "زيرو",
+   "arabic_reviewed": false,
+   "tr": {
+    "en": "0 (zero)",
+    "es": "0 (cero)",
+    "fr": "0 (zéro)",
+    "pt": "0 (zero)",
+    "de": "0 (null)"
+   },
+   "pron": {
+    "en": "ZE-ro",
+    "es": "SE-ro",
+    "fr": "ZE-ro",
+    "pt": "ZE-ro",
+    "de": "SE-ro"
+   },
+   "reviewed": true,
+   "source": "youssef"
+  },
+  {
+   "id": "num_1",
+   "topic": "numbers",
+   "darija": "Wahed",
+   "arabic": "واحد",
+   "arabic_reviewed": false,
+   "tr": {
+    "en": "1 (one)",
+    "es": "1 (uno)",
+    "fr": "1 (un)",
+    "pt": "1 (um)",
+    "de": "1 (eins)"
+   },
+   "pron": {
+    "en": "WAA-hed",
+    "es": "UA-hed",
+    "fr": "OUA-hed",
+    "pt": "UA-hed",
+    "de": "WA-hed"
+   },
+   "reviewed": true,
+   "source": "youssef"
+  },
+  {
+   "id": "num_2",
+   "topic": "numbers",
+   "darija": "Jouj",
+   "arabic": "جوج",
+   "arabic_reviewed": false,
+   "tr": {
+    "en": "2 (two)",
+    "es": "2 (dos)",
+    "fr": "2 (deux)",
+    "pt": "2 (dois)",
+    "de": "2 (zwei)"
+   },
+   "pron": {
+    "en": "JOOJ",
+    "es": "YUY",
+    "fr": "JOUJ",
+    "pt": "JUJ",
+    "de": "DSCHUDSCH"
+   },
+   "reviewed": true,
+   "source": "youssef"
+  },
+  {
+   "id": "num_3",
+   "topic": "numbers",
+   "darija": "Tlata",
+   "arabic": "تلاتة",
+   "arabic_reviewed": false,
+   "tr": {
+    "en": "3 (three)",
+    "es": "3 (tres)",
+    "fr": "3 (trois)",
+    "pt": "3 (três)",
+    "de": "3 (drei)"
+   },
+   "pron": {
+    "en": "TLAA-ta",
+    "es": "TLA-ta",
+    "fr": "TLA-ta",
+    "pt": "TLA-ta",
+    "de": "TLA-ta"
+   },
+   "reviewed": true,
+   "source": "youssef"
+  },
+  {
+   "id": "num_5",
+   "topic": "numbers",
+   "darija": "Khamsa",
+   "arabic": "خمسة",
+   "arabic_reviewed": false,
+   "tr": {
+    "en": "5 (five)",
+    "es": "5 (cinco)",
+    "fr": "5 (cinq)",
+    "pt": "5 (cinco)",
+    "de": "5 (fünf)"
+   },
+   "pron": {
+    "en": "KHAM-sa",
+    "es": "JAM-sa",
+    "fr": "KHAM-sa",
+    "pt": "KHAM-sa",
+    "de": "CHAM-sa"
+   },
+   "reviewed": true,
+   "source": "youssef"
+  },
+  {
+   "id": "num_6",
+   "topic": "numbers",
+   "darija": "Stta",
+   "arabic": "ستة",
+   "arabic_reviewed": false,
+   "tr": {
+    "en": "6 (six)",
+    "es": "6 (seis)",
+    "fr": "6 (six)",
+    "pt": "6 (seis)",
+    "de": "6 (sechs)"
+   },
+   "pron": {
+    "en": "STTA",
+    "es": "STTA",
+    "fr": "STTA",
+    "pt": "STTA",
+    "de": "STTA"
+   },
+   "reviewed": true,
+   "source": "youssef"
+  },
+  {
+   "id": "num_7",
+   "topic": "numbers",
+   "darija": "Sbaa",
+   "arabic": "سبعة",
+   "arabic_reviewed": false,
+   "tr": {
+    "en": "7 (seven)",
+    "es": "7 (siete)",
+    "fr": "7 (sept)",
+    "pt": "7 (sete)",
+    "de": "7 (sieben)"
+   },
+   "pron": {
+    "en": "SBAA",
+    "es": "SBA",
+    "fr": "SBA",
+    "pt": "SBA",
+    "de": "SBA"
+   },
+   "reviewed": true,
+   "source": "youssef"
+  },
+  {
+   "id": "num_8",
+   "topic": "numbers",
+   "darija": "Tmanya",
+   "arabic": "تمنية",
+   "arabic_reviewed": false,
+   "tr": {
+    "en": "8 (eight)",
+    "es": "8 (ocho)",
+    "fr": "8 (huit)",
+    "pt": "8 (oito)",
+    "de": "8 (acht)"
+   },
+   "pron": {
+    "en": "TMAN-ya",
+    "es": "TMAN-ya",
+    "fr": "TMAN-ya",
+    "pt": "TMAN-ya",
+    "de": "TMAN-ja"
+   },
+   "reviewed": true,
+   "source": "youssef"
+  },
+  {
    "id": "num_10",
    "topic": "numbers",
    "darija": "Ashra",
@@ -1186,8 +1186,8 @@
     "pt": "AX-ra",
     "de": "ASCH-ra"
    },
-   "reviewed": false,
-   "source": "draft"
+   "reviewed": true,
+   "source": "youssef"
   },
   {
    "id": "num_20",
@@ -1209,8 +1209,8 @@
     "pt": "ax-RIN",
     "de": "asch-RIN"
    },
-   "reviewed": false,
-   "source": "draft"
+   "reviewed": true,
+   "source": "youssef"
   },
   {
    "id": "num_30",
@@ -1232,8 +1232,8 @@
     "pt": "tla-TIN",
     "de": "tla-TIN"
    },
-   "reviewed": false,
-   "source": "draft"
+   "reviewed": true,
+   "source": "youssef"
   },
   {
    "id": "num_40",
@@ -1255,8 +1255,8 @@
     "pt": "reb-AIN",
     "de": "reb-AIN"
    },
-   "reviewed": false,
-   "source": "draft"
+   "reviewed": true,
+   "source": "youssef"
   },
   {
    "id": "num_50",
@@ -1278,8 +1278,8 @@
     "pt": "kham-SIN",
     "de": "cham-SIN"
    },
-   "reviewed": false,
-   "source": "draft"
+   "reviewed": true,
+   "source": "youssef"
   },
   {
    "id": "num_100",
@@ -1301,8 +1301,8 @@
     "pt": "MYA",
     "de": "MJA"
    },
-   "reviewed": false,
-   "source": "draft"
+   "reviewed": true,
+   "source": "youssef"
   },
   {
    "id": "num_200",
@@ -1324,8 +1324,8 @@
     "pt": "mi-TIN",
     "de": "mi-TIN"
    },
-   "reviewed": false,
-   "source": "draft"
+   "reviewed": true,
+   "source": "youssef"
   },
   {
    "id": "num_500",
@@ -1347,8 +1347,8 @@
     "pt": "khams-MYA",
     "de": "chams-MJA"
    },
-   "reviewed": false,
-   "source": "draft"
+   "reviewed": true,
+   "source": "youssef"
   },
   {
    "id": "num_1000",
@@ -1370,8 +1370,8 @@
     "pt": "ALF",
     "de": "ALF"
    },
-   "reviewed": false,
-   "source": "draft"
+   "reviewed": true,
+   "source": "youssef"
   },
   {
    "id": "num_frank1000",
@@ -1393,8 +1393,8 @@
     "pt": "ALF FRANK",
     "de": "ALF FRANK"
    },
-   "reviewed": false,
-   "source": "draft"
+   "reviewed": true,
+   "source": "youssef"
   },
   {
    "id": "go_where",
@@ -1537,25 +1537,25 @@
   {
    "id": "taxi_takeme",
    "topic": "taxi",
-   "darija": "Ddini l…, afak",
-   "arabic": "ديني لـ…، عافاك",
+   "darija": "Ddini l-had l-blassa, afak",
+   "arabic": "ديني لهاد البلاصة، عافاك",
    "arabic_reviewed": false,
    "tr": {
-    "en": "Take me to…, please",
-    "es": "Lléveme a…, por favor",
-    "fr": "Emmène-moi à…, s'il te plaît",
-    "pt": "Leve-me a…, por favor",
-    "de": "Bringen Sie mich zu…, bitte"
+    "en": "Take me to this place, please (show the address)",
+    "es": "Lléveme a este lugar, por favor (enseñe la dirección)",
+    "fr": "Emmène-moi à cet endroit, s'il te plaît (montre l'adresse)",
+    "pt": "Leve-me a este lugar, por favor (mostre a morada)",
+    "de": "Bringen Sie mich zu diesem Ort, bitte (Adresse zeigen)"
    },
    "pron": {
-    "en": "DDEE-nee l…, AA-fak",
-    "es": "DDI-ni l…, AA-fak",
-    "fr": "DDI-ni l…, AA-fak",
-    "pt": "DDI-ni l…, AA-fak",
-    "de": "DDI-ni l…, AA-fak"
+    "en": "DDEE-nee l-HAD el-BLAS-sa, AA-fak",
+    "es": "DDI-ni l-HAD el-BLAS-sa, AA-fak",
+    "fr": "DDI-ni l-HAD el-BLAS-sa, AA-fak",
+    "pt": "DDI-ni l-HAD el-BLAS-sa, AA-fak",
+    "de": "DDI-ni l-HAD el-BLAS-sa, AA-fak"
    },
-   "reviewed": false,
-   "source": "draft"
+   "reviewed": true,
+   "source": "youssef"
   },
   {
    "id": "taxi_small",
@@ -1577,8 +1577,8 @@
     "pt": "TAK-si SGHIR",
     "de": "TAK-si SRIR"
    },
-   "reviewed": false,
-   "source": "draft"
+   "reviewed": true,
+   "source": "youssef"
   },
   {
    "id": "taxi_big",
@@ -1587,11 +1587,11 @@
    "arabic": "طاكسي كبير",
    "arabic_reviewed": false,
    "tr": {
-    "en": "Grand taxi (between towns)",
-    "es": "Taxi grande (entre ciudades)",
-    "fr": "Grand taxi (entre les villes)",
-    "pt": "Táxi grande (entre cidades)",
-    "de": "Großes Taxi (zwischen Städten)"
+    "en": "Grand taxi (to other towns, regions or far neighborhoods)",
+    "es": "Taxi grande (a otras ciudades, regiones o barrios lejanos)",
+    "fr": "Grand taxi (vers d'autres villes, régions ou quartiers éloignés)",
+    "pt": "Táxi grande (para outras cidades, regiões ou bairros distantes)",
+    "de": "Großes Taxi (in andere Städte, Regionen oder entfernte Viertel)"
    },
    "pron": {
     "en": "TAK-see KBEER",
@@ -1600,31 +1600,31 @@
     "pt": "TAK-si KBIR",
     "de": "TAK-si KBIR"
    },
-   "reviewed": false,
-   "source": "draft"
+   "reviewed": true,
+   "source": "youssef"
   },
   {
    "id": "taxi_herefine",
    "topic": "taxi",
-   "darija": "Hna mzyan",
-   "arabic": "هنا مزيان",
+   "darija": "Ghir hna, afak",
+   "arabic": "غير هنا، عافاك",
    "arabic_reviewed": false,
    "tr": {
-    "en": "Here is fine",
-    "es": "Aquí está bien",
-    "fr": "Ici, c'est bien",
-    "pt": "Aqui está bem",
-    "de": "Hier ist gut"
+    "en": "Right here, please",
+    "es": "Aquí mismo, por favor",
+    "fr": "Juste ici, s'il te plaît",
+    "pt": "Mesmo aqui, por favor",
+    "de": "Genau hier, bitte"
    },
    "pron": {
-    "en": "HNA MZEE-yan",
-    "es": "HNA MSI-yan",
-    "fr": "HNA MZI-yan",
-    "pt": "HNA MZI-yan",
-    "de": "HNA MSI-jan"
+    "en": "GHEER HNA, AA-fak",
+    "es": "GHIR HNA, AA-fak",
+    "fr": "RIR HNA, AA-fak",
+    "pt": "GHIR HNA, AA-fak",
+    "de": "RIR HNA, AA-fak"
    },
-   "reviewed": false,
-   "source": "draft"
+   "reviewed": true,
+   "source": "youssef"
   },
   {
    "id": "taxi_slowly",
@@ -1646,100 +1646,8 @@
     "pt": "bex-UI-ya, AA-fak",
     "de": "besch-WI-ja, AA-fak"
    },
-   "reviewed": false,
-   "source": "draft"
-  },
-  {
-   "id": "dir_right",
-   "topic": "directions",
-   "darija": "L-limen",
-   "arabic": "لليمن",
-   "arabic_reviewed": false,
-   "tr": {
-    "en": "To the right",
-    "es": "A la derecha",
-    "fr": "À droite",
-    "pt": "À direita",
-    "de": "Nach rechts"
-   },
-   "pron": {
-    "en": "el-LEE-men",
-    "es": "el-LI-men",
-    "fr": "el-LI-men",
-    "pt": "el-LI-men",
-    "de": "el-LI-men"
-   },
-   "reviewed": false,
-   "source": "draft"
-  },
-  {
-   "id": "dir_left",
-   "topic": "directions",
-   "darija": "L-lisser",
-   "arabic": "لليسر",
-   "arabic_reviewed": false,
-   "tr": {
-    "en": "To the left",
-    "es": "A la izquierda",
-    "fr": "À gauche",
-    "pt": "À esquerda",
-    "de": "Nach links"
-   },
-   "pron": {
-    "en": "el-LEE-ser",
-    "es": "el-LI-ser",
-    "fr": "el-LI-ser",
-    "pt": "el-LI-ser",
-    "de": "el-LI-ser"
-   },
-   "reviewed": false,
-   "source": "draft"
-  },
-  {
-   "id": "dir_straight",
-   "topic": "directions",
-   "darija": "Nishan",
-   "arabic": "نيشان",
-   "arabic_reviewed": false,
-   "tr": {
-    "en": "Straight ahead",
-    "es": "Todo recto",
-    "fr": "Tout droit",
-    "pt": "Sempre em frente",
-    "de": "Geradeaus"
-   },
-   "pron": {
-    "en": "nee-SHAAN",
-    "es": "ni-CHAN",
-    "fr": "ni-CHAN",
-    "pt": "ni-XAN",
-    "de": "ni-SCHAN"
-   },
-   "reviewed": false,
-   "source": "draft"
-  },
-  {
-   "id": "dir_near",
-   "topic": "directions",
-   "darija": "Qrib",
-   "arabic": "قريب",
-   "arabic_reviewed": false,
-   "tr": {
-    "en": "Near",
-    "es": "Cerca",
-    "fr": "Près",
-    "pt": "Perto",
-    "de": "Nah"
-   },
-   "pron": {
-    "en": "QREEB",
-    "es": "KRIB",
-    "fr": "KRIB",
-    "pt": "KRIB",
-    "de": "KRIB"
-   },
-   "reviewed": false,
-   "source": "draft"
+   "reviewed": true,
+   "source": "youssef"
   },
   {
    "id": "dir_far",
@@ -1788,6 +1696,98 @@
    "source": "youssef"
   },
   {
+   "id": "dir_right",
+   "topic": "directions",
+   "darija": "L-limen",
+   "arabic": "لليمن",
+   "arabic_reviewed": false,
+   "tr": {
+    "en": "To the right",
+    "es": "A la derecha",
+    "fr": "À droite",
+    "pt": "À direita",
+    "de": "Nach rechts"
+   },
+   "pron": {
+    "en": "el-LEE-men",
+    "es": "el-LI-men",
+    "fr": "el-LI-men",
+    "pt": "el-LI-men",
+    "de": "el-LI-men"
+   },
+   "reviewed": true,
+   "source": "youssef"
+  },
+  {
+   "id": "dir_left",
+   "topic": "directions",
+   "darija": "L-lisser",
+   "arabic": "لليسر",
+   "arabic_reviewed": false,
+   "tr": {
+    "en": "To the left",
+    "es": "A la izquierda",
+    "fr": "À gauche",
+    "pt": "À esquerda",
+    "de": "Nach links"
+   },
+   "pron": {
+    "en": "el-LEE-ser",
+    "es": "el-LI-ser",
+    "fr": "el-LI-ser",
+    "pt": "el-LI-ser",
+    "de": "el-LI-ser"
+   },
+   "reviewed": true,
+   "source": "youssef"
+  },
+  {
+   "id": "dir_straight",
+   "topic": "directions",
+   "darija": "Nishan",
+   "arabic": "نيشان",
+   "arabic_reviewed": false,
+   "tr": {
+    "en": "Straight ahead",
+    "es": "Todo recto",
+    "fr": "Tout droit",
+    "pt": "Sempre em frente",
+    "de": "Geradeaus"
+   },
+   "pron": {
+    "en": "nee-SHAAN",
+    "es": "ni-CHAN",
+    "fr": "ni-CHAN",
+    "pt": "ni-XAN",
+    "de": "ni-SCHAN"
+   },
+   "reviewed": true,
+   "source": "youssef"
+  },
+  {
+   "id": "dir_near",
+   "topic": "directions",
+   "darija": "Qrib",
+   "arabic": "قريب",
+   "arabic_reviewed": false,
+   "tr": {
+    "en": "Near",
+    "es": "Cerca",
+    "fr": "Près",
+    "pt": "Perto",
+    "de": "Nah"
+   },
+   "pron": {
+    "en": "QREEB",
+    "es": "KRIB",
+    "fr": "KRIB",
+    "pt": "KRIB",
+    "de": "KRIB"
+   },
+   "reviewed": true,
+   "source": "youssef"
+  },
+  {
    "id": "dir_lost",
    "topic": "directions",
    "darija": "Tlft",
@@ -1807,8 +1807,8 @@
     "pt": "TLEFT",
     "de": "TLEFT"
    },
-   "reviewed": false,
-   "source": "draft"
+   "reviewed": true,
+   "source": "youssef"
   },
   {
    "id": "dir_toilet",
@@ -1830,8 +1830,8 @@
     "pt": "FIN KAI-na et-tua-LIT?",
     "de": "FIN KAI-na et-twa-LIT?"
    },
-   "reviewed": false,
-   "source": "draft"
+   "reviewed": true,
+   "source": "youssef"
   },
   {
    "id": "cafe_tea",
@@ -1922,8 +1922,8 @@
     "pt": "el-MEH-nu, AA-fak",
     "de": "el-MEH-nu, AA-fak"
    },
-   "reviewed": false,
-   "source": "draft"
+   "reviewed": true,
+   "source": "youssef"
   },
   {
    "id": "food_nosugar",
@@ -1945,8 +1945,8 @@
     "pt": "BLA SOK-kar",
     "de": "BLA SOK-kar"
    },
-   "reviewed": false,
-   "source": "draft"
+   "reviewed": true,
+   "source": "youssef"
   },
   {
    "id": "food_water",
@@ -1968,13 +1968,13 @@
     "pt": "el-MA",
     "de": "el-MA"
    },
-   "reviewed": false,
-   "source": "draft"
+   "reviewed": true,
+   "source": "youssef"
   },
   {
    "id": "food_bottle",
    "topic": "cafe",
-   "darija": "Qra dyal l-ma",
+   "darija": "Qer3a dyal l-ma",
    "arabic": "قرعة ديال الما",
    "arabic_reviewed": false,
    "tr": {
@@ -1985,14 +1985,14 @@
     "de": "Eine Flasche Wasser"
    },
    "pron": {
-    "en": "QRA DYAL el-MAA",
-    "es": "KRA DYAL el-MA",
-    "fr": "KRA DYAL el-MA",
-    "pt": "KRA DYAL el-MA",
-    "de": "KRA DJAL el-MA"
+    "en": "QER-a DYAL el-MAA",
+    "es": "KER-a DYAL el-MA",
+    "fr": "KER-a DYAL el-MA",
+    "pt": "KER-a DYAL el-MA",
+    "de": "KER-a DJAL el-MA"
    },
-   "reviewed": false,
-   "source": "draft"
+   "reviewed": true,
+   "source": "youssef"
   },
   {
    "id": "food_delicious",
@@ -2014,8 +2014,8 @@
     "pt": "BNIN",
     "de": "BNIN"
    },
-   "reviewed": false,
-   "source": "draft"
+   "reviewed": true,
+   "source": "youssef"
   },
   {
    "id": "food_nomeat",
@@ -2037,8 +2037,8 @@
     "pt": "ma ka-na-KULX el-LHAM",
     "de": "ma ka-na-KULSCH el-LHAM"
    },
-   "reviewed": false,
-   "source": "draft"
+   "reviewed": true,
+   "source": "youssef"
   },
   {
    "id": "food_notspicy",
@@ -2060,8 +2060,8 @@
     "pt": "BLA el-HAR",
     "de": "BLA el-HAR"
    },
-   "reviewed": false,
-   "source": "draft"
+   "reviewed": true,
+   "source": "youssef"
   },
   {
    "id": "food_another",
@@ -2083,8 +2083,8 @@
     "pt": "UA-hed A-khor, AA-fak",
     "de": "WA-hed A-chor, AA-fak"
    },
-   "reviewed": false,
-   "source": "draft"
+   "reviewed": true,
+   "source": "youssef"
   },
   {
    "id": "hotel_booking",
@@ -2106,8 +2106,8 @@
     "pt": "AN-di re-zer-va-SYON",
     "de": "AN-di re-ser-va-SJON"
    },
-   "reviewed": false,
-   "source": "draft"
+   "reviewed": true,
+   "source": "youssef"
   },
   {
    "id": "hotel_room",
@@ -2129,8 +2129,8 @@
     "pt": "el-BIT",
     "de": "el-BIT"
    },
-   "reviewed": false,
-   "source": "draft"
+   "reviewed": true,
+   "source": "youssef"
   },
   {
    "id": "hotel_key",
@@ -2152,8 +2152,8 @@
     "pt": "es-sa-RUT",
     "de": "es-sa-RUT"
    },
-   "reviewed": false,
-   "source": "draft"
+   "reviewed": true,
+   "source": "youssef"
   },
   {
    "id": "hotel_wifi",
@@ -2175,8 +2175,8 @@
     "pt": "XNU el-KOD DYAL el-ui-FI?",
     "de": "SCHNU el-KOD DJAL el-wi-FI?"
    },
-   "reviewed": false,
-   "source": "draft"
+   "reviewed": true,
+   "source": "youssef"
   },
   {
    "id": "hotel_hotwater",
@@ -2198,8 +2198,8 @@
     "pt": "ma KAINX el-MA es-SKHUN",
     "de": "ma KAINSCH el-MA es-SCHUN"
    },
-   "reviewed": false,
-   "source": "draft"
+   "reviewed": true,
+   "source": "youssef"
   },
   {
    "id": "hotel_breakfast",
@@ -2221,8 +2221,8 @@
     "pt": "fu-KAX el-FTUR?",
     "de": "fu-KASCH el-FTUR?"
    },
-   "reviewed": false,
-   "source": "draft"
+   "reviewed": true,
+   "source": "youssef"
   },
   {
    "id": "hotel_leaving",
@@ -2244,8 +2244,8 @@
     "pt": "GHA-di n-KHREJ GHED-da",
     "de": "RA-di n-CHREDSCH RED-da"
    },
-   "reviewed": false,
-   "source": "draft"
+   "reviewed": true,
+   "source": "youssef"
   },
   {
    "id": "em_help",
@@ -2267,8 +2267,8 @@
     "pt": "au-NU-ni!",
     "de": "aw-NU-ni!"
    },
-   "reviewed": false,
-   "source": "draft"
+   "reviewed": true,
+   "source": "youssef"
   },
   {
    "id": "em_police",
@@ -2290,8 +2290,8 @@
     "pt": "el-bo-LIS",
     "de": "el-bo-LIS"
    },
-   "reviewed": false,
-   "source": "draft"
+   "reviewed": true,
+   "source": "youssef"
   },
   {
    "id": "em_ambulance",
@@ -2313,8 +2313,8 @@
     "pt": "lam-bu-LANS",
     "de": "lam-bu-LANS"
    },
-   "reviewed": false,
-   "source": "draft"
+   "reviewed": true,
+   "source": "youssef"
   },
   {
    "id": "em_doctor",
@@ -2336,8 +2336,8 @@
     "pt": "BGHIT TBIB",
     "de": "BRIT TBIB"
    },
-   "reviewed": false,
-   "source": "draft"
+   "reviewed": true,
+   "source": "youssef"
   },
   {
    "id": "em_pharmacy",
@@ -2359,8 +2359,8 @@
     "pt": "FIN KAIN el-far-ma-SYAN?",
     "de": "FIN KAIN el-far-ma-SJAN?"
    },
-   "reviewed": false,
-   "source": "draft"
+   "reviewed": true,
+   "source": "youssef"
   },
   {
    "id": "em_sick",
@@ -2382,8 +2382,8 @@
     "pt": "A-na MRID",
     "de": "A-na MRID"
    },
-   "reviewed": false,
-   "source": "draft"
+   "reviewed": true,
+   "source": "youssef"
   },
   {
    "id": "em_lostthing",
@@ -2405,8 +2405,8 @@
     "pt": "TLEF LI-ya…",
     "de": "TLEF LI-ja…"
    },
-   "reviewed": false,
-   "source": "draft"
+   "reviewed": true,
+   "source": "youssef"
   },
   {
    "id": "em_callpolice",
@@ -2428,8 +2428,8 @@
     "pt": "AI-yet el-bo-LIS!",
     "de": "AI-jet el-bo-LIS!"
    },
-   "reviewed": false,
-   "source": "draft"
+   "reviewed": true,
+   "source": "youssef"
   },
   {
    "id": "time_today",
@@ -2451,8 +2451,8 @@
     "pt": "el-YUM",
     "de": "el-JUM"
    },
-   "reviewed": false,
-   "source": "draft"
+   "reviewed": true,
+   "source": "youssef"
   },
   {
    "id": "time_tomorrow",
@@ -2474,8 +2474,8 @@
     "pt": "GHED-da",
     "de": "RED-da"
    },
-   "reviewed": false,
-   "source": "draft"
+   "reviewed": true,
+   "source": "youssef"
   },
   {
    "id": "time_yesterday",
@@ -2497,8 +2497,8 @@
     "pt": "el-BA-reh",
     "de": "el-BA-reh"
    },
-   "reviewed": false,
-   "source": "draft"
+   "reviewed": true,
+   "source": "youssef"
   },
   {
    "id": "time_now",
@@ -2520,8 +2520,8 @@
     "pt": "DA-ba",
     "de": "DA-ba"
    },
-   "reviewed": false,
-   "source": "draft"
+   "reviewed": true,
+   "source": "youssef"
   },
   {
    "id": "time_whattime",
@@ -2543,8 +2543,8 @@
     "pt": "x-HAL fes-SA-a?",
     "de": "sch-HAL fes-SA-a?"
    },
-   "reviewed": false,
-   "source": "draft"
+   "reviewed": true,
+   "source": "youssef"
   },
   {
    "id": "time_mon",
@@ -2566,8 +2566,8 @@
     "pt": "et-NIN",
     "de": "et-NIN"
    },
-   "reviewed": false,
-   "source": "draft"
+   "reviewed": true,
+   "source": "youssef"
   },
   {
    "id": "time_tue",
@@ -2589,8 +2589,8 @@
     "pt": "et-TLAT",
     "de": "et-TLAT"
    },
-   "reviewed": false,
-   "source": "draft"
+   "reviewed": true,
+   "source": "youssef"
   },
   {
    "id": "time_wed",
@@ -2612,8 +2612,8 @@
     "pt": "lar-BA",
     "de": "lar-BA"
    },
-   "reviewed": false,
-   "source": "draft"
+   "reviewed": true,
+   "source": "youssef"
   },
   {
    "id": "time_thu",
@@ -2635,8 +2635,8 @@
     "pt": "el-KHMIS",
     "de": "el-CHMIS"
    },
-   "reviewed": false,
-   "source": "draft"
+   "reviewed": true,
+   "source": "youssef"
   },
   {
    "id": "time_fri",
@@ -2658,8 +2658,8 @@
     "pt": "ej-JEM-a",
     "de": "edsch-DSCHEM-a"
    },
-   "reviewed": false,
-   "source": "draft"
+   "reviewed": true,
+   "source": "youssef"
   },
   {
    "id": "time_sat",
@@ -2681,8 +2681,8 @@
     "pt": "es-SEBT",
     "de": "es-SEBT"
    },
-   "reviewed": false,
-   "source": "draft"
+   "reviewed": true,
+   "source": "youssef"
   },
   {
    "id": "time_sun",
@@ -2704,8 +2704,8 @@
     "pt": "el-HADD",
     "de": "el-HADD"
    },
-   "reviewed": false,
-   "source": "draft"
+   "reviewed": true,
+   "source": "youssef"
   },
   {
    "id": "cul_inshallah",
@@ -2727,8 +2727,8 @@
     "pt": "in-xa-al-LAH",
     "de": "in-scha-al-LAH"
    },
-   "reviewed": false,
-   "source": "draft"
+   "reviewed": true,
+   "source": "youssef"
   },
   {
    "id": "cul_bismillah",
@@ -2750,8 +2750,8 @@
     "pt": "bis-mil-LAH",
     "de": "bis-mil-LAH"
    },
-   "reviewed": false,
-   "source": "draft"
+   "reviewed": true,
+   "source": "youssef"
   },
   {
    "id": "cul_ramadan",
@@ -2773,8 +2773,8 @@
     "pt": "ra-ma-DAN m-BA-rek",
     "de": "ra-ma-DAN m-BA-rek"
    },
-   "reviewed": false,
-   "source": "draft"
+   "reviewed": true,
+   "source": "youssef"
   },
   {
    "id": "cul_tfeddel",
@@ -2796,8 +2796,8 @@
     "pt": "t-FED-del",
     "de": "t-FED-del"
    },
-   "reviewed": false,
-   "source": "draft"
+   "reviewed": true,
+   "source": "youssef"
   },
   {
    "id": "cul_mabrouk",
@@ -2819,8 +2819,8 @@
     "pt": "mab-RUK",
     "de": "mab-RUK"
    },
-   "reviewed": false,
-   "source": "draft"
+   "reviewed": true,
+   "source": "youssef"
   },
   {
    "id": "cul_safi",
@@ -2842,8 +2842,8 @@
     "pt": "SA-fi, XU-kran",
     "de": "SA-fi, SCHU-kran"
    },
-   "reviewed": false,
-   "source": "draft"
+   "reviewed": true,
+   "source": "youssef"
   }
  ],
  "tips": [
@@ -2941,14 +2941,14 @@
   {
    "id": "tip_taxi",
    "topic": "taxi",
-   "reviewed": false,
-   "source": "draft",
+   "reviewed": true,
+   "source": "youssef",
    "text": {
-    "en": "Petit taxis (small, colored by city) work inside the city with a meter. Grand taxis (big, often shared) go between towns: agree on the price before.",
-    "es": "Los petit taxis (pequeños, de color según la ciudad) circulan dentro de la ciudad con taxímetro. Los grand taxis (grandes, a menudo compartidos) van entre ciudades: acuerda el precio antes.",
-    "fr": "Les petits taxis (couleur selon la ville) roulent en ville au compteur. Les grands taxis (souvent partagés) vont d'une ville à l'autre : fixe le prix avant.",
-    "pt": "Os petit taxis (pequenos, cor conforme a cidade) circulam na cidade com taxímetro. Os grand taxis (grandes, muitas vezes partilhados) vão entre cidades: combina o preço antes.",
-    "de": "Petit Taxis (klein, Farbe je nach Stadt) fahren in der Stadt mit Taxameter. Grand Taxis (groß, oft geteilt) fahren zwischen Städten: Preis vorher vereinbaren."
+    "en": "Petit taxis (small, colored by city) work inside the city with a meter. Grand taxis (big, often shared) go to other towns and regions, but also to far neighborhoods of the same city (in Tangier: from the city center to Bni Makada or to the Ibn Batouta stadium). Agree on the price before.",
+    "es": "Los petit taxis (pequeños, de color según la ciudad) circulan dentro de la ciudad con taxímetro. Los grand taxis (grandes, a menudo compartidos) van a otras ciudades y regiones, pero también a barrios lejanos de la misma ciudad (en Tánger: del centro a Bni Makada o al estadio Ibn Batouta). Acuerda el precio antes.",
+    "fr": "Les petits taxis (couleur selon la ville) roulent en ville au compteur. Les grands taxis (souvent partagés) vont vers d'autres villes et régions, mais aussi vers des quartiers éloignés de la même ville (à Tanger : du centre-ville à Bni Makada ou au grand stade Ibn Batouta). Fixe le prix avant.",
+    "pt": "Os petit taxis (pequenos, cor conforme a cidade) circulam na cidade com taxímetro. Os grand taxis (grandes, muitas vezes partilhados) vão para outras cidades e regiões, mas também para bairros distantes da mesma cidade (em Tânger: do centro para Bni Makada ou para o estádio Ibn Batouta). Combina o preço antes.",
+    "de": "Petit Taxis (klein, Farbe je nach Stadt) fahren in der Stadt mit Taxameter. Grand Taxis (groß, oft geteilt) fahren in andere Städte und Regionen, aber auch in entfernte Viertel derselben Stadt (in Tanger: vom Zentrum nach Bni Makada oder zum Ibn-Batouta-Stadion). Preis vorher vereinbaren."
    }
   }
  ]
