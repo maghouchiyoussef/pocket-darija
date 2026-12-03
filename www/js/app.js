@@ -6,7 +6,7 @@ const C = window.CONTENT;
 const KEY = 'pd_save_v1';
 
 // ---------- save ----------
-let S = { lang:null, theme:'auto', fs:1, fav:[] };
+let S = { lang:null, theme:'auto', fs:1, fav:[], known:[], quiz:{} };
 try{ const r = localStorage.getItem(KEY); if(r) S = Object.assign(S, JSON.parse(r)); }catch(e){}
 const save = () => { try{ localStorage.setItem(KEY, JSON.stringify(S)); }catch(e){} };
 
@@ -53,6 +53,24 @@ const T = {
     'Pocket Darija hilft dir, auf deiner Reise einfaches marokkanisches Arabisch (Darija) zu sprechen: im Taxi, im Café, im Souk und im Hotel. Alle Sätze wurden von einem Muttersprachler aus Tanger geprüft. Kein Konto, keine Datenerfassung durch uns, funktioniert offline.'],
   more:['More travel tips:','Más consejos de viaje:','Plus de conseils de voyage :','Mais dicas de viagem:','Mehr Reisetipps:'],
   version:['Version','Versión','Version','Versão','Version'],
+  flash:['🃏 Flashcards','🃏 Tarjetas','🃏 Cartes mémo','🃏 Cartões','🃏 Lernkarten'],
+  flashAll:['🃏 Practice all','🃏 Practicar todo','🃏 Tout réviser','🃏 Praticar tudo','🃏 Alles üben'],
+  quiz:['📝 Quiz','📝 Quiz','📝 Quiz','📝 Quiz','📝 Quiz'],
+  tapReveal:['Tap to see the Darija','Toca para ver el darija','Touche pour voir la darija','Toque para ver o darija','Tippen, um Darija zu sehen'],
+  know:['✓ I know it','✓ La sé','✓ Je sais','✓ Já sei','✓ Kann ich'],
+  again:['↻ Again','↻ Otra vez','↻ Encore','↻ De novo','↻ Nochmal'],
+  doneFlash:['Well done! You went through all the cards.','¡Bien hecho! Has repasado todas las tarjetas.','Bravo ! Tu as revu toutes les cartes.','Muito bem! Reviste todos os cartões.','Super! Du hast alle Karten geübt.'],
+  knownCount:['known','sabidas','connues','sabidas','gekonnt'],
+  qAsk:['How do you say…','¿Cómo se dice…?','Comment dit-on…','Como se diz…','Wie sagt man…'],
+  qScore:['Your score','Tu puntuación','Ton score','A tua pontuação','Dein Ergebnis'],
+  qRetry:['Try again','Repetir','Recommencer','Repetir','Nochmal'],
+  qBack:['Back to the list','Volver a la lista','Retour à la liste','Voltar à lista','Zurück zur Liste'],
+  best:['Best','Mejor','Meilleur','Melhor','Bestes'],
+  conv:['💰 Price converter','💰 Conversor de precios','💰 Convertir un prix','💰 Conversor de preços','💰 Preisrechner'],
+  convLab:['Type a price in dirhams','Escribe un precio en dírhams','Tape un prix en dirhams','Escreve um preço em dirrãs','Preis in Dirham eingeben'],
+  convSay:['In Darija','En darija','En darija','Em darija','Auf Darija'],
+  convFrank:['In frank (how many sellers count)','En frank (como cuentan muchos vendedores)','En frank (comme comptent beaucoup de vendeurs)','Em frank (como contam muitos vendedores)','In Frank (so rechnen viele Händler)'],
+  convNA:['(Darija for this number is coming soon)','(el darija de este número llegará pronto)','(la darija de ce nombre arrive bientôt)','(o darija deste número chega em breve)','(Darija für diese Zahl kommt bald)'],
   testBuild:['Test build: draft phrases are visible.','Versión de prueba: se ven las frases borrador.','Version de test : les phrases brouillon sont visibles.','Versão de teste: as frases rascunho estão visíveis.','Testversion: Entwürfe sind sichtbar.'],
 };
 const TOPICS = {
@@ -101,12 +119,16 @@ function renderHome(){
   $('#q').placeholder = t('search');
   $('#hFav').textContent = t('fav') + (S.fav.length ? ' (' + S.fav.length + ')' : '');
   $('#hSet').textContent = t('settings');
+  $('#hConv').textContent = t('conv');
+  $('#hFlashAll').textContent = t('flashAll');
   $('#hTopics').textContent = t('topics');
   $('#topics').innerHTML = C.topics.map(tp => `<button class="tile" data-t="${tp.id}"><span class="ic">${tp.icon}</span><b>${esc(topicName(tp.id))}</b><small>${byTopic(tp.id).length} ${t('phrases')}</small></button>`).join('');
   document.querySelectorAll('.tile').forEach(b => b.onclick = () => openList('topic', b.dataset.t));
 }
 $('#hFav').onclick = () => openList('fav');
 $('#hSet').onclick = openSettings;
+$('#hConv').onclick = openConv;
+$('#hFlashAll').onclick = () => openFlash(C.phrases.map(p => p.id), t('flashAll'), 'home');
 
 // search in the user's language + Darija
 const norm = (s) => String(s).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9؀-ۿ ]/g, ' ');
@@ -131,6 +153,7 @@ function bindRows(box, arr){
   box.querySelectorAll('.ph').forEach(b => b.onclick = () => openCard(arr.map(p => p.id), b.dataset.id, listTitle || t('search')));
 }
 let listMode = null, listTopic = null;
+const listKey = () => listMode === 'fav' ? 'fav' : listTopic;
 function openList(mode, topic){
   listMode = mode; listTopic = topic;
   const arr = mode === 'fav' ? C.phrases.filter(p => isFav(p.id)) : byTopic(topic);
@@ -138,9 +161,12 @@ function openList(mode, topic){
   $('#lTitle').textContent = listTitle;
   const tips = mode === 'fav' ? [] : (C.tips || []).filter(x => x.topic === topic);
   const body = $('#lBody');
-  body.innerHTML = tips.map(x => `<div class="tip">💡 ${esc(x.text[S.lang])}${x.reviewed ? '' : ` <span class="badge">⚠️ ${t('draft')}</span>`}</div>`).join('')
+  const tools = arr.length ? `<div class="tools"><button class="btn ghost" id="lFlash">${t('flash')}</button>${arr.length >= 4 ? `<button class="btn" id="lQuiz">${t('quiz')}${S.quiz[listKey()] != null ? ' · ' + t('best') + ' ' + S.quiz[listKey()] + '/' + Math.min(arr.length, 8) : ''}</button>` : ''}</div>` : '';
+  body.innerHTML = tools + tips.map(x => `<div class="tip">💡 ${esc(x.text[S.lang])}${x.reviewed ? '' : ` <span class="badge">⚠️ ${t('draft')}</span>`}</div>`).join('')
     + (arr.length ? arr.map(rowHTML).join('') : `<div class="empty">${t('noFav')}</div>`);
   bindRows(body, arr);
+  const fb = $('#lFlash'); if(fb) fb.onclick = () => openFlash(arr.map(p => p.id), listTitle, 'list');
+  const qb = $('#lQuiz'); if(qb) qb.onclick = () => startQuiz(arr);
   show('list');
 }
 $('#lBack').onclick = () => { renderHome(); show('home'); };
@@ -172,6 +198,122 @@ $('#cBack').onclick = () => {
   else { renderHome(); show('home'); $('#q').oninput(); }
 };
 
+
+// ---------- flashcards ----------
+let fIds = [], fi = 0, fShown = false, fFrom = 'list';
+const shuffle = (a) => { a = a.slice(); for(let i=a.length-1;i>0;i--){ const j=Math.floor(Math.random()*(i+1)); [a[i],a[j]]=[a[j],a[i]]; } return a; };
+function openFlash(ids, title, from){
+  // unknown cards first
+  fIds = shuffle(ids.filter(id => !S.known.includes(id))).concat(shuffle(ids.filter(id => S.known.includes(id))));
+  fi = 0; fShown = false; fFrom = from; $('#fTitle').textContent = title;
+  $('#fAgain').textContent = t('again'); $('#fKnow').textContent = t('know');
+  renderFlash(); show('flash');
+}
+function renderFlash(){
+  if(fi >= fIds.length){
+    $('#fCard').innerHTML = `<div class="big">🎉</div><div class="mn">${t('doneFlash')}</div>`;
+    $('#fBtns').style.display = 'none'; $('#fPos').textContent = '';
+    try{ Ads.maybeInterstitial(); }catch(e){}
+    return;
+  }
+  $('#fBtns').style.display = fShown ? 'flex' : 'none';
+  const p = C.phrases.find(x => x.id === fIds[fi]);
+  $('#fPos').textContent = (fi+1) + '/' + fIds.length;
+  $('#fCard').innerHTML = `<div class="lab">${t('means')}</div><div class="big">${esc(p.tr[S.lang])}</div>`
+    + (fShown ? `<div class="dar" style="margin-top:12px">${esc(p.darija)}</div><div class="pr">🗣️ ${esc(p.pron[S.lang])}</div>`
+              : `<div class="hint">👆 ${t('tapReveal')}</div>`);
+}
+$('#fCard').onclick = () => {
+  if(fi >= fIds.length) return;
+  fShown = true; renderFlash();
+  const id = fIds[fi]; if(C.audio && C.audio[id]){ const a = $('#player'); a.src = 'audio/' + C.audio[id]; a.play().catch(() => {}); }
+};
+$('#fKnow').onclick = () => { const id = fIds[fi]; if(!S.known.includes(id)){ S.known.push(id); save(); } fi++; fShown = false; renderFlash(); };
+$('#fAgain').onclick = () => { const id = fIds[fi]; S.known = S.known.filter(x => x !== id); save(); fIds.push(id); fi++; fShown = false; renderFlash(); };
+$('#fBack').onclick = () => { if(fFrom === 'list') openList(listMode, listTopic); else { renderHome(); show('home'); } };
+
+// ---------- quiz ----------
+let qs = [], qi = 0, qScore = 0, qLock = false, qPool = [];
+function startQuiz(arr){
+  qPool = arr;
+  qs = shuffle(arr).slice(0, 8).map(p => {
+    const others = shuffle(C.phrases.filter(x => x.id !== p.id && x.darija !== p.darija && x.topic === p.topic)).slice(0, 3);
+    const more = others.length < 3 ? shuffle(C.phrases.filter(x => x.id !== p.id && !others.includes(x))).slice(0, 3 - others.length) : [];
+    const opts = shuffle([p, ...others, ...more]);
+    return { p, opts, c: opts.indexOf(p) };
+  });
+  qi = 0; qScore = 0; $('#qTitle').textContent = listTitle; renderQ(); show('quiz');
+}
+function renderQ(){
+  qLock = false;
+  if(qi >= qs.length){
+    const k = listKey(); if(S.quiz[k] == null || qScore > S.quiz[k]){ S.quiz[k] = qScore; save(); }
+    $('#qPos').textContent = '';
+    $('#qQ').innerHTML = `<div class="lab">${t('qScore')}</div><div class="dar">${qScore} / ${qs.length}</div><div style="font-size:2.5rem">${qScore === qs.length ? '🏆' : qScore >= qs.length/2 ? '👏' : '💪'}</div>`;
+    $('#qOpts').innerHTML = `<button class="btn" id="qRe" style="width:100%;margin-bottom:10px">${t('qRetry')}</button><button class="btn ghost" id="qList" style="width:100%">${t('qBack')}</button>`;
+    $('#qRe').onclick = () => startQuiz(qPool);
+    $('#qList').onclick = () => openList(listMode, listTopic);
+    try{ Ads.maybeInterstitial(); }catch(e){}
+    return;
+  }
+  const q = qs[qi];
+  $('#qPos').textContent = (qi+1) + '/' + qs.length;
+  $('#qQ').innerHTML = `<div class="lab">${t('qAsk')}</div><div class="mn" style="font-size:1.5rem;font-weight:700">${esc(q.p.tr[S.lang])}</div>`;
+  $('#qOpts').innerHTML = q.opts.map((o, k) => `<button class="opt2" data-k="${k}">${esc(o.darija)}</button>`).join('');
+  document.querySelectorAll('#qOpts .opt2').forEach(b => b.onclick = () => {
+    if(qLock) return; qLock = true;
+    const k = +b.dataset.k, all = document.querySelectorAll('#qOpts .opt2');
+    all[q.c].classList.add('ok');
+    if(k === q.c){ qScore++; try{ N && N.isNative && N.Haptics.impact({style:N.ImpactStyle.Light}); }catch(e){} }
+    else { b.classList.add('bad'); try{ N && N.isNative && N.Haptics.notification({type:N.NotificationType.Error}); }catch(e){} }
+    setTimeout(() => { qi++; renderQ(); }, 1100);
+  });
+}
+$('#qBack').onclick = () => openList(listMode, listTopic);
+
+// ---------- price converter ----------
+const NW = {}; ((C.numbers && C.numbers.words) || []).forEach(x => { NW[x.n] = x; });
+const RULE = (C.numbers && C.numbers.rules) || {};
+function word(n){ const x = NW[n]; return x ? { w: x.w, ok: x.reviewed } : null; }
+function join(a, b){ const u = RULE.and || {w:'u', reviewed:false}; return { w: a.w + ' ' + u.w + ' ' + b.w.toLowerCase(), ok: a.ok && b.ok && u.reviewed }; }
+function numText(n){
+  if(n < 0 || n > 10000 || n !== Math.floor(n)) return null;
+  const direct = word(n); if(direct) return direct;
+  if(n < 100){ const tens = word(n - n % 10), unit = word(n % 10); return tens && unit ? join(unit, tens) : null; }
+  if(n < 1000){ const h = word(n - n % 100), rest = numText(n % 100); return h && rest ? join(h, rest) : null; }
+  const th = word(n - n % 1000), rest = numText(n % 1000); return th && rest ? join(th, rest) : null;
+}
+function dhText(n){
+  if(n === 1){ const r = RULE.dh1 || {}; return { w: r.w || 'Derhem', ok: !!r.reviewed }; }
+  if(n === 2){ const r = RULE.dh2 || {}; return { w: r.w, ok: !!r.reviewed }; }
+  const num = numText(n); if(!num) return null;
+  const unit = n <= 10 ? RULE.dh3_10 : (n % 100 >= 11 && n % 100 <= 19 && n < 100) ? RULE.dh11_19 : RULE.dh20;
+  return { w: num.w + ' ' + unit.w, ok: num.ok && unit.reviewed };
+}
+function openConv(){
+  $('#vTitle').textContent = t('conv').replace(/^\S+\s/, '');
+  $('#vLab').textContent = t('convLab');
+  const tips = Object.fromEntries((C.tips || []).map(x => [x.id, x]));
+  $('#vTip1').textContent = tips.tip_dirham_words ? '💡 ' + tips.tip_dirham_words.text[S.lang] : '';
+  $('#vTip2').textContent = tips.tip_frank ? '💡 ' + tips.tip_frank.text[S.lang] : '';
+  if(!$('#vIn').value) $('#vIn').value = 20;
+  renderConv(); show('conv');
+}
+function lineHTML(label, r){
+  if(!r || (!r.ok && !isTest)) return `<div class="conv-line"><div class="lab">${label}</div><div class="note">${t('convNA')}</div></div>`;
+  return `<div class="conv-line"><div class="lab">${label}</div><div class="dar">${esc(r.w)}</div>${r.ok ? '' : `<span class="badge">⚠️ ${t('draft')}</span>`}</div>`;
+}
+function renderConv(){
+  const n = parseInt($('#vIn').value, 10);
+  if(!(n >= 1 && n <= 1000)){ $('#vOut').innerHTML = ''; return; }
+  const fr = n * 100 <= 10000 ? numText(n * 100) : null;
+  $('#vOut').innerHTML = lineHTML(t('convSay') + ' · ' + n + ' DH', dhText(n))
+    + `<div class="conv-line"><div class="lab">${t('convFrank')}</div><div class="mn"><b>${(n*100).toLocaleString()} frank</b> = ${n} DH</div></div>`
+    + (fr ? lineHTML('', { w: fr.w + ' ' + (RULE.frank ? RULE.frank.w : 'frank'), ok: fr.ok && (!RULE.frank || RULE.frank.reviewed) }) : '');
+}
+$('#vIn').oninput = renderConv;
+$('#vBack').onclick = () => { renderHome(); show('home'); };
+
 // ---------- settings + about ----------
 function openSettings(){
   $('#sTitle').textContent = t('settings').replace(/^\S+\s/, '');
@@ -198,6 +340,9 @@ try{
   if(N && N.isNative){
     N.App.addListener('backButton', () => {
       if(cur === 'card') $('#cBack').click();
+      else if(cur === 'flash') $('#fBack').click();
+      else if(cur === 'quiz') $('#qBack').click();
+      else if(cur === 'conv') $('#vBack').click();
       else if(cur === 'list') $('#lBack').click();
       else if(cur === 'settings') $('#sBack').click();
       else if($('#q').value){ $('#q').value = ''; $('#q').oninput(); }

@@ -6,6 +6,8 @@ const prod = process.argv.includes('--prod');
 const src = JSON.parse(fs.readFileSync(new URL('../content/darija.json', import.meta.url)));
 const keep = (x) => !prod || x.reviewed === true;
 const out = { ...src, phrases: src.phrases.filter(keep), tips: (src.tips || []).filter(keep) };
+// number words: keep all, the app hides unreviewed ones in release builds
+out.numbers = src.numbers;
 const used = new Set(out.phrases.map(p => p.topic));
 out.topics = src.topics.filter(t => used.has(t.id));
 // audio files present in www/audio/<id>.m4a or .mp3

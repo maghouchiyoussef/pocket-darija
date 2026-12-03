@@ -66,6 +66,14 @@ input{font-family:inherit;font-size:1rem}
 .about a{color:var(--blue);font-weight:700}
 #toast{position:fixed;left:50%;bottom:calc(var(--banner-h) + 40px);transform:translateX(-50%);background:rgba(10,20,35,.9);color:#fff;padding:10px 16px;border-radius:12px;display:none;z-index:9;max-width:90%;text-align:center}
 #toast.show{display:block}
+.fc{width:100%;min-height:300px;justify-content:center;align-items:center;text-align:center;font:inherit;color:inherit}
+.fc .big{font-size:1.7rem;font-weight:700}
+.fc .hint{color:var(--muted);font-size:.9rem}
+.opt2{width:100%;background:var(--card);border:2px solid var(--line);border-radius:16px;padding:14px;margin-bottom:10px;font-weight:700;font-size:1.1rem;text-align:center;color:var(--blue2)}
+.opt2.ok{background:#d8f5e5;border-color:#1f8a5b;color:#0b5a37}.opt2.bad{background:#fde2df;border-color:#c4453a;color:#8a2219}
+:root[data-theme=dark] .opt2.ok{background:#123b28;color:#8ff0bf}:root[data-theme=dark] .opt2.bad{background:#3d1a17;color:#ffb3ab}
+.tools{display:flex;gap:10px;margin-bottom:10px}
+.conv-line{margin-top:14px}.conv-line .dar{font-size:1.6rem}
 .empty{color:var(--muted);text-align:center;padding:30px 10px;line-height:1.6}
 </style>
 </head>
@@ -76,7 +84,8 @@ input{font-family:inherit;font-size:1rem}
     <div class="search">🔍<input id="q" type="search" autocomplete="off"></div>
     <div id="results"></div>
     <div id="homeMain">
-      <div class="row2" style="margin-top:12px"><button class="pill" id="hFav"></button><button class="pill" id="hSet"></button></div>
+      <div class="row2" style="margin-top:12px"><button class="pill" id="hFav"></button><button class="pill" id="hConv"></button></div>
+      <div class="row2" style="margin-top:10px"><button class="pill" id="hFlashAll"></button><button class="pill" id="hSet"></button></div>
       <div class="sec" id="hTopics"></div>
       <div class="grid" id="topics"></div>
     </div>
@@ -90,6 +99,24 @@ input{font-family:inherit;font-size:1rem}
   <div class="top"><button class="ib" id="cBack">◀</button><h2 id="cTitle"></h2><span id="cPos" style="color:var(--muted)"></span></div>
   <div class="scroll"><div class="card" id="cBody"></div>
     <div class="nav"><button class="btn ghost" id="cPrev">◀</button><button class="btn ghost" id="cNext">▶</button></div></div>
+</section>
+<section id="flash" class="scr">
+  <div class="top"><button class="ib" id="fBack">◀</button><h2 id="fTitle"></h2><span id="fPos" style="color:var(--muted)"></span></div>
+  <div class="scroll"><button class="card fc" id="fCard"></button>
+    <div class="nav" id="fBtns"><button class="btn ghost" id="fAgain"></button><button class="btn green" id="fKnow"></button></div></div>
+</section>
+<section id="quiz" class="scr">
+  <div class="top"><button class="ib" id="qBack">◀</button><h2 id="qTitle"></h2><span id="qPos" style="color:var(--muted)"></span></div>
+  <div class="scroll"><div class="card" id="qQ"></div><div id="qOpts" style="margin-top:12px"></div></div>
+</section>
+<section id="conv" class="scr">
+  <div class="top"><button class="ib" id="vBack">◀</button><h2 id="vTitle"></h2></div>
+  <div class="scroll">
+    <div class="card"><div class="lab" id="vLab"></div>
+      <div style="display:flex;align-items:center;gap:10px"><input id="vIn" type="number" inputmode="numeric" min="0" max="1000" style="flex:1;min-width:0;width:100%;font-size:2rem;font-weight:700;padding:10px 14px;border-radius:14px;border:1px solid var(--line);background:var(--bg);color:var(--ink)"><b style="font-size:1.4rem">DH</b></div>
+      <div id="vOut"></div></div>
+    <div class="tip" id="vTip1"></div><div class="tip" id="vTip2"></div>
+  </div>
 </section>
 <section id="settings" class="scr">
   <div class="top"><button class="ib" id="sBack">◀</button><h2 id="sTitle"></h2></div>

@@ -2981,5 +2981,274 @@
     "de": "Petit Taxis (klein, Farbe je nach Stadt) fahren in der Stadt mit Taxameter. Grand Taxis (groß, oft geteilt) fahren in andere Städte und Regionen, aber auch in entfernte Viertel derselben Stadt (in Tanger: vom Zentrum nach Bni Makada oder zum Ibn-Batouta-Stadion). Preis vorher vereinbaren."
    }
   }
- ]
+ ],
+ "numbers": {
+  "words": [
+   {
+    "n": 0,
+    "w": "Zero",
+    "reviewed": true
+   },
+   {
+    "n": 1,
+    "w": "Wahed",
+    "reviewed": true
+   },
+   {
+    "n": 2,
+    "w": "Jouj",
+    "reviewed": true
+   },
+   {
+    "n": 3,
+    "w": "Tlata",
+    "reviewed": true
+   },
+   {
+    "n": 4,
+    "w": "Rb3a",
+    "reviewed": true
+   },
+   {
+    "n": 5,
+    "w": "Khamsa",
+    "reviewed": true
+   },
+   {
+    "n": 6,
+    "w": "Stta",
+    "reviewed": true
+   },
+   {
+    "n": 7,
+    "w": "Sbaa",
+    "reviewed": true
+   },
+   {
+    "n": 8,
+    "w": "Tmanya",
+    "reviewed": true
+   },
+   {
+    "n": 9,
+    "w": "Tes3oud",
+    "reviewed": true
+   },
+   {
+    "n": 10,
+    "w": "Ashra",
+    "reviewed": true
+   },
+   {
+    "n": 11,
+    "w": "Hdash",
+    "reviewed": true
+   },
+   {
+    "n": 12,
+    "w": "Tnash",
+    "reviewed": true
+   },
+   {
+    "n": 20,
+    "w": "Ashrin",
+    "reviewed": true
+   },
+   {
+    "n": 30,
+    "w": "Tlatin",
+    "reviewed": true
+   },
+   {
+    "n": 40,
+    "w": "Rebain",
+    "reviewed": true
+   },
+   {
+    "n": 50,
+    "w": "Khamsin",
+    "reviewed": true
+   },
+   {
+    "n": 100,
+    "w": "Mya",
+    "reviewed": true
+   },
+   {
+    "n": 200,
+    "w": "Mitin",
+    "reviewed": true
+   },
+   {
+    "n": 500,
+    "w": "Khamsmya",
+    "reviewed": true
+   },
+   {
+    "n": 1000,
+    "w": "Alf",
+    "reviewed": true
+   },
+   {
+    "n": 13,
+    "w": "Tlettash",
+    "reviewed": false
+   },
+   {
+    "n": 14,
+    "w": "Rb3tash",
+    "reviewed": false
+   },
+   {
+    "n": 15,
+    "w": "Khmstash",
+    "reviewed": false
+   },
+   {
+    "n": 16,
+    "w": "Settash",
+    "reviewed": false
+   },
+   {
+    "n": 17,
+    "w": "Sb3tash",
+    "reviewed": false
+   },
+   {
+    "n": 18,
+    "w": "Tmentash",
+    "reviewed": false
+   },
+   {
+    "n": 19,
+    "w": "Tsa3tash",
+    "reviewed": false
+   },
+   {
+    "n": 60,
+    "w": "Settin",
+    "reviewed": false
+   },
+   {
+    "n": 70,
+    "w": "Sb3in",
+    "reviewed": false
+   },
+   {
+    "n": 80,
+    "w": "Tmanin",
+    "reviewed": false
+   },
+   {
+    "n": 90,
+    "w": "Tes3in",
+    "reviewed": false
+   },
+   {
+    "n": 300,
+    "w": "Tletmya",
+    "reviewed": false
+   },
+   {
+    "n": 400,
+    "w": "Rb3mya",
+    "reviewed": false
+   },
+   {
+    "n": 600,
+    "w": "Settmya",
+    "reviewed": false
+   },
+   {
+    "n": 700,
+    "w": "Sb3mya",
+    "reviewed": false
+   },
+   {
+    "n": 800,
+    "w": "Tmenmya",
+    "reviewed": false
+   },
+   {
+    "n": 900,
+    "w": "Tes3mya",
+    "reviewed": false
+   },
+   {
+    "n": 2000,
+    "w": "Alfayn",
+    "reviewed": false
+   },
+   {
+    "n": 3000,
+    "w": "Tlat alaf",
+    "reviewed": false
+   },
+   {
+    "n": 4000,
+    "w": "Rb3 alaf",
+    "reviewed": false
+   },
+   {
+    "n": 5000,
+    "w": "Khams alaf",
+    "reviewed": false
+   },
+   {
+    "n": 6000,
+    "w": "Stt alaf",
+    "reviewed": false
+   },
+   {
+    "n": 7000,
+    "w": "Sb3 alaf",
+    "reviewed": false
+   },
+   {
+    "n": 8000,
+    "w": "Tmen alaf",
+    "reviewed": false
+   },
+   {
+    "n": 9000,
+    "w": "Tes3 alaf",
+    "reviewed": false
+   },
+   {
+    "n": 10000,
+    "w": "Ashr alaf",
+    "reviewed": false
+   }
+  ],
+  "rules": {
+   "and": {
+    "w": "u",
+    "reviewed": false
+   },
+   "dh1": {
+    "w": "Derhem",
+    "reviewed": false
+   },
+   "dh2": {
+    "w": "Zouj drahem",
+    "reviewed": true
+   },
+   "dh3_10": {
+    "w": "drahem",
+    "reviewed": true
+   },
+   "dh11_19": {
+    "w": "l-derhem",
+    "reviewed": true
+   },
+   "dh20": {
+    "w": "derhem",
+    "reviewed": true
+   },
+   "frank": {
+    "w": "frank",
+    "reviewed": true
+   }
+  }
+ }
 }
