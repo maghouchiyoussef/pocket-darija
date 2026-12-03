@@ -1031,7 +1031,7 @@
   {
    "id": "num_4",
    "topic": "numbers",
-   "darija": "Rbaa",
+   "darija": "Rb3a",
    "arabic": "ربعة",
    "arabic_reviewed": false,
    "tr": {
@@ -1048,8 +1048,8 @@
     "pt": "RBA",
     "de": "RBA"
    },
-   "reviewed": false,
-   "source": "draft"
+   "reviewed": true,
+   "source": "youssef"
   },
   {
    "id": "num_5",
@@ -1761,8 +1761,8 @@
     "pt": "b-AID",
     "de": "b-AID"
    },
-   "reviewed": false,
-   "source": "draft"
+   "reviewed": true,
+   "source": "youssef"
   },
   {
    "id": "dir_isitfar",
@@ -1784,8 +1784,8 @@
     "pt": "UAX b-AID?",
     "de": "WASCH b-AID?"
    },
-   "reviewed": false,
-   "source": "draft"
+   "reviewed": true,
+   "source": "youssef"
   },
   {
    "id": "dir_lost",

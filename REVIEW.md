@@ -1,6 +1,6 @@
 # مراجعة الجمل الجديدة (draft)
 
-هادو **88 جملة** كتبتهم أنا، باقي ما تراجعوش (`reviewed: false`). ما كيبانوش فالنسخة ديال Play حتى تقول ليا «صحيح».
+هادو **85 جملة** كتبتهم أنا، باقي ما تراجعوش (`reviewed: false`). ما كيبانوش فالنسخة ديال Play حتى تقول ليا «صحيح».
 
 **كيفاش تراجع:** صيفط ليا غير الرقم ديال السطر والتصحيح، مثلا: `taxi_meter → Shghel l-compteur`. والجمل اللي ما قلتي فيها والو، نعتبرها صحيحة ونقلبها `reviewed: true`.
 
@@ -25,7 +25,6 @@
 | `num_1` | **Wahed** | واحد | 1 (one) |
 | `num_2` | **Jouj** | جوج | 2 (two) |
 | `num_3` | **Tlata** | تلاتة | 3 (three) |
-| `num_4` | **Rbaa** | ربعة | 4 (four) |
 | `num_5` | **Khamsa** | خمسة | 5 (five) |
 | `num_6` | **Stta** | ستة | 6 (six) |
 | `num_7` | **Sbaa** | سبعة | 7 (seven) |
@@ -62,8 +61,6 @@
 | `dir_left` | **L-lisser** | لليسر | To the left |
 | `dir_straight` | **Nishan** | نيشان | Straight ahead |
 | `dir_near` | **Qrib** | قريب | Near |
-| `dir_far` | **B3id** | بعيد | Far |
-| `dir_isitfar` | **Wash b3id?** | واش بعيد؟ | Is it far? |
 | `dir_lost` | **Tlft** | تلفت | I'm lost |
 | `dir_toilet` | **Fin kayna t-twalit?** | فين كاينة الطواليت؟ | Where is the toilet? |
 
