@@ -1,0 +1,792 @@
+{
+ "version": 1,
+ "topics": [
+  {
+   "id": "greetings",
+   "icon": "👋"
+  },
+  {
+   "id": "polite_no",
+   "icon": "🙅"
+  },
+  {
+   "id": "shopping",
+   "icon": "🛍️"
+  },
+  {
+   "id": "prices",
+   "icon": "💰"
+  },
+  {
+   "id": "getting_around",
+   "icon": "🚕"
+  },
+  {
+   "id": "cafe",
+   "icon": "☕"
+  }
+ ],
+ "phrases": [
+  {
+   "id": "greet_hello",
+   "topic": "greetings",
+   "darija": "Salam / Salam alaykum",
+   "arabic": "سلام / السلام عليكم",
+   "arabic_reviewed": false,
+   "tr": {
+    "en": "Hello",
+    "es": "Hola",
+    "fr": "Bonjour",
+    "pt": "Olá",
+    "de": "Hallo"
+   },
+   "pron": {
+    "en": "sa-LAAM / sa-LAAM a-LAY-kum",
+    "es": "sa-LAM / sa-LAM a-LÁI-kum",
+    "fr": "sa-LAM / sa-LAM a-LÈ-koum",
+    "pt": "sa-LAM / sa-LAM a-LÁI-kum",
+    "de": "sa-LAAM / sa-LAAM a-LEI-kum"
+   },
+   "reviewed": true,
+   "source": "youssef",
+   "note": {
+    "en": "“Salam alaykum” is more polite, for elders and shopkeepers.",
+    "es": "“Salam alaykum” es más educado, para mayores y comerciantes.",
+    "fr": "« Salam alaykum » est plus poli, pour les aînés et les commerçants.",
+    "pt": "“Salam alaykum” é mais educado, para os mais velhos e comerciantes.",
+    "de": "„Salam alaykum“ ist höflicher – für Ältere und Händler."
+   }
+  },
+  {
+   "id": "greet_thanks",
+   "topic": "greetings",
+   "darija": "Shukran",
+   "arabic": "شكرا",
+   "arabic_reviewed": false,
+   "tr": {
+    "en": "Thank you",
+    "es": "Gracias",
+    "fr": "Merci",
+    "pt": "Obrigado",
+    "de": "Danke"
+   },
+   "pron": {
+    "en": "SHOO-kran",
+    "es": "CHU-kran",
+    "fr": "CHOU-krane",
+    "pt": "CHU-kran",
+    "de": "SCHU-kran"
+   },
+   "reviewed": true,
+   "source": "youssef"
+  },
+  {
+   "id": "greet_please",
+   "topic": "greetings",
+   "darija": "Afak",
+   "arabic": "عافاك",
+   "arabic_reviewed": false,
+   "tr": {
+    "en": "Please",
+    "es": "Por favor",
+    "fr": "S'il te plaît",
+    "pt": "Por favor",
+    "de": "Bitte"
+   },
+   "pron": {
+    "en": "AH-fak",
+    "es": "A-fak",
+    "fr": "A-fak",
+    "pt": "Á-fak",
+    "de": "A-fak"
+   },
+   "reviewed": true,
+   "source": "youssef"
+  },
+  {
+   "id": "greet_yes",
+   "topic": "greetings",
+   "darija": "Iyeh",
+   "arabic": "إيه",
+   "arabic_reviewed": false,
+   "tr": {
+    "en": "Yes",
+    "es": "Sí",
+    "fr": "Oui",
+    "pt": "Sim",
+    "de": "Ja"
+   },
+   "pron": {
+    "en": "EE-yeh",
+    "es": "Í-ye",
+    "fr": "I-yé",
+    "pt": "Í-ie",
+    "de": "I-jeh"
+   },
+   "reviewed": true,
+   "source": "youssef"
+  },
+  {
+   "id": "greet_no",
+   "topic": "greetings",
+   "darija": "La",
+   "arabic": "لا",
+   "arabic_reviewed": false,
+   "tr": {
+    "en": "No",
+    "es": "No",
+    "fr": "Non",
+    "pt": "Não",
+    "de": "Nein"
+   },
+   "pron": {
+    "en": "LAH",
+    "es": "LA",
+    "fr": "LA",
+    "pt": "LÁ",
+    "de": "LA"
+   },
+   "reviewed": true,
+   "source": "youssef"
+  },
+  {
+   "id": "greet_ok",
+   "topic": "greetings",
+   "darija": "Wakha",
+   "arabic": "واخا",
+   "arabic_reviewed": false,
+   "tr": {
+    "en": "OK",
+    "es": "Vale / De acuerdo",
+    "fr": "D'accord",
+    "pt": "Tá bom",
+    "de": "Okay"
+   },
+   "pron": {
+    "en": "WAH-kha",
+    "es": "UA-ja",
+    "fr": "OUA-kha",
+    "pt": "UÁ-kha",
+    "de": "WA-cha"
+   },
+   "reviewed": true,
+   "source": "youssef"
+  },
+  {
+   "id": "greet_sorry",
+   "topic": "greetings",
+   "darija": "Smeh li",
+   "arabic": "سمح ليا",
+   "arabic_reviewed": false,
+   "tr": {
+    "en": "Sorry / Excuse me",
+    "es": "Perdón / Disculpe",
+    "fr": "Pardon / Excusez-moi",
+    "pt": "Desculpe / Com licença",
+    "de": "Entschuldigung"
+   },
+   "pron": {
+    "en": "SMEH lee",
+    "es": "SMEJ li",
+    "fr": "SMÈH li",
+    "pt": "SMÉ li",
+    "de": "SMEH li"
+   },
+   "reviewed": true,
+   "source": "youssef"
+  },
+  {
+   "id": "greet_bye",
+   "topic": "greetings",
+   "darija": "Bslama",
+   "arabic": "بسلامة",
+   "arabic_reviewed": false,
+   "tr": {
+    "en": "Goodbye",
+    "es": "Adiós",
+    "fr": "Au revoir",
+    "pt": "Tchau",
+    "de": "Tschüss"
+   },
+   "pron": {
+    "en": "b-SLAH-ma",
+    "es": "bs-LA-ma",
+    "fr": "bss-LA-ma",
+    "pt": "bs-LÁ-ma",
+    "de": "bs-LA-ma"
+   },
+   "reviewed": true,
+   "source": "youssef"
+  },
+  {
+   "id": "greet_good",
+   "topic": "greetings",
+   "darija": "Mzyan",
+   "arabic": "مزيان",
+   "arabic_reviewed": false,
+   "tr": {
+    "en": "Good / Great",
+    "es": "Bien / Genial",
+    "fr": "Bien / Super",
+    "pt": "Bom / Ótimo",
+    "de": "Gut / Super"
+   },
+   "pron": {
+    "en": "MZEE-yan",
+    "es": "MZI-ian",
+    "fr": "MZI-yane",
+    "pt": "MZÍ-ian",
+    "de": "MSI-jan"
+   },
+   "reviewed": true,
+   "source": "youssef"
+  },
+  {
+   "id": "no_thanks",
+   "topic": "polite_no",
+   "darija": "La, shukran",
+   "arabic": "لا، شكرا",
+   "arabic_reviewed": false,
+   "tr": {
+    "en": "No, thank you",
+    "es": "No, gracias",
+    "fr": "Non, merci",
+    "pt": "Não, obrigado",
+    "de": "Nein, danke"
+   },
+   "pron": {
+    "en": "LAH, SHOO-kran",
+    "es": "LA, CHU-kran",
+    "fr": "LA, CHOU-krane",
+    "pt": "LÁ, CHU-kran",
+    "de": "LA, SCHU-kran"
+   },
+   "reviewed": true,
+   "source": "youssef"
+  },
+  {
+   "id": "no_need",
+   "topic": "polite_no",
+   "darija": "Ma bghit walou",
+   "arabic": "ما بغيت والو",
+   "arabic_reviewed": false,
+   "tr": {
+    "en": "I don't need anything",
+    "es": "No necesito nada",
+    "fr": "Je n'ai besoin de rien",
+    "pt": "Não preciso de nada",
+    "de": "Ich brauche nichts"
+   },
+   "pron": {
+    "en": "ma BGHEET wa-LOO",
+    "es": "ma BGHIT ua-LU",
+    "fr": "ma BRIT oua-LOU",
+    "pt": "ma BGHÍT ua-LU",
+    "de": "ma BRIT wa-LU"
+   },
+   "reviewed": true,
+   "source": "youssef"
+  },
+  {
+   "id": "no_understand",
+   "topic": "polite_no",
+   "darija": "Ma fhemtsh",
+   "arabic": "ما فهمتش",
+   "arabic_reviewed": false,
+   "tr": {
+    "en": "I don't understand",
+    "es": "No entiendo",
+    "fr": "Je ne comprends pas",
+    "pt": "Não entendo",
+    "de": "Ich verstehe nicht"
+   },
+   "pron": {
+    "en": "ma f-HEMTSH",
+    "es": "ma f-HEMCH",
+    "fr": "ma f-HÈMTCH",
+    "pt": "ma f-HÊMTCH",
+    "de": "ma f-HEMTSCH"
+   },
+   "reviewed": true,
+   "source": "youssef"
+  },
+  {
+   "id": "shop_howmuch",
+   "topic": "shopping",
+   "darija": "Bshhal?",
+   "arabic": "بشحال؟",
+   "arabic_reviewed": false,
+   "tr": {
+    "en": "How much?",
+    "es": "¿Cuánto cuesta?",
+    "fr": "Combien ?",
+    "pt": "Quanto custa?",
+    "de": "Wie viel?"
+   },
+   "pron": {
+    "en": "b-SH-HAAL?",
+    "es": "bch-HAL?",
+    "fr": "bch-HAL ?",
+    "pt": "bch-HÁL?",
+    "de": "bsch-HAL?"
+   },
+   "reviewed": true,
+   "source": "youssef"
+  },
+  {
+   "id": "shop_expensive",
+   "topic": "shopping",
+   "darija": "Ghali bzaf",
+   "arabic": "غالي بزاف",
+   "arabic_reviewed": false,
+   "tr": {
+    "en": "Too expensive",
+    "es": "Muy caro",
+    "fr": "Trop cher",
+    "pt": "Muito caro",
+    "de": "Zu teuer"
+   },
+   "pron": {
+    "en": "GHAA-lee b-ZAAF",
+    "es": "GHA-li b-SAF",
+    "fr": "RA-li b-ZAF",
+    "pt": "GHÁ-li b-ZÁF",
+    "de": "RA-li b-SAF"
+   },
+   "reviewed": true,
+   "source": "youssef"
+  },
+  {
+   "id": "shop_lower",
+   "topic": "shopping",
+   "darija": "Nqes shwiya",
+   "arabic": "نقص شوية",
+   "arabic_reviewed": false,
+   "tr": {
+    "en": "Lower it a bit",
+    "es": "Bájelo un poco",
+    "fr": "Baisse un peu",
+    "pt": "Abaixa um pouco",
+    "de": "Etwas billiger, bitte"
+   },
+   "pron": {
+    "en": "N-qes SHWEE-ya",
+    "es": "N-kes CHUÍ-ia",
+    "fr": "N-kess CHWI-ya",
+    "pt": "N-kés XUÍ-ia",
+    "de": "N-kes SCHWI-ja"
+   },
+   "reviewed": true,
+   "source": "youssef"
+  },
+  {
+   "id": "shop_alot",
+   "topic": "shopping",
+   "darija": "Bzaf",
+   "arabic": "بزاف",
+   "arabic_reviewed": false,
+   "tr": {
+    "en": "A lot / Very",
+    "es": "Mucho / Muy",
+    "fr": "Beaucoup / Très",
+    "pt": "Muito",
+    "de": "Viel / Sehr"
+   },
+   "pron": {
+    "en": "b-ZAAF",
+    "es": "b-SAF",
+    "fr": "b-ZAF",
+    "pt": "b-ZÁF",
+    "de": "b-SAF"
+   },
+   "reviewed": true,
+   "source": "youssef"
+  },
+  {
+   "id": "price_2",
+   "topic": "prices",
+   "darija": "Zouj drahem",
+   "arabic": "جوج دراهم",
+   "arabic_reviewed": false,
+   "tr": {
+    "en": "2 DH (2 dirhams)",
+    "es": "2 DH (2 dírhams)",
+    "fr": "2 DH (2 dirhams)",
+    "pt": "2 DH (2 dirrãs)",
+    "de": "2 DH (2 Dirham)"
+   },
+   "pron": {
+    "en": "ZOOJ dra-HEM",
+    "es": "SUY dra-HEM",
+    "fr": "ZOUJ dra-HÈM",
+    "pt": "ZÔJ dra-HÉM",
+    "de": "SUSCH dra-HEM"
+   },
+   "reviewed": true,
+   "source": "youssef"
+  },
+  {
+   "id": "price_3",
+   "topic": "prices",
+   "darija": "Tlata drahem",
+   "arabic": "تلاتة دراهم",
+   "arabic_reviewed": false,
+   "tr": {
+    "en": "3 DH (3 dirhams)",
+    "es": "3 DH (3 dírhams)",
+    "fr": "3 DH (3 dirhams)",
+    "pt": "3 DH (3 dirrãs)",
+    "de": "3 DH (3 Dirham)"
+   },
+   "pron": {
+    "en": "TLAA-ta dra-HEM",
+    "es": "TLA-ta dra-HEM",
+    "fr": "TLA-ta dra-HÈM",
+    "pt": "TLÁ-ta dra-HÉM",
+    "de": "TLA-ta dra-HEM"
+   },
+   "reviewed": true,
+   "source": "youssef"
+  },
+  {
+   "id": "price_5",
+   "topic": "prices",
+   "darija": "Khamsa drahem",
+   "arabic": "خمسة دراهم",
+   "arabic_reviewed": false,
+   "tr": {
+    "en": "5 DH (5 dirhams)",
+    "es": "5 DH (5 dírhams)",
+    "fr": "5 DH (5 dirhams)",
+    "pt": "5 DH (5 dirrãs)",
+    "de": "5 DH (5 Dirham)"
+   },
+   "pron": {
+    "en": "KHAM-sa dra-HEM",
+    "es": "JAM-sa dra-HEM",
+    "fr": "KHAM-sa dra-HÈM",
+    "pt": "KHÁM-sa dra-HÉM",
+    "de": "CHAM-sa dra-HEM"
+   },
+   "reviewed": true,
+   "source": "youssef"
+  },
+  {
+   "id": "price_10",
+   "topic": "prices",
+   "darija": "Ashra drahem",
+   "arabic": "عشرة دراهم",
+   "arabic_reviewed": false,
+   "tr": {
+    "en": "10 DH (10 dirhams)",
+    "es": "10 DH (10 dírhams)",
+    "fr": "10 DH (10 dirhams)",
+    "pt": "10 DH (10 dirrãs)",
+    "de": "10 DH (10 Dirham)"
+   },
+   "pron": {
+    "en": "ASH-ra dra-HEM",
+    "es": "ACH-ra dra-HEM",
+    "fr": "ACH-ra dra-HÈM",
+    "pt": "ÁCH-ra dra-HÉM",
+    "de": "ASCH-ra dra-HEM"
+   },
+   "reviewed": true,
+   "source": "youssef"
+  },
+  {
+   "id": "price_11",
+   "topic": "prices",
+   "darija": "Hdash l-derhem",
+   "arabic": "حداش الدرهم",
+   "arabic_reviewed": false,
+   "tr": {
+    "en": "11 DH (11 dirhams)",
+    "es": "11 DH (11 dírhams)",
+    "fr": "11 DH (11 dirhams)",
+    "pt": "11 DH (11 dirrãs)",
+    "de": "11 DH (11 Dirham)"
+   },
+   "pron": {
+    "en": "h-DAASH el-DER-hem",
+    "es": "j-DACH el-DER-jem",
+    "fr": "h-DACH el-DÈR-hèm",
+    "pt": "h-DÁCH el-DÉR-hem",
+    "de": "h-DASCH el-DER-hem"
+   },
+   "reviewed": true,
+   "source": "youssef"
+  },
+  {
+   "id": "price_12",
+   "topic": "prices",
+   "darija": "Tnash l-derhem",
+   "arabic": "طناش الدرهم",
+   "arabic_reviewed": false,
+   "tr": {
+    "en": "12 DH (12 dirhams)",
+    "es": "12 DH (12 dírhams)",
+    "fr": "12 DH (12 dirhams)",
+    "pt": "12 DH (12 dirrãs)",
+    "de": "12 DH (12 Dirham)"
+   },
+   "pron": {
+    "en": "t-NAASH el-DER-hem",
+    "es": "t-NACH el-DER-jem",
+    "fr": "t-NACH el-DÈR-hèm",
+    "pt": "t-NÁCH el-DÉR-hem",
+    "de": "t-NASCH el-DER-hem"
+   },
+   "reviewed": true,
+   "source": "youssef"
+  },
+  {
+   "id": "price_20",
+   "topic": "prices",
+   "darija": "Ashrin derhem",
+   "arabic": "عشرين درهم",
+   "arabic_reviewed": false,
+   "tr": {
+    "en": "20 DH (20 dirhams)",
+    "es": "20 DH (20 dírhams)",
+    "fr": "20 DH (20 dirhams)",
+    "pt": "20 DH (20 dirrãs)",
+    "de": "20 DH (20 Dirham)"
+   },
+   "pron": {
+    "en": "ash-REEN DER-hem",
+    "es": "ach-RIN DER-jem",
+    "fr": "ach-RINE DÈR-hèm",
+    "pt": "ach-RÍN DÉR-hem",
+    "de": "asch-RIN DER-hem"
+   },
+   "reviewed": true,
+   "source": "youssef"
+  },
+  {
+   "id": "price_50",
+   "topic": "prices",
+   "darija": "Khamsin derhem",
+   "arabic": "خمسين درهم",
+   "arabic_reviewed": false,
+   "tr": {
+    "en": "50 DH (50 dirhams)",
+    "es": "50 DH (50 dírhams)",
+    "fr": "50 DH (50 dirhams)",
+    "pt": "50 DH (50 dirrãs)",
+    "de": "50 DH (50 Dirham)"
+   },
+   "pron": {
+    "en": "kham-SEEN DER-hem",
+    "es": "jam-SIN DER-jem",
+    "fr": "kham-SINE DÈR-hèm",
+    "pt": "kham-SÍN DÉR-hem",
+    "de": "cham-SIN DER-hem"
+   },
+   "reviewed": true,
+   "source": "youssef"
+  },
+  {
+   "id": "go_where",
+   "topic": "getting_around",
+   "darija": "Fin kayn…?",
+   "arabic": "فين كاين…؟",
+   "arabic_reviewed": false,
+   "tr": {
+    "en": "Where is…?",
+    "es": "¿Dónde está…?",
+    "fr": "Où est… ?",
+    "pt": "Onde fica…?",
+    "de": "Wo ist…?"
+   },
+   "pron": {
+    "en": "FEEN KAYN…?",
+    "es": "FIN KÁIN…?",
+    "fr": "FINE KAÏNE… ?",
+    "pt": "FÍN KÁIN…?",
+    "de": "FIN KAIN…?"
+   },
+   "reviewed": true,
+   "source": "youssef"
+  },
+  {
+   "id": "go_stop",
+   "topic": "getting_around",
+   "darija": "Wqef hna, afak",
+   "arabic": "وقف هنا، عافاك",
+   "arabic_reviewed": false,
+   "tr": {
+    "en": "Stop here, please",
+    "es": "Pare aquí, por favor",
+    "fr": "Arrête-toi ici, s'il te plaît",
+    "pt": "Pare aqui, por favor",
+    "de": "Halten Sie hier, bitte"
+   },
+   "pron": {
+    "en": "WQEF HNA, AH-fak",
+    "es": "UKEF HNA, A-fak",
+    "fr": "OUKÈF HNA, A-fak",
+    "pt": "UKÉF HNÁ, Á-fak",
+    "de": "WKEF HNA, A-fak"
+   },
+   "reviewed": true,
+   "source": "youssef"
+  },
+  {
+   "id": "go_port",
+   "topic": "getting_around",
+   "darija": "L-mersa",
+   "arabic": "المرسى",
+   "arabic_reviewed": false,
+   "tr": {
+    "en": "The port",
+    "es": "El puerto",
+    "fr": "Le port",
+    "pt": "O porto",
+    "de": "Der Hafen"
+   },
+   "pron": {
+    "en": "el-MER-sa",
+    "es": "el-MER-sa",
+    "fr": "el-MÈR-sa",
+    "pt": "el-MÉR-sa",
+    "de": "el-MER-sa"
+   },
+   "reviewed": true,
+   "source": "youssef"
+  },
+  {
+   "id": "go_medina",
+   "topic": "getting_around",
+   "darija": "L-medina",
+   "arabic": "المدينة",
+   "arabic_reviewed": false,
+   "tr": {
+    "en": "The medina (old town)",
+    "es": "La medina (ciudad vieja)",
+    "fr": "La médina (vieille ville)",
+    "pt": "A medina (cidade velha)",
+    "de": "Die Medina (Altstadt)"
+   },
+   "pron": {
+    "en": "el-meh-DEE-na",
+    "es": "el-me-DI-na",
+    "fr": "el-mé-DI-na",
+    "pt": "el-me-DÍ-na",
+    "de": "el-me-DI-na"
+   },
+   "reviewed": true,
+   "source": "youssef"
+  },
+  {
+   "id": "cafe_tea",
+   "topic": "cafe",
+   "darija": "Atay",
+   "arabic": "أتاي",
+   "arabic_reviewed": false,
+   "tr": {
+    "en": "Mint tea",
+    "es": "Té con menta",
+    "fr": "Thé à la menthe",
+    "pt": "Chá de hortelã",
+    "de": "Minztee"
+   },
+   "pron": {
+    "en": "a-TAY",
+    "es": "a-TÁI",
+    "fr": "a-TAÏ",
+    "pt": "a-TÁI",
+    "de": "a-TAI"
+   },
+   "reviewed": true,
+   "source": "youssef"
+  },
+  {
+   "id": "cafe_coffee",
+   "topic": "cafe",
+   "darija": "Qahwa",
+   "arabic": "قهوة",
+   "arabic_reviewed": false,
+   "tr": {
+    "en": "Coffee",
+    "es": "Café",
+    "fr": "Café",
+    "pt": "Café",
+    "de": "Kaffee"
+   },
+   "pron": {
+    "en": "QAH-wa",
+    "es": "KAH-ua",
+    "fr": "KAH-oua",
+    "pt": "KÁ-ua",
+    "de": "KAH-wa"
+   },
+   "reviewed": true,
+   "source": "youssef"
+  },
+  {
+   "id": "cafe_bill",
+   "topic": "cafe",
+   "darija": "L-hsab, afak",
+   "arabic": "الحساب، عافاك",
+   "arabic_reviewed": false,
+   "tr": {
+    "en": "The bill, please",
+    "es": "La cuenta, por favor",
+    "fr": "L'addition, s'il te plaît",
+    "pt": "A conta, por favor",
+    "de": "Die Rechnung, bitte"
+   },
+   "pron": {
+    "en": "el-h-SAAB, AH-fak",
+    "es": "el-h-SAB, A-fak",
+    "fr": "el-HSAB, A-fak",
+    "pt": "el-h-SÁB, Á-fak",
+    "de": "el-h-SAB, A-fak"
+   },
+   "reviewed": true,
+   "source": "youssef"
+  }
+ ],
+ "tips": [
+  {
+   "id": "tip_dirham_words",
+   "topic": "prices",
+   "reviewed": true,
+   "source": "youssef",
+   "text": {
+    "en": "3 to 10 dirhams: say “drahem” (Tlata drahem). 11 to 19: say “l-derhem” (Hdash l-derhem). 20 and more: say “derhem” (Ashrin derhem).",
+    "es": "De 3 a 10 dírhams se dice “drahem” (Tlata drahem). De 11 a 19, “l-derhem” (Hdash l-derhem). De 20 en adelante, “derhem” (Ashrin derhem).",
+    "fr": "De 3 à 10 dirhams, on dit « drahem » (Tlata drahem). De 11 à 19, « l-derhem » (Hdash l-derhem). À partir de 20, « derhem » (Ashrin derhem).",
+    "pt": "De 3 a 10 dirrãs diz-se “drahem” (Tlata drahem). De 11 a 19, “l-derhem” (Hdash l-derhem). A partir de 20, “derhem” (Ashrin derhem).",
+    "de": "3 bis 10 Dirham: „drahem“ (Tlata drahem). 11 bis 19: „l-derhem“ (Hdash l-derhem). Ab 20: „derhem“ (Ashrin derhem)."
+   }
+  },
+  {
+   "id": "tip_frank",
+   "topic": "prices",
+   "reviewed": true,
+   "source": "youssef",
+   "text": {
+    "en": "Many Moroccans count in “frank”: 100 frank = 1 dirham. So “500 frank” means 5 dirhams, not 500!",
+    "es": "Muchos marroquíes cuentan en “frank”: 100 frank = 1 dírham. Así que “500 frank” son 5 dírhams, ¡no 500!",
+    "fr": "Beaucoup de Marocains comptent en « frank » : 100 frank = 1 dirham. Donc « 500 frank » = 5 dirhams, pas 500 !",
+    "pt": "Muitos marroquinos contam em “frank”: 100 frank = 1 dirrã. Então “500 frank” são 5 dirrãs, não 500!",
+    "de": "Viele Marokkaner rechnen in „Frank“: 100 Frank = 1 Dirham. „500 Frank“ sind also 5 Dirham, nicht 500!"
+   }
+  },
+  {
+   "id": "tip_number3",
+   "topic": "greetings",
+   "reviewed": true,
+   "source": "youssef",
+   "text": {
+    "en": "In text messages, Moroccans write the throat sound “ع” with the number 3 (3achra = ten).",
+    "es": "En los mensajes, los marroquíes escriben el sonido gutural “ع” con el número 3 (3achra = diez).",
+    "fr": "Dans les messages, les Marocains écrivent le son « ع » avec le chiffre 3 (3achra = dix).",
+    "pt": "Nas mensagens, os marroquinos escrevem o som gutural “ع” com o número 3 (3achra = dez).",
+    "de": "In Nachrichten schreiben Marokkaner den Kehllaut „ع“ mit der Zahl 3 (3achra = zehn)."
+   }
+  }
+ ]
+}

@@ -1,0 +1,10 @@
+{
+  "appId": "com.devfoxmy.pocketdarija",
+  "appName": "Pocket Darija",
+  "webDir": "www",
+  "backgroundColor": "#0b3c5d",
+  "android": { "backgroundColor": "#0b3c5d" },
+  "plugins": {
+    "SplashScreen": { "launchAutoHide": false, "backgroundColor": "#0b3c5d", "showSpinner": false }
+  }
+}
