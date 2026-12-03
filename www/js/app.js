@@ -58,10 +58,17 @@ const T = {
 const TOPICS = {
   greetings:['Hello & basics','Saludos y básicos','Salutations & bases','Cumprimentos e básico','Begrüßung & Basics'],
   polite_no:['Saying no politely','Decir no con educación','Dire non poliment','Dizer não com educação','Höflich Nein sagen'],
-  shopping:['Shopping & prices','Compras y precios','Achats & prix','Compras e preços','Einkaufen & Preise'],
+  shopping:['Shopping & bargaining','Compras y regateo','Achats & marchandage','Compras e regatear','Einkaufen & Handeln'],
   prices:['Prices in dirhams','Precios en dírhams','Prix en dirhams','Preços em dirrãs','Preise in Dirham'],
+  numbers:['Numbers','Números','Nombres','Números','Zahlen'],
   getting_around:['Getting around','Moverse','Se déplacer','Deslocar-se','Unterwegs'],
-  cafe:['At the café','En el café','Au café','No café','Im Café'],
+  taxi:['Taxi','Taxi','Taxi','Táxi','Taxi'],
+  directions:['Directions','Direcciones','Directions','Direções','Wegbeschreibung'],
+  cafe:['Café & food','Café y comida','Café & repas','Café e comida','Café & Essen'],
+  hotel:['Hotel & riad','Hotel y riad','Hôtel & riad','Hotel e riad','Hotel & Riad'],
+  emergency:['Emergencies','Emergencias','Urgences','Emergências','Notfälle'],
+  time:['Time & days','Hora y días','Heure & jours','Horas e dias','Zeit & Tage'],
+  culture:['Culture & customs','Cultura y costumbres','Culture & coutumes','Cultura e costumes','Kultur & Bräuche'],
 };
 const L = () => Math.max(0, LANGS.indexOf(S.lang));
 const t = (k) => (T[k] || [k])[L()];
@@ -131,7 +138,7 @@ function openList(mode, topic){
   $('#lTitle').textContent = listTitle;
   const tips = mode === 'fav' ? [] : (C.tips || []).filter(x => x.topic === topic);
   const body = $('#lBody');
-  body.innerHTML = tips.map(x => `<div class="tip">💡 ${esc(x.text[S.lang])}</div>`).join('')
+  body.innerHTML = tips.map(x => `<div class="tip">💡 ${esc(x.text[S.lang])}${x.reviewed ? '' : ` <span class="badge">⚠️ ${t('draft')}</span>`}</div>`).join('')
     + (arr.length ? arr.map(rowHTML).join('') : `<div class="empty">${t('noFav')}</div>`);
   bindRows(body, arr);
   show('list');
