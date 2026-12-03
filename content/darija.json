@@ -2395,25 +2395,32 @@
   {
    "id": "em_sick",
    "topic": "emergency",
-   "darija": "Ana mrid",
-   "arabic": "أنا مريض",
+   "darija": "Ana mrid / mrida",
+   "arabic": "أنا مريض / مريضة",
    "arabic_reviewed": false,
    "tr": {
     "en": "I'm sick",
-    "es": "Estoy enfermo",
+    "es": "Estoy enfermo / enferma",
     "fr": "Je suis malade",
     "pt": "Estou doente",
     "de": "Ich bin krank"
    },
    "pron": {
-    "en": "A-na MREED",
-    "es": "A-na MRID",
-    "fr": "A-na MRID",
-    "pt": "A-na MRID",
-    "de": "A-na MRID"
+    "en": "A-na MREED / MREE-da",
+    "es": "A-na MRID / MRI-da",
+    "fr": "A-na MRID / MRI-da",
+    "pt": "A-na MRÍD / MRÍ-da",
+    "de": "A-na MRID / MRI-da"
    },
    "reviewed": true,
-   "source": "youssef"
+   "source": "youssef",
+   "note": {
+    "en": "“mrid” if you are a man, “mrida” if you are a woman.",
+    "es": "“mrid” si eres hombre, “mrida” si eres mujer.",
+    "fr": "« mrid » si tu es un homme, « mrida » si tu es une femme.",
+    "pt": "“mrid” se és homem, “mrida” se és mulher.",
+    "de": "„mrid“, wenn du ein Mann bist, „mrida“, wenn du eine Frau bist."
+   }
   },
   {
    "id": "em_lostthing",

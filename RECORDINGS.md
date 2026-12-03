@@ -106,7 +106,7 @@ File name = id + `.m4a` (example `greet_thanks.m4a`). Send the files in batches;
 | 99 | `hotel_breakfast.m4a` | **Fuqash l-ftour?** | What time is breakfast? |
 | 100 | `hotel_leaving.m4a` | **Ghadi nkhrej ghedda** | I'm leaving tomorrow |
 | 101 | `em_ambulance.m4a` | **L-ambulans (15)** | Ambulance and firefighters (call 15) |
-| 102 | `em_sick.m4a` | **Ana mrid** | I'm sick |
+| 102 | `em_sick.m4a` | **Ana mrid / mrida** | I'm sick |
 | 103 | `em_lostthing.m4a` | **Tlef liya…** | I lost my… |
 | 104 | `em_callpolice.m4a` | **Ayyet l-bolis!** | Call the police! |
 | 105 | `time_today.m4a` | **L-yum** | Today |
