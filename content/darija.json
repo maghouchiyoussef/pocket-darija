@@ -2919,8 +2919,8 @@
   {
    "id": "tip_righthand",
    "topic": "culture",
-   "reviewed": false,
-   "source": "draft",
+   "reviewed": true,
+   "source": "youssef",
    "text": {
     "en": "Use your right hand to eat, give and receive things.",
     "es": "Usa la mano derecha para comer, dar y recibir cosas.",
@@ -2932,8 +2932,8 @@
   {
    "id": "tip_mosque",
    "topic": "culture",
-   "reviewed": false,
-   "source": "draft",
+   "reviewed": true,
+   "source": "youssef",
    "text": {
     "en": "Most mosques are closed to non-Muslims (the Hassan II mosque in Casablanca can be visited). Dress modestly: shoulders and knees covered.",
     "es": "La mayoría de las mezquitas están cerradas a los no musulmanes (la mezquita Hassan II de Casablanca se puede visitar). Viste con discreción: hombros y rodillas cubiertos.",
@@ -2945,8 +2945,8 @@
   {
    "id": "tip_ramadan",
    "topic": "culture",
-   "reviewed": false,
-   "source": "draft",
+   "reviewed": true,
+   "source": "youssef",
    "text": {
     "en": "During Ramadan, avoid eating, drinking or smoking in the street during the day. Restaurants for tourists stay open.",
     "es": "Durante el Ramadán, evita comer, beber o fumar en la calle durante el día. Los restaurantes para turistas siguen abiertos.",
@@ -2958,8 +2958,8 @@
   {
    "id": "tip_emergency",
    "topic": "emergency",
-   "reviewed": false,
-   "source": "draft",
+   "reviewed": true,
+   "source": "youssef",
    "text": {
     "en": "Emergency numbers in Morocco: Police 19 · Ambulance and firefighters 15.",
     "es": "Números de emergencia en Marruecos: Policía 19 · Ambulancia y bomberos 15.",
