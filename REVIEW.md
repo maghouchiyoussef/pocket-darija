@@ -1,6 +1,6 @@
 # مراجعة الجمل الجديدة (draft)
 
-هادو **90 جملة** كتبتهم أنا، باقي ما تراجعوش (`reviewed: false`). ما كيبانوش فالنسخة ديال Play حتى تقول ليا «صحيح».
+هادو **88 جملة** كتبتهم أنا، باقي ما تراجعوش (`reviewed: false`). ما كيبانوش فالنسخة ديال Play حتى تقول ليا «صحيح».
 
 **كيفاش تراجع:** صيفط ليا غير الرقم ديال السطر والتصحيح، مثلا: `taxi_meter → Shghel l-compteur`. والجمل اللي ما قلتي فيها والو، نعتبرها صحيحة ونقلبها `reviewed: true`.
 
@@ -30,7 +30,7 @@
 | `num_6` | **Stta** | ستة | 6 (six) |
 | `num_7` | **Sbaa** | سبعة | 7 (seven) |
 | `num_8` | **Tmanya** | تمنية | 8 (eight) |
-| `num_9` | **Tsaoud** | تسعود | 9 (nine) |
+
 | `num_10` | **Ashra** | عشرة | 10 (ten) |
 | `num_20` | **Ashrin** | عشرين | 20 (twenty) |
 | `num_30` | **Tlatin** | تلاتين | 30 (thirty) |
@@ -46,7 +46,7 @@
 
 | id | Darija | بالعربية | English |
 |---|---|---|---|
-| `taxi_meter` | **Shghel l-kontor, afak** | شغل الكونتور، عافاك | Turn on the meter, please |
+
 | `taxi_howmuchto` | **Bshhal l…?** | بشحال لـ…؟ | How much to…? |
 | `taxi_takeme` | **Ddini l…, afak** | ديني لـ…، عافاك | Take me to…, please |
 | `taxi_small` | **Taxi sghir** | طاكسي صغير | Petit taxi (inside the city) |

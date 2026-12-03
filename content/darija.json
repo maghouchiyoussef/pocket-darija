@@ -122,11 +122,11 @@
     "de": "Bitte"
    },
    "pron": {
-    "en": "AH-fak",
-    "es": "A-fak",
-    "fr": "A-fak",
-    "pt": "Á-fak",
-    "de": "A-fak"
+    "en": "AA-fak",
+    "es": "AA-fak",
+    "fr": "AA-fak",
+    "pt": "AA-fak",
+    "de": "AA-fak"
    },
    "reviewed": true,
    "source": "youssef"
@@ -1146,7 +1146,7 @@
   {
    "id": "num_9",
    "topic": "numbers",
-   "darija": "Tsaoud",
+   "darija": "Tes3oud",
    "arabic": "تسعود",
    "arabic_reviewed": false,
    "tr": {
@@ -1157,14 +1157,14 @@
     "de": "9 (neun)"
    },
    "pron": {
-    "en": "tsa-OOD",
-    "es": "tsa-UD",
-    "fr": "tsa-OUD",
-    "pt": "tsa-UD",
-    "de": "tsa-UD"
+    "en": "tas-SOOD",
+    "es": "tas-SUD",
+    "fr": "tas-SOUD",
+    "pt": "tas-SUD",
+    "de": "tas-SUD"
    },
-   "reviewed": false,
-   "source": "draft"
+   "reviewed": true,
+   "source": "youssef"
   },
   {
    "id": "num_10",
@@ -1433,11 +1433,11 @@
     "de": "Halten Sie hier, bitte"
    },
    "pron": {
-    "en": "WQEF HNA, AH-fak",
-    "es": "UKEF HNA, A-fak",
-    "fr": "OUKÈF HNA, A-fak",
-    "pt": "UKÉF HNÁ, Á-fak",
-    "de": "WKEF HNA, A-fak"
+    "en": "WQEF HNA, AA-fak",
+    "es": "UKEF HNA, AA-fak",
+    "fr": "OUKÈF HNA, AA-fak",
+    "pt": "UKÉF HNÁ, AA-fak",
+    "de": "WKEF HNA, AA-fak"
    },
    "reviewed": true,
    "source": "youssef"
@@ -1491,8 +1491,8 @@
   {
    "id": "taxi_meter",
    "topic": "taxi",
-   "darija": "Shghel l-kontor, afak",
-   "arabic": "شغل الكونتور، عافاك",
+   "darija": "Khdem l-conteur, afak",
+   "arabic": "خدم الكونتور، عافاك",
    "arabic_reviewed": false,
    "tr": {
     "en": "Turn on the meter, please",
@@ -1502,14 +1502,14 @@
     "de": "Bitte den Taxameter einschalten"
    },
    "pron": {
-    "en": "SHGHEL el-kon-TOR, AH-fak",
-    "es": "CHGHEL el-kon-TOR, A-fak",
-    "fr": "CHREL el-kon-TOR, A-fak",
-    "pt": "XGHEL el-kon-TOR, Á-fak",
-    "de": "SCHREL el-kon-TOR, A-fak"
+    "en": "KHDEM el-kon-TEUR, AA-fak",
+    "es": "JDEM el-kon-TER, AA-fak",
+    "fr": "KHDÈM el-kon-TEUR, AA-fak",
+    "pt": "KHDÉM el-kon-TÊR, AA-fak",
+    "de": "CHDEM el-kon-TÖR, AA-fak"
    },
-   "reviewed": false,
-   "source": "draft"
+   "reviewed": true,
+   "source": "youssef"
   },
   {
    "id": "taxi_howmuchto",
@@ -1548,11 +1548,11 @@
     "de": "Bringen Sie mich zu…, bitte"
    },
    "pron": {
-    "en": "DDEE-nee l…, AH-fak",
-    "es": "DDI-ni l…, A-fak",
-    "fr": "DDI-ni l…, A-fak",
-    "pt": "DDI-ni l…, Á-fak",
-    "de": "DDI-ni l…, A-fak"
+    "en": "DDEE-nee l…, AA-fak",
+    "es": "DDI-ni l…, AA-fak",
+    "fr": "DDI-ni l…, AA-fak",
+    "pt": "DDI-ni l…, AA-fak",
+    "de": "DDI-ni l…, AA-fak"
    },
    "reviewed": false,
    "source": "draft"
@@ -1640,11 +1640,11 @@
     "de": "Langsam, bitte"
    },
    "pron": {
-    "en": "besh-WEE-ya, AH-fak",
-    "es": "bech-UI-ya, A-fak",
-    "fr": "bech-OUI-ya, A-fak",
-    "pt": "bex-UI-ya, Á-fak",
-    "de": "besch-WI-ja, A-fak"
+    "en": "besh-WEE-ya, AA-fak",
+    "es": "bech-UI-ya, AA-fak",
+    "fr": "bech-OUI-ya, AA-fak",
+    "pt": "bex-UI-ya, AA-fak",
+    "de": "besch-WI-ja, AA-fak"
    },
    "reviewed": false,
    "source": "draft"
@@ -1893,11 +1893,11 @@
     "de": "Die Rechnung, bitte"
    },
    "pron": {
-    "en": "el-h-SAAB, AH-fak",
-    "es": "el-h-SAB, A-fak",
-    "fr": "el-HSAB, A-fak",
-    "pt": "el-h-SÁB, Á-fak",
-    "de": "el-h-SAB, A-fak"
+    "en": "el-h-SAAB, AA-fak",
+    "es": "el-h-SAB, AA-fak",
+    "fr": "el-HSAB, AA-fak",
+    "pt": "el-h-SÁB, AA-fak",
+    "de": "el-h-SAB, AA-fak"
    },
    "reviewed": true,
    "source": "youssef"
@@ -1916,11 +1916,11 @@
     "de": "Die Karte, bitte"
    },
    "pron": {
-    "en": "el-MEH-noo, AH-fak",
-    "es": "el-MEH-nu, A-fak",
-    "fr": "el-MEH-nou, A-fak",
-    "pt": "el-MEH-nu, Á-fak",
-    "de": "el-MEH-nu, A-fak"
+    "en": "el-MEH-noo, AA-fak",
+    "es": "el-MEH-nu, AA-fak",
+    "fr": "el-MEH-nou, AA-fak",
+    "pt": "el-MEH-nu, AA-fak",
+    "de": "el-MEH-nu, AA-fak"
    },
    "reviewed": false,
    "source": "draft"
@@ -2077,11 +2077,11 @@
     "de": "Noch eins, bitte"
    },
    "pron": {
-    "en": "WAA-hed AA-khor, AH-fak",
-    "es": "UA-hed A-jor, A-fak",
-    "fr": "OUA-hed A-khor, A-fak",
-    "pt": "UA-hed A-khor, Á-fak",
-    "de": "WA-hed A-chor, A-fak"
+    "en": "WAA-hed AA-khor, AA-fak",
+    "es": "UA-hed A-jor, AA-fak",
+    "fr": "OUA-hed A-khor, AA-fak",
+    "pt": "UA-hed A-khor, AA-fak",
+    "de": "WA-hed A-chor, AA-fak"
    },
    "reviewed": false,
    "source": "draft"
