@@ -14,6 +14,8 @@ out.topics = src.topics.filter(t => used.has(t.id));
 const audioDir = new URL('../www/audio/', import.meta.url);
 const audio = {};
 if (fs.existsSync(audioDir)) for (const f of fs.readdirSync(audioDir)) { const m = f.match(/^(.+)\.(m4a|mp3)$/); if (m) audio[m[1]] = f; }
+// release: only recordings Youssef has approved (content.audio_reviewed)
+if (prod) { const ok = new Set(src.audio_reviewed || []); for (const k of Object.keys(audio)) if (!ok.has(k)) delete audio[k]; }
 out.audio = audio;
 out.build = prod ? 'release' : 'test';
 fs.writeFileSync(new URL('../www/js/content.js', import.meta.url), 'window.CONTENT = ' + JSON.stringify(out) + ';\n');
