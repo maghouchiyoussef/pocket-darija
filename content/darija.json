@@ -3258,5 +3258,36 @@
    }
   }
  },
- "audio_reviewed": []
+ "audio_reviewed": [
+  "cafe_bill",
+  "cafe_tea",
+  "dir_toilet",
+  "em_doctor",
+  "em_help",
+  "em_pharmacy",
+  "em_police",
+  "food_water",
+  "go_stop",
+  "go_where",
+  "greet_bye",
+  "greet_fine",
+  "greet_hello",
+  "greet_howareyou",
+  "greet_no",
+  "greet_ok",
+  "greet_please",
+  "greet_sorry",
+  "greet_thanks",
+  "greet_yes",
+  "no_need",
+  "no_thanks",
+  "no_understand",
+  "shop_expensive",
+  "shop_howmuch",
+  "shop_lower",
+  "shop_tellprice",
+  "taxi_herefine",
+  "taxi_meter",
+  "taxi_takeme"
+ ]
 }
