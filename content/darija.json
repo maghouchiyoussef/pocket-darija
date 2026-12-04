@@ -1935,8 +1935,8 @@
     {
       "id": "food_menu",
       "topic": "cafe",
-      "darija": "L-meni, afak",
-      "arabic": "المني، عافاك",
+      "darija": "Menu, afak",
+      "arabic": "المونو، عافاك",
       "arabic_reviewed": false,
       "tr": {
         "en": "The menu, please",
@@ -1946,11 +1946,11 @@
         "de": "Die Karte, bitte"
       },
       "pron": {
-        "en": "el-MEH-nee, AA-fak",
-        "es": "el-ME-ni, AA-fak",
-        "fr": "el-MÉ-ni, AA-fak",
-        "pt": "el-MÉ-ni, AA-fak",
-        "de": "el-ME-ni, AA-fak"
+        "en": "meh-NU, AA-fak",
+        "es": "me-NU, AA-fak",
+        "fr": "me-NU, AA-fak",
+        "pt": "me-NU, AA-fak",
+        "de": "me-NÜ, AA-fak"
       },
       "reviewed": true,
       "source": "youssef"
