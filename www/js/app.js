@@ -29,6 +29,8 @@ const T = {
   pron:['Say it like','Pronunciación','Prononciation','Pronúncia','Aussprache'],
   means:['Meaning','Significado','Sens','Significado','Bedeutung'],
   arabic:['Arabic script','Escritura árabe','Écriture arabe','Escrita árabe','Arabische Schrift'],
+  driver:['🚕 Show to driver','🚕 Mostrar al conductor','🚕 Montrer au chauffeur','🚕 Mostrar ao motorista','🚕 Dem Fahrer zeigen'],
+  tapClose:['Tap to close','Toca para cerrar','Touchez pour fermer','Toque para fechar','Tippen zum Schließen'],
   play:['🔊 Listen','🔊 Escuchar','🔊 Écouter','🔊 Ouvir','🔊 Anhören'],
   addFav:['☆ Save','☆ Guardar','☆ Enregistrer','☆ Guardar','☆ Merken'],
   isFav:['⭐ Saved','⭐ Guardada','⭐ Enregistrée','⭐ Guardada','⭐ Gemerkt'],
@@ -184,8 +186,9 @@ function renderCard(){
     + `<div><div class="lab">${t('means')}</div><div class="mn">${esc(p.tr[S.lang])}</div></div>`
     + (p.note ? `<div class="note">💡 ${esc(p.note[S.lang])}</div>` : '')
     + (isTest && p.arabic ? `<div><div class="lab">${t('arabic')} (test)</div><div class="ar">${esc(p.arabic)}</div></div>` : '')
-    + `<div class="acts">${audio ? `<button class="btn green" id="cPlay">${t('play')}</button>` : ''}<button class="btn ghost" id="cFav">${isFav(p.id) ? t('isFav') : t('addFav')}</button></div>`;
+    + `<div class="acts">${audio ? `<button class="btn green" id="cPlay">${t('play')}</button>` : ''}${p.arabic ? `<button class="btn" id="cDrv">${t('driver')}</button>` : ''}<button class="btn ghost" id="cFav">${isFav(p.id) ? t('isFav') : t('addFav')}</button></div>`;
   $('#cFav').onclick = () => { toggleFav(p.id); renderCard(); };
+  const db = $('#cDrv'); if(db) db.onclick = () => openDriver(p);
   const pb = $('#cPlay');
   if(pb) pb.onclick = () => { const a = $('#player'); a.src = 'audio/' + audio; a.play().catch(() => {}); };
   $('#cPrev').style.visibility = ci > 0 ? 'visible' : 'hidden';
@@ -335,11 +338,20 @@ function openSettings(){
 }
 $('#sBack').onclick = () => { renderHome(); show('home'); };
 
+// ---------- show to driver ----------
+function openDriver(p){
+  $('#drvAr').textContent = p.arabic; $('#drvLat').textContent = p.darija; $('#drvHint').textContent = t('tapClose');
+  $('#drv').classList.add('show');
+}
+function closeDriver(){ $('#drv').classList.remove('show'); }
+$('#drv').onclick = closeDriver;
+
 // ---------- back button ----------
 try{
   if(N && N.isNative){
     N.App.addListener('backButton', () => {
-      if(cur === 'card') $('#cBack').click();
+      if($('#drv').classList.contains('show')) closeDriver();
+      else if(cur === 'card') $('#cBack').click();
       else if(cur === 'flash') $('#fBack').click();
       else if(cur === 'quiz') $('#qBack').click();
       else if(cur === 'conv') $('#vBack').click();

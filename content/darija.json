@@ -3099,142 +3099,142 @@
       {
         "n": 13,
         "w": "Tlettash",
-        "reviewed": false
+        "reviewed": true
       },
       {
         "n": 14,
         "w": "Rb3tash",
-        "reviewed": false
+        "reviewed": true
       },
       {
         "n": 15,
         "w": "Khmstash",
-        "reviewed": false
+        "reviewed": true
       },
       {
         "n": 16,
         "w": "Settash",
-        "reviewed": false
+        "reviewed": true
       },
       {
         "n": 17,
         "w": "Sb3tash",
-        "reviewed": false
+        "reviewed": true
       },
       {
         "n": 18,
         "w": "Tmentash",
-        "reviewed": false
+        "reviewed": true
       },
       {
         "n": 19,
         "w": "Tsa3tash",
-        "reviewed": false
+        "reviewed": true
       },
       {
         "n": 60,
         "w": "Settin",
-        "reviewed": false
+        "reviewed": true
       },
       {
         "n": 70,
         "w": "Sb3in",
-        "reviewed": false
+        "reviewed": true
       },
       {
         "n": 80,
         "w": "Tmanin",
-        "reviewed": false
+        "reviewed": true
       },
       {
         "n": 90,
         "w": "Tes3in",
-        "reviewed": false
+        "reviewed": true
       },
       {
         "n": 300,
         "w": "Tletmya",
-        "reviewed": false
+        "reviewed": true
       },
       {
         "n": 400,
         "w": "Rb3mya",
-        "reviewed": false
+        "reviewed": true
       },
       {
         "n": 600,
         "w": "Settmya",
-        "reviewed": false
+        "reviewed": true
       },
       {
         "n": 700,
         "w": "Sb3mya",
-        "reviewed": false
+        "reviewed": true
       },
       {
         "n": 800,
         "w": "Tmenmya",
-        "reviewed": false
+        "reviewed": true
       },
       {
         "n": 900,
         "w": "Tes3mya",
-        "reviewed": false
+        "reviewed": true
       },
       {
         "n": 2000,
         "w": "Alfayn",
-        "reviewed": false
+        "reviewed": true
       },
       {
         "n": 3000,
         "w": "Tlat alaf",
-        "reviewed": false
+        "reviewed": true
       },
       {
         "n": 4000,
         "w": "Rb3 alaf",
-        "reviewed": false
+        "reviewed": true
       },
       {
         "n": 5000,
         "w": "Khams alaf",
-        "reviewed": false
+        "reviewed": true
       },
       {
         "n": 6000,
         "w": "Stt alaf",
-        "reviewed": false
+        "reviewed": true
       },
       {
         "n": 7000,
         "w": "Sb3 alaf",
-        "reviewed": false
+        "reviewed": true
       },
       {
         "n": 8000,
         "w": "Tmen alaf",
-        "reviewed": false
+        "reviewed": true
       },
       {
         "n": 9000,
         "w": "Tes3 alaf",
-        "reviewed": false
+        "reviewed": true
       },
       {
         "n": 10000,
         "w": "Ashr alaf",
-        "reviewed": false
+        "reviewed": true
       }
     ],
     "rules": {
       "and": {
         "w": "u",
-        "reviewed": false
+        "reviewed": true
       },
       "dh1": {
         "w": "Derhem",
-        "reviewed": false
+        "reviewed": true
       },
       "dh2": {
         "w": "Zouj drahem",
