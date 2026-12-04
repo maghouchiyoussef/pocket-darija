@@ -1,3293 +1,3379 @@
 {
- "version": 1,
- "topics": [
-  {
-   "id": "greetings",
-   "icon": "👋"
-  },
-  {
-   "id": "polite_no",
-   "icon": "🙅"
-  },
-  {
-   "id": "shopping",
-   "icon": "🛍️"
-  },
-  {
-   "id": "prices",
-   "icon": "💰"
-  },
-  {
-   "id": "numbers",
-   "icon": "🔢"
-  },
-  {
-   "id": "getting_around",
-   "icon": "🗺️"
-  },
-  {
-   "id": "taxi",
-   "icon": "🚕"
-  },
-  {
-   "id": "directions",
-   "icon": "🧭"
-  },
-  {
-   "id": "cafe",
-   "icon": "☕"
-  },
-  {
-   "id": "hotel",
-   "icon": "🏨"
-  },
-  {
-   "id": "emergency",
-   "icon": "🆘"
-  },
-  {
-   "id": "time",
-   "icon": "🕐"
-  },
-  {
-   "id": "culture",
-   "icon": "🕌"
-  }
- ],
- "phrases": [
-  {
-   "id": "greet_hello",
-   "topic": "greetings",
-   "darija": "Salam / Salam alaykum",
-   "arabic": "سلام / السلام عليكم",
-   "arabic_reviewed": false,
-   "tr": {
-    "en": "Hello",
-    "es": "Hola",
-    "fr": "Bonjour",
-    "pt": "Olá",
-    "de": "Hallo"
-   },
-   "pron": {
-    "en": "sa-LAAM / sa-LAAM a-LAY-kum",
-    "es": "sa-LAM / sa-LAM a-LÁI-kum",
-    "fr": "sa-LAM / sa-LAM a-LÈ-koum",
-    "pt": "sa-LAM / sa-LAM a-LÁI-kum",
-    "de": "sa-LAAM / sa-LAAM a-LEI-kum"
-   },
-   "reviewed": true,
-   "source": "youssef",
-   "note": {
-    "en": "“Salam alaykum” is more polite, for elders and shopkeepers.",
-    "es": "“Salam alaykum” es más educado, para mayores y comerciantes.",
-    "fr": "« Salam alaykum » est plus poli, pour les aînés et les commerçants.",
-    "pt": "“Salam alaykum” é mais educado, para os mais velhos e comerciantes.",
-    "de": "„Salam alaykum“ ist höflicher – für Ältere und Händler."
-   }
-  },
-  {
-   "id": "greet_thanks",
-   "topic": "greetings",
-   "darija": "Shukran",
-   "arabic": "شكرا",
-   "arabic_reviewed": false,
-   "tr": {
-    "en": "Thank you",
-    "es": "Gracias",
-    "fr": "Merci",
-    "pt": "Obrigado",
-    "de": "Danke"
-   },
-   "pron": {
-    "en": "SHOO-kran",
-    "es": "CHU-kran",
-    "fr": "CHOU-krane",
-    "pt": "CHU-kran",
-    "de": "SCHU-kran"
-   },
-   "reviewed": true,
-   "source": "youssef"
-  },
-  {
-   "id": "greet_please",
-   "topic": "greetings",
-   "darija": "Afak",
-   "arabic": "عافاك",
-   "arabic_reviewed": false,
-   "tr": {
-    "en": "Please",
-    "es": "Por favor",
-    "fr": "S'il te plaît",
-    "pt": "Por favor",
-    "de": "Bitte"
-   },
-   "pron": {
-    "en": "AA-fak",
-    "es": "AA-fak",
-    "fr": "AA-fak",
-    "pt": "AA-fak",
-    "de": "AA-fak"
-   },
-   "reviewed": true,
-   "source": "youssef"
-  },
-  {
-   "id": "greet_yes",
-   "topic": "greetings",
-   "darija": "Iyeh",
-   "arabic": "إيه",
-   "arabic_reviewed": false,
-   "tr": {
-    "en": "Yes",
-    "es": "Sí",
-    "fr": "Oui",
-    "pt": "Sim",
-    "de": "Ja"
-   },
-   "pron": {
-    "en": "EE-yeh",
-    "es": "Í-ye",
-    "fr": "I-yé",
-    "pt": "Í-ie",
-    "de": "I-jeh"
-   },
-   "reviewed": true,
-   "source": "youssef"
-  },
-  {
-   "id": "greet_no",
-   "topic": "greetings",
-   "darija": "La",
-   "arabic": "لا",
-   "arabic_reviewed": false,
-   "tr": {
-    "en": "No",
-    "es": "No",
-    "fr": "Non",
-    "pt": "Não",
-    "de": "Nein"
-   },
-   "pron": {
-    "en": "LAH",
-    "es": "LA",
-    "fr": "LA",
-    "pt": "LÁ",
-    "de": "LA"
-   },
-   "reviewed": true,
-   "source": "youssef"
-  },
-  {
-   "id": "greet_ok",
-   "topic": "greetings",
-   "darija": "Wakha",
-   "arabic": "واخا",
-   "arabic_reviewed": false,
-   "tr": {
-    "en": "OK",
-    "es": "Vale / De acuerdo",
-    "fr": "D'accord",
-    "pt": "Tá bom",
-    "de": "Okay"
-   },
-   "pron": {
-    "en": "WAH-kha",
-    "es": "UA-ja",
-    "fr": "OUA-kha",
-    "pt": "UÁ-kha",
-    "de": "WA-cha"
-   },
-   "reviewed": true,
-   "source": "youssef"
-  },
-  {
-   "id": "greet_sorry",
-   "topic": "greetings",
-   "darija": "Smeh li",
-   "arabic": "سمح ليا",
-   "arabic_reviewed": false,
-   "tr": {
-    "en": "Sorry / Excuse me",
-    "es": "Perdón / Disculpe",
-    "fr": "Pardon / Excusez-moi",
-    "pt": "Desculpe / Com licença",
-    "de": "Entschuldigung"
-   },
-   "pron": {
-    "en": "SMEH lee",
-    "es": "SMEJ li",
-    "fr": "SMÈH li",
-    "pt": "SMÉ li",
-    "de": "SMEH li"
-   },
-   "reviewed": true,
-   "source": "youssef"
-  },
-  {
-   "id": "greet_bye",
-   "topic": "greetings",
-   "darija": "Bslama",
-   "arabic": "بسلامة",
-   "arabic_reviewed": false,
-   "tr": {
-    "en": "Goodbye",
-    "es": "Adiós",
-    "fr": "Au revoir",
-    "pt": "Tchau",
-    "de": "Tschüss"
-   },
-   "pron": {
-    "en": "b-SLAH-ma",
-    "es": "bs-LA-ma",
-    "fr": "bss-LA-ma",
-    "pt": "bs-LÁ-ma",
-    "de": "bs-LA-ma"
-   },
-   "reviewed": true,
-   "source": "youssef"
-  },
-  {
-   "id": "greet_good",
-   "topic": "greetings",
-   "darija": "Mzyan",
-   "arabic": "مزيان",
-   "arabic_reviewed": false,
-   "tr": {
-    "en": "Good / Great",
-    "es": "Bien / Genial",
-    "fr": "Bien / Super",
-    "pt": "Bom / Ótimo",
-    "de": "Gut / Super"
-   },
-   "pron": {
-    "en": "MZEE-yan",
-    "es": "MZI-ian",
-    "fr": "MZI-yane",
-    "pt": "MZÍ-ian",
-    "de": "MSI-jan"
-   },
-   "reviewed": true,
-   "source": "youssef"
-  },
-  {
-   "id": "greet_howareyou",
-   "topic": "greetings",
-   "darija": "Labas? Kidayr?",
-   "arabic": "لاباس؟ كيداير؟",
-   "arabic_reviewed": false,
-   "tr": {
-    "en": "How are you?",
-    "es": "¿Qué tal?",
-    "fr": "Ça va ?",
-    "pt": "Tudo bem?",
-    "de": "Wie geht's?"
-   },
-   "pron": {
-    "en": "la-BAAS? kee-DAYR?",
-    "es": "la-BAS? ki-DÁIR?",
-    "fr": "la-BAS? ki-DAÏR?",
-    "pt": "la-BAS? ki-DAIR?",
-    "de": "la-BAS? ki-DAIR?"
-   },
-   "reviewed": true,
-   "source": "youssef"
-  },
-  {
-   "id": "greet_fine",
-   "topic": "greetings",
-   "darija": "Labas, l-hamdulillah",
-   "arabic": "لاباس، الحمد لله",
-   "arabic_reviewed": false,
-   "tr": {
-    "en": "I'm fine, thank God",
-    "es": "Bien, gracias a Dios",
-    "fr": "Ça va, Dieu merci",
-    "pt": "Estou bem, graças a Deus",
-    "de": "Gut, Gott sei Dank"
-   },
-   "pron": {
-    "en": "la-BAAS, el-ham-du-LIL-lah",
-    "es": "la-BAS, el-ham-du-LIL-lah",
-    "fr": "la-BAS, el-ham-du-LIL-lah",
-    "pt": "la-BAS, el-ham-du-LIL-lah",
-    "de": "la-BAS, el-ham-du-LIL-lah"
-   },
-   "reviewed": true,
-   "source": "youssef"
-  },
-  {
-   "id": "greet_myname",
-   "topic": "greetings",
-   "darija": "Smiti…",
-   "arabic": "سميتي…",
-   "arabic_reviewed": false,
-   "tr": {
-    "en": "My name is…",
-    "es": "Me llamo…",
-    "fr": "Je m'appelle…",
-    "pt": "Chamo-me…",
-    "de": "Ich heiße…"
-   },
-   "pron": {
-    "en": "SMEE-tee…",
-    "es": "SMI-ti…",
-    "fr": "SMI-ti…",
-    "pt": "SMI-ti…",
-    "de": "SMI-ti…"
-   },
-   "reviewed": true,
-   "source": "youssef"
-  },
-  {
-   "id": "greet_yourname",
-   "topic": "greetings",
-   "darija": "Shnou smiytek?",
-   "arabic": "شنو سميتك؟",
-   "arabic_reviewed": false,
-   "tr": {
-    "en": "What's your name?",
-    "es": "¿Cómo te llamas?",
-    "fr": "Comment tu t'appelles ?",
-    "pt": "Como te chamas?",
-    "de": "Wie heißt du?"
-   },
-   "pron": {
-    "en": "SHNOO smey-TEK?",
-    "es": "CHNU smey-TEK?",
-    "fr": "CHNOU smey-TEK?",
-    "pt": "XNU smey-TEK?",
-    "de": "SCHNU smej-TEK?"
-   },
-   "reviewed": true,
-   "source": "youssef"
-  },
-  {
-   "id": "greet_nice",
-   "topic": "greetings",
-   "darija": "Tsharrafna",
-   "arabic": "تشرفنا",
-   "arabic_reviewed": false,
-   "tr": {
-    "en": "Nice to meet you",
-    "es": "Encantado",
-    "fr": "Enchanté",
-    "pt": "Prazer em conhecer",
-    "de": "Freut mich"
-   },
-   "pron": {
-    "en": "tsha-RRAF-na",
-    "es": "tcha-RRAF-na",
-    "fr": "tcha-RRAF-na",
-    "pt": "txa-RRAF-na",
-    "de": "tscha-RRAF-na"
-   },
-   "reviewed": true,
-   "source": "youssef"
-  },
-  {
-   "id": "greet_welcome",
-   "topic": "greetings",
-   "darija": "Merhba",
-   "arabic": "مرحبا",
-   "arabic_reviewed": false,
-   "tr": {
-    "en": "Welcome",
-    "es": "Bienvenido",
-    "fr": "Bienvenue",
-    "pt": "Bem-vindo",
-    "de": "Willkommen"
-   },
-   "pron": {
-    "en": "mer-HBA",
-    "es": "mer-HBA",
-    "fr": "mer-HBA",
-    "pt": "mer-HBA",
-    "de": "mer-HBA"
-   },
-   "reviewed": true,
-   "source": "youssef"
-  },
-  {
-   "id": "greet_morning",
-   "topic": "greetings",
-   "darija": "Sbah l-khir",
-   "arabic": "صباح الخير",
-   "arabic_reviewed": false,
-   "tr": {
-    "en": "Good morning",
-    "es": "Buenos días",
-    "fr": "Bonjour (le matin)",
-    "pt": "Bom dia",
-    "de": "Guten Morgen"
-   },
-   "pron": {
-    "en": "SBAAH el-KHEER",
-    "es": "SBAH el-JIR",
-    "fr": "SBAH el-KHIR",
-    "pt": "SBAH el-KHIR",
-    "de": "SBAH el-CHIR"
-   },
-   "reviewed": true,
-   "source": "youssef"
-  },
-  {
-   "id": "greet_evening",
-   "topic": "greetings",
-   "darija": "Msa l-khir",
-   "arabic": "مسا الخير",
-   "arabic_reviewed": false,
-   "tr": {
-    "en": "Good evening",
-    "es": "Buenas tardes",
-    "fr": "Bonsoir",
-    "pt": "Boa tarde / Boa noite",
-    "de": "Guten Abend"
-   },
-   "pron": {
-    "en": "MSAA el-KHEER",
-    "es": "MSA el-JIR",
-    "fr": "MSA el-KHIR",
-    "pt": "MSA el-KHIR",
-    "de": "MSA el-CHIR"
-   },
-   "reviewed": true,
-   "source": "youssef"
-  },
-  {
-   "id": "no_thanks",
-   "topic": "polite_no",
-   "darija": "La, shukran",
-   "arabic": "لا، شكرا",
-   "arabic_reviewed": false,
-   "tr": {
-    "en": "No, thank you",
-    "es": "No, gracias",
-    "fr": "Non, merci",
-    "pt": "Não, obrigado",
-    "de": "Nein, danke"
-   },
-   "pron": {
-    "en": "LAH, SHOO-kran",
-    "es": "LA, CHU-kran",
-    "fr": "LA, CHOU-krane",
-    "pt": "LÁ, CHU-kran",
-    "de": "LA, SCHU-kran"
-   },
-   "reviewed": true,
-   "source": "youssef"
-  },
-  {
-   "id": "no_need",
-   "topic": "polite_no",
-   "darija": "Ma bghit walou",
-   "arabic": "ما بغيت والو",
-   "arabic_reviewed": false,
-   "tr": {
-    "en": "I don't need anything",
-    "es": "No necesito nada",
-    "fr": "Je n'ai besoin de rien",
-    "pt": "Não preciso de nada",
-    "de": "Ich brauche nichts"
-   },
-   "pron": {
-    "en": "ma BGHEET wa-LOO",
-    "es": "ma BGHIT ua-LU",
-    "fr": "ma BRIT oua-LOU",
-    "pt": "ma BGHÍT ua-LU",
-    "de": "ma BRIT wa-LU"
-   },
-   "reviewed": true,
-   "source": "youssef"
-  },
-  {
-   "id": "no_understand",
-   "topic": "polite_no",
-   "darija": "Ma fhemtsh",
-   "arabic": "ما فهمتش",
-   "arabic_reviewed": false,
-   "tr": {
-    "en": "I don't understand",
-    "es": "No entiendo",
-    "fr": "Je ne comprends pas",
-    "pt": "Não entendo",
-    "de": "Ich verstehe nicht"
-   },
-   "pron": {
-    "en": "ma f-HEMTSH",
-    "es": "ma f-HEMCH",
-    "fr": "ma f-HÈMTCH",
-    "pt": "ma f-HÊMTCH",
-    "de": "ma f-HEMTSCH"
-   },
-   "reviewed": true,
-   "source": "youssef"
-  },
-  {
-   "id": "shop_howmuch",
-   "topic": "shopping",
-   "darija": "Bshhal?",
-   "arabic": "بشحال؟",
-   "arabic_reviewed": false,
-   "tr": {
-    "en": "How much?",
-    "es": "¿Cuánto cuesta?",
-    "fr": "Combien ?",
-    "pt": "Quanto custa?",
-    "de": "Wie viel?"
-   },
-   "pron": {
-    "en": "b-SH-HAAL?",
-    "es": "bch-HAL?",
-    "fr": "bch-HAL ?",
-    "pt": "bch-HÁL?",
-    "de": "bsch-HAL?"
-   },
-   "reviewed": true,
-   "source": "youssef"
-  },
-  {
-   "id": "shop_tellprice",
-   "topic": "shopping",
-   "darija": "Goul liya t-taman dyal hada / hadi, afak",
-   "arabic": "قول ليا التمن ديال هادا / هادي، عافاك",
-   "arabic_reviewed": false,
-   "tr": {
-    "en": "Tell me the price of this, please",
-    "es": "Dígame el precio de esto, por favor",
-    "fr": "Dis-moi le prix de ça, s'il te plaît",
-    "pt": "Diga-me o preço disto, por favor",
-    "de": "Sagen Sie mir den Preis davon, bitte"
-   },
-   "pron": {
-    "en": "GOOL LEE-ya et-ta-MAN DYAL HAA-da / HAA-dee, AA-fak",
-    "es": "GUL LI-ya et-ta-MAN DYAL HA-da / HA-di, AA-fak",
-    "fr": "GOUL LI-ya et-ta-MAN DYAL HA-da / HA-di, AA-fak",
-    "pt": "GUL LI-ya et-ta-MAN DYAL HA-da / HA-di, AA-fak",
-    "de": "GUL LI-ja et-ta-MAN DJAL HA-da / HA-di, AA-fak"
-   },
-   "note": {
-    "en": "“hada” for a masculine thing, “hadi” for a feminine thing.",
-    "es": "“hada” para algo masculino, “hadi” para algo femenino.",
-    "fr": "« hada » pour une chose masculine, « hadi » pour une chose féminine.",
-    "pt": "“hada” para uma coisa masculina, “hadi” para uma feminina.",
-    "de": "„hada“ für männliche, „hadi“ für weibliche Dinge."
-   },
-   "reviewed": true,
-   "source": "youssef"
-  },
-  {
-   "id": "shop_expensive",
-   "topic": "shopping",
-   "darija": "Ghali bzaf",
-   "arabic": "غالي بزاف",
-   "arabic_reviewed": false,
-   "tr": {
-    "en": "Too expensive",
-    "es": "Muy caro",
-    "fr": "Trop cher",
-    "pt": "Muito caro",
-    "de": "Zu teuer"
-   },
-   "pron": {
-    "en": "GHAA-lee b-ZAAF",
-    "es": "GHA-li b-SAF",
-    "fr": "RA-li b-ZAF",
-    "pt": "GHÁ-li b-ZÁF",
-    "de": "RA-li b-SAF"
-   },
-   "reviewed": true,
-   "source": "youssef"
-  },
-  {
-   "id": "shop_lower",
-   "topic": "shopping",
-   "darija": "Nqes shwiya",
-   "arabic": "نقص شوية",
-   "arabic_reviewed": false,
-   "tr": {
-    "en": "Lower it a bit",
-    "es": "Bájelo un poco",
-    "fr": "Baisse un peu",
-    "pt": "Abaixa um pouco",
-    "de": "Etwas billiger, bitte"
-   },
-   "pron": {
-    "en": "N-qes SHWEE-ya",
-    "es": "N-kes CHUÍ-ia",
-    "fr": "N-kess CHWI-ya",
-    "pt": "N-kés XUÍ-ia",
-    "de": "N-kes SCHWI-ja"
-   },
-   "reviewed": true,
-   "source": "youssef"
-  },
-  {
-   "id": "shop_alot",
-   "topic": "shopping",
-   "darija": "Bzaf",
-   "arabic": "بزاف",
-   "arabic_reviewed": false,
-   "tr": {
-    "en": "A lot / Very",
-    "es": "Mucho / Muy",
-    "fr": "Beaucoup / Très",
-    "pt": "Muito",
-    "de": "Viel / Sehr"
-   },
-   "pron": {
-    "en": "b-ZAAF",
-    "es": "b-SAF",
-    "fr": "b-ZAF",
-    "pt": "b-ZÁF",
-    "de": "b-SAF"
-   },
-   "reviewed": true,
-   "source": "youssef"
-  },
-  {
-   "id": "shop_taketwo",
-   "topic": "shopping",
-   "darija": "Ghadi nakhod jouj",
-   "arabic": "غادي ناخد جوج",
-   "arabic_reviewed": false,
-   "tr": {
-    "en": "I'll take two",
-    "es": "Me llevo dos",
-    "fr": "J'en prends deux",
-    "pt": "Levo dois",
-    "de": "Ich nehme zwei"
-   },
-   "pron": {
-    "en": "GHAA-dee na-KHOD JOOJ",
-    "es": "GHA-di na-JOD YUY",
-    "fr": "RA-di na-KHOD JOUJ",
-    "pt": "GHA-di na-KHOD JUJ",
-    "de": "RA-di na-CHOD DSCHUDSCH"
-   },
-   "reviewed": true,
-   "source": "youssef"
-  },
-  {
-   "id": "shop_giveme",
-   "topic": "shopping",
-   "darija": "Atini…",
-   "arabic": "عطيني…",
-   "arabic_reviewed": false,
-   "tr": {
-    "en": "Give me…",
-    "es": "Deme…",
-    "fr": "Donne-moi…",
-    "pt": "Dê-me…",
-    "de": "Geben Sie mir…"
-   },
-   "pron": {
-    "en": "AA-tee-nee…",
-    "es": "A-ti-ni…",
-    "fr": "A-ti-ni…",
-    "pt": "A-ti-ni…",
-    "de": "A-ti-ni…"
-   },
-   "reviewed": true,
-   "source": "youssef"
-  },
-  {
-   "id": "shop_lastprice",
-   "topic": "shopping",
-   "darija": "Akhir taman?",
-   "arabic": "آخر تمن؟",
-   "arabic_reviewed": false,
-   "tr": {
-    "en": "Last price?",
-    "es": "¿Último precio?",
-    "fr": "Dernier prix ?",
-    "pt": "Último preço?",
-    "de": "Letzter Preis?"
-   },
-   "pron": {
-    "en": "AA-kheer ta-MAN?",
-    "es": "A-jir ta-MAN?",
-    "fr": "A-khir ta-MAN?",
-    "pt": "A-khir ta-MAN?",
-    "de": "A-chir ta-MAN?"
-   },
-   "reviewed": true,
-   "source": "youssef"
-  },
-  {
-   "id": "shop_looking",
-   "topic": "shopping",
-   "darija": "Ghir kanshouf",
-   "arabic": "غير كنشوف",
-   "arabic_reviewed": false,
-   "tr": {
-    "en": "Just looking",
-    "es": "Solo estoy mirando",
-    "fr": "Je regarde seulement",
-    "pt": "Só estou a ver",
-    "de": "Ich schaue nur"
-   },
-   "pron": {
-    "en": "GHEER kan-SHOOF",
-    "es": "GHIR kan-CHUF",
-    "fr": "RIR kan-CHOUF",
-    "pt": "GHIR kan-XUF",
-    "de": "RIR kan-SCHUF"
-   },
-   "reviewed": true,
-   "source": "youssef"
-  },
-  {
-   "id": "shop_this",
-   "topic": "shopping",
-   "darija": "Hadi",
-   "arabic": "هادي",
-   "arabic_reviewed": false,
-   "tr": {
-    "en": "This one",
-    "es": "Este",
-    "fr": "Celui-ci",
-    "pt": "Este",
-    "de": "Dieses hier"
-   },
-   "pron": {
-    "en": "HAA-dee",
-    "es": "HA-di",
-    "fr": "HA-di",
-    "pt": "HA-di",
-    "de": "HA-di"
-   },
-   "reviewed": true,
-   "source": "youssef"
-  },
-  {
-   "id": "shop_card",
-   "topic": "shopping",
-   "darija": "Wash katqbel la carte?",
-   "arabic": "واش كتقبل لاكارط؟",
-   "arabic_reviewed": false,
-   "tr": {
-    "en": "Do you accept cards?",
-    "es": "¿Acepta tarjeta?",
-    "fr": "Vous acceptez la carte ?",
-    "pt": "Aceita cartão?",
-    "de": "Nehmen Sie Karte?"
-   },
-   "pron": {
-    "en": "WASH kat-QBEL la-KART?",
-    "es": "UACH kat-KBEL la-KART?",
-    "fr": "OUACH kat-KBEL la-KART?",
-    "pt": "UAX kat-KBEL la-KART?",
-    "de": "WASCH kat-KBEL la-KART?"
-   },
-   "reviewed": true,
-   "source": "youssef"
-  },
-  {
-   "id": "price_2",
-   "topic": "prices",
-   "darija": "Zouj drahem",
-   "arabic": "جوج دراهم",
-   "arabic_reviewed": false,
-   "tr": {
-    "en": "2 DH (2 dirhams)",
-    "es": "2 DH (2 dírhams)",
-    "fr": "2 DH (2 dirhams)",
-    "pt": "2 DH (2 dirrãs)",
-    "de": "2 DH (2 Dirham)"
-   },
-   "pron": {
-    "en": "ZOOJ dra-HEM",
-    "es": "SUY dra-HEM",
-    "fr": "ZOUJ dra-HÈM",
-    "pt": "ZÔJ dra-HÉM",
-    "de": "SUSCH dra-HEM"
-   },
-   "reviewed": true,
-   "source": "youssef"
-  },
-  {
-   "id": "price_3",
-   "topic": "prices",
-   "darija": "Tlata drahem",
-   "arabic": "تلاتة دراهم",
-   "arabic_reviewed": false,
-   "tr": {
-    "en": "3 DH (3 dirhams)",
-    "es": "3 DH (3 dírhams)",
-    "fr": "3 DH (3 dirhams)",
-    "pt": "3 DH (3 dirrãs)",
-    "de": "3 DH (3 Dirham)"
-   },
-   "pron": {
-    "en": "TLAA-ta dra-HEM",
-    "es": "TLA-ta dra-HEM",
-    "fr": "TLA-ta dra-HÈM",
-    "pt": "TLÁ-ta dra-HÉM",
-    "de": "TLA-ta dra-HEM"
-   },
-   "reviewed": true,
-   "source": "youssef"
-  },
-  {
-   "id": "price_5",
-   "topic": "prices",
-   "darija": "Khamsa drahem",
-   "arabic": "خمسة دراهم",
-   "arabic_reviewed": false,
-   "tr": {
-    "en": "5 DH (5 dirhams)",
-    "es": "5 DH (5 dírhams)",
-    "fr": "5 DH (5 dirhams)",
-    "pt": "5 DH (5 dirrãs)",
-    "de": "5 DH (5 Dirham)"
-   },
-   "pron": {
-    "en": "KHAM-sa dra-HEM",
-    "es": "JAM-sa dra-HEM",
-    "fr": "KHAM-sa dra-HÈM",
-    "pt": "KHÁM-sa dra-HÉM",
-    "de": "CHAM-sa dra-HEM"
-   },
-   "reviewed": true,
-   "source": "youssef"
-  },
-  {
-   "id": "price_10",
-   "topic": "prices",
-   "darija": "Ashra drahem",
-   "arabic": "عشرة دراهم",
-   "arabic_reviewed": false,
-   "tr": {
-    "en": "10 DH (10 dirhams)",
-    "es": "10 DH (10 dírhams)",
-    "fr": "10 DH (10 dirhams)",
-    "pt": "10 DH (10 dirrãs)",
-    "de": "10 DH (10 Dirham)"
-   },
-   "pron": {
-    "en": "ASH-ra dra-HEM",
-    "es": "ACH-ra dra-HEM",
-    "fr": "ACH-ra dra-HÈM",
-    "pt": "ÁCH-ra dra-HÉM",
-    "de": "ASCH-ra dra-HEM"
-   },
-   "reviewed": true,
-   "source": "youssef"
-  },
-  {
-   "id": "price_11",
-   "topic": "prices",
-   "darija": "Hdash l-derhem",
-   "arabic": "حداش الدرهم",
-   "arabic_reviewed": false,
-   "tr": {
-    "en": "11 DH (11 dirhams)",
-    "es": "11 DH (11 dírhams)",
-    "fr": "11 DH (11 dirhams)",
-    "pt": "11 DH (11 dirrãs)",
-    "de": "11 DH (11 Dirham)"
-   },
-   "pron": {
-    "en": "h-DAASH el-DER-hem",
-    "es": "j-DACH el-DER-jem",
-    "fr": "h-DACH el-DÈR-hèm",
-    "pt": "h-DÁCH el-DÉR-hem",
-    "de": "h-DASCH el-DER-hem"
-   },
-   "reviewed": true,
-   "source": "youssef"
-  },
-  {
-   "id": "price_12",
-   "topic": "prices",
-   "darija": "Tnash l-derhem",
-   "arabic": "طناش الدرهم",
-   "arabic_reviewed": false,
-   "tr": {
-    "en": "12 DH (12 dirhams)",
-    "es": "12 DH (12 dírhams)",
-    "fr": "12 DH (12 dirhams)",
-    "pt": "12 DH (12 dirrãs)",
-    "de": "12 DH (12 Dirham)"
-   },
-   "pron": {
-    "en": "t-NAASH el-DER-hem",
-    "es": "t-NACH el-DER-jem",
-    "fr": "t-NACH el-DÈR-hèm",
-    "pt": "t-NÁCH el-DÉR-hem",
-    "de": "t-NASCH el-DER-hem"
-   },
-   "reviewed": true,
-   "source": "youssef"
-  },
-  {
-   "id": "price_20",
-   "topic": "prices",
-   "darija": "Ashrin derhem",
-   "arabic": "عشرين درهم",
-   "arabic_reviewed": false,
-   "tr": {
-    "en": "20 DH (20 dirhams)",
-    "es": "20 DH (20 dírhams)",
-    "fr": "20 DH (20 dirhams)",
-    "pt": "20 DH (20 dirrãs)",
-    "de": "20 DH (20 Dirham)"
-   },
-   "pron": {
-    "en": "ash-REEN DER-hem",
-    "es": "ach-RIN DER-jem",
-    "fr": "ach-RINE DÈR-hèm",
-    "pt": "ach-RÍN DÉR-hem",
-    "de": "asch-RIN DER-hem"
-   },
-   "reviewed": true,
-   "source": "youssef"
-  },
-  {
-   "id": "price_50",
-   "topic": "prices",
-   "darija": "Khamsin derhem",
-   "arabic": "خمسين درهم",
-   "arabic_reviewed": false,
-   "tr": {
-    "en": "50 DH (50 dirhams)",
-    "es": "50 DH (50 dírhams)",
-    "fr": "50 DH (50 dirhams)",
-    "pt": "50 DH (50 dirrãs)",
-    "de": "50 DH (50 Dirham)"
-   },
-   "pron": {
-    "en": "kham-SEEN DER-hem",
-    "es": "jam-SIN DER-jem",
-    "fr": "kham-SINE DÈR-hèm",
-    "pt": "kham-SÍN DÉR-hem",
-    "de": "cham-SIN DER-hem"
-   },
-   "reviewed": true,
-   "source": "youssef"
-  },
-  {
-   "id": "num_4",
-   "topic": "numbers",
-   "darija": "Rb3a",
-   "arabic": "ربعة",
-   "arabic_reviewed": false,
-   "tr": {
-    "en": "4 (four)",
-    "es": "4 (cuatro)",
-    "fr": "4 (quatre)",
-    "pt": "4 (quatro)",
-    "de": "4 (vier)"
-   },
-   "pron": {
-    "en": "RBAA",
-    "es": "RBA",
-    "fr": "RBA",
-    "pt": "RBA",
-    "de": "RBA"
-   },
-   "reviewed": true,
-   "source": "youssef"
-  },
-  {
-   "id": "num_9",
-   "topic": "numbers",
-   "darija": "Tes3oud",
-   "arabic": "تسعود",
-   "arabic_reviewed": false,
-   "tr": {
-    "en": "9 (nine)",
-    "es": "9 (nueve)",
-    "fr": "9 (neuf)",
-    "pt": "9 (nove)",
-    "de": "9 (neun)"
-   },
-   "pron": {
-    "en": "tas-SOOD",
-    "es": "tas-SUD",
-    "fr": "tas-SOUD",
-    "pt": "tas-SUD",
-    "de": "tas-SUD"
-   },
-   "reviewed": true,
-   "source": "youssef"
-  },
-  {
-   "id": "num_0",
-   "topic": "numbers",
-   "darija": "Zero",
-   "arabic": "زيرو",
-   "arabic_reviewed": false,
-   "tr": {
-    "en": "0 (zero)",
-    "es": "0 (cero)",
-    "fr": "0 (zéro)",
-    "pt": "0 (zero)",
-    "de": "0 (null)"
-   },
-   "pron": {
-    "en": "ZE-ro",
-    "es": "SE-ro",
-    "fr": "ZE-ro",
-    "pt": "ZE-ro",
-    "de": "SE-ro"
-   },
-   "reviewed": true,
-   "source": "youssef"
-  },
-  {
-   "id": "num_1",
-   "topic": "numbers",
-   "darija": "Wahed",
-   "arabic": "واحد",
-   "arabic_reviewed": false,
-   "tr": {
-    "en": "1 (one)",
-    "es": "1 (uno)",
-    "fr": "1 (un)",
-    "pt": "1 (um)",
-    "de": "1 (eins)"
-   },
-   "pron": {
-    "en": "WAA-hed",
-    "es": "UA-hed",
-    "fr": "OUA-hed",
-    "pt": "UA-hed",
-    "de": "WA-hed"
-   },
-   "reviewed": true,
-   "source": "youssef"
-  },
-  {
-   "id": "num_2",
-   "topic": "numbers",
-   "darija": "Jouj",
-   "arabic": "جوج",
-   "arabic_reviewed": false,
-   "tr": {
-    "en": "2 (two)",
-    "es": "2 (dos)",
-    "fr": "2 (deux)",
-    "pt": "2 (dois)",
-    "de": "2 (zwei)"
-   },
-   "pron": {
-    "en": "JOOJ",
-    "es": "YUY",
-    "fr": "JOUJ",
-    "pt": "JUJ",
-    "de": "DSCHUDSCH"
-   },
-   "reviewed": true,
-   "source": "youssef"
-  },
-  {
-   "id": "num_3",
-   "topic": "numbers",
-   "darija": "Tlata",
-   "arabic": "تلاتة",
-   "arabic_reviewed": false,
-   "tr": {
-    "en": "3 (three)",
-    "es": "3 (tres)",
-    "fr": "3 (trois)",
-    "pt": "3 (três)",
-    "de": "3 (drei)"
-   },
-   "pron": {
-    "en": "TLAA-ta",
-    "es": "TLA-ta",
-    "fr": "TLA-ta",
-    "pt": "TLA-ta",
-    "de": "TLA-ta"
-   },
-   "reviewed": true,
-   "source": "youssef"
-  },
-  {
-   "id": "num_5",
-   "topic": "numbers",
-   "darija": "Khamsa",
-   "arabic": "خمسة",
-   "arabic_reviewed": false,
-   "tr": {
-    "en": "5 (five)",
-    "es": "5 (cinco)",
-    "fr": "5 (cinq)",
-    "pt": "5 (cinco)",
-    "de": "5 (fünf)"
-   },
-   "pron": {
-    "en": "KHAM-sa",
-    "es": "JAM-sa",
-    "fr": "KHAM-sa",
-    "pt": "KHAM-sa",
-    "de": "CHAM-sa"
-   },
-   "reviewed": true,
-   "source": "youssef"
-  },
-  {
-   "id": "num_6",
-   "topic": "numbers",
-   "darija": "Stta",
-   "arabic": "ستة",
-   "arabic_reviewed": false,
-   "tr": {
-    "en": "6 (six)",
-    "es": "6 (seis)",
-    "fr": "6 (six)",
-    "pt": "6 (seis)",
-    "de": "6 (sechs)"
-   },
-   "pron": {
-    "en": "STTA",
-    "es": "STTA",
-    "fr": "STTA",
-    "pt": "STTA",
-    "de": "STTA"
-   },
-   "reviewed": true,
-   "source": "youssef"
-  },
-  {
-   "id": "num_7",
-   "topic": "numbers",
-   "darija": "Sbaa",
-   "arabic": "سبعة",
-   "arabic_reviewed": false,
-   "tr": {
-    "en": "7 (seven)",
-    "es": "7 (siete)",
-    "fr": "7 (sept)",
-    "pt": "7 (sete)",
-    "de": "7 (sieben)"
-   },
-   "pron": {
-    "en": "SBAA",
-    "es": "SBA",
-    "fr": "SBA",
-    "pt": "SBA",
-    "de": "SBA"
-   },
-   "reviewed": true,
-   "source": "youssef"
-  },
-  {
-   "id": "num_8",
-   "topic": "numbers",
-   "darija": "Tmanya",
-   "arabic": "تمنية",
-   "arabic_reviewed": false,
-   "tr": {
-    "en": "8 (eight)",
-    "es": "8 (ocho)",
-    "fr": "8 (huit)",
-    "pt": "8 (oito)",
-    "de": "8 (acht)"
-   },
-   "pron": {
-    "en": "TMAN-ya",
-    "es": "TMAN-ya",
-    "fr": "TMAN-ya",
-    "pt": "TMAN-ya",
-    "de": "TMAN-ja"
-   },
-   "reviewed": true,
-   "source": "youssef"
-  },
-  {
-   "id": "num_10",
-   "topic": "numbers",
-   "darija": "Ashra",
-   "arabic": "عشرة",
-   "arabic_reviewed": false,
-   "tr": {
-    "en": "10 (ten)",
-    "es": "10 (diez)",
-    "fr": "10 (dix)",
-    "pt": "10 (dez)",
-    "de": "10 (zehn)"
-   },
-   "pron": {
-    "en": "ASH-ra",
-    "es": "ACH-ra",
-    "fr": "ACH-ra",
-    "pt": "AX-ra",
-    "de": "ASCH-ra"
-   },
-   "reviewed": true,
-   "source": "youssef"
-  },
-  {
-   "id": "num_20",
-   "topic": "numbers",
-   "darija": "Ashrin",
-   "arabic": "عشرين",
-   "arabic_reviewed": false,
-   "tr": {
-    "en": "20 (twenty)",
-    "es": "20 (veinte)",
-    "fr": "20 (vingt)",
-    "pt": "20 (vinte)",
-    "de": "20 (zwanzig)"
-   },
-   "pron": {
-    "en": "ash-REEN",
-    "es": "ach-RIN",
-    "fr": "ach-RIN",
-    "pt": "ax-RIN",
-    "de": "asch-RIN"
-   },
-   "reviewed": true,
-   "source": "youssef"
-  },
-  {
-   "id": "num_30",
-   "topic": "numbers",
-   "darija": "Tlatin",
-   "arabic": "تلاتين",
-   "arabic_reviewed": false,
-   "tr": {
-    "en": "30 (thirty)",
-    "es": "30 (treinta)",
-    "fr": "30 (trente)",
-    "pt": "30 (trinta)",
-    "de": "30 (dreißig)"
-   },
-   "pron": {
-    "en": "tla-TEEN",
-    "es": "tla-TIN",
-    "fr": "tla-TIN",
-    "pt": "tla-TIN",
-    "de": "tla-TIN"
-   },
-   "reviewed": true,
-   "source": "youssef"
-  },
-  {
-   "id": "num_40",
-   "topic": "numbers",
-   "darija": "Rebain",
-   "arabic": "ربعين",
-   "arabic_reviewed": false,
-   "tr": {
-    "en": "40 (forty)",
-    "es": "40 (cuarenta)",
-    "fr": "40 (quarante)",
-    "pt": "40 (quarenta)",
-    "de": "40 (vierzig)"
-   },
-   "pron": {
-    "en": "reb-AYN",
-    "es": "reb-ÁIN",
-    "fr": "reb-AÏN",
-    "pt": "reb-AIN",
-    "de": "reb-AIN"
-   },
-   "reviewed": true,
-   "source": "youssef"
-  },
-  {
-   "id": "num_50",
-   "topic": "numbers",
-   "darija": "Khamsin",
-   "arabic": "خمسين",
-   "arabic_reviewed": false,
-   "tr": {
-    "en": "50 (fifty)",
-    "es": "50 (cincuenta)",
-    "fr": "50 (cinquante)",
-    "pt": "50 (cinquenta)",
-    "de": "50 (fünfzig)"
-   },
-   "pron": {
-    "en": "kham-SEEN",
-    "es": "jam-SIN",
-    "fr": "kham-SIN",
-    "pt": "kham-SIN",
-    "de": "cham-SIN"
-   },
-   "reviewed": true,
-   "source": "youssef"
-  },
-  {
-   "id": "num_100",
-   "topic": "numbers",
-   "darija": "Mya",
-   "arabic": "مية",
-   "arabic_reviewed": false,
-   "tr": {
-    "en": "100 (one hundred)",
-    "es": "100 (cien)",
-    "fr": "100 (cent)",
-    "pt": "100 (cem)",
-    "de": "100 (hundert)"
-   },
-   "pron": {
-    "en": "MYA",
-    "es": "MYA",
-    "fr": "MYA",
-    "pt": "MYA",
-    "de": "MJA"
-   },
-   "reviewed": true,
-   "source": "youssef"
-  },
-  {
-   "id": "num_200",
-   "topic": "numbers",
-   "darija": "Mitin",
-   "arabic": "ميتين",
-   "arabic_reviewed": false,
-   "tr": {
-    "en": "200",
-    "es": "200",
-    "fr": "200",
-    "pt": "200",
-    "de": "200"
-   },
-   "pron": {
-    "en": "mee-TEEN",
-    "es": "mi-TIN",
-    "fr": "mi-TIN",
-    "pt": "mi-TIN",
-    "de": "mi-TIN"
-   },
-   "reviewed": true,
-   "source": "youssef"
-  },
-  {
-   "id": "num_500",
-   "topic": "numbers",
-   "darija": "Khamsmya",
-   "arabic": "خمسمية",
-   "arabic_reviewed": false,
-   "tr": {
-    "en": "500",
-    "es": "500",
-    "fr": "500",
-    "pt": "500",
-    "de": "500"
-   },
-   "pron": {
-    "en": "khams-MYA",
-    "es": "jams-MYA",
-    "fr": "khams-MYA",
-    "pt": "khams-MYA",
-    "de": "chams-MJA"
-   },
-   "reviewed": true,
-   "source": "youssef"
-  },
-  {
-   "id": "num_1000",
-   "topic": "numbers",
-   "darija": "Alf",
-   "arabic": "ألف",
-   "arabic_reviewed": false,
-   "tr": {
-    "en": "1000",
-    "es": "1000",
-    "fr": "1000",
-    "pt": "1000",
-    "de": "1000"
-   },
-   "pron": {
-    "en": "ALF",
-    "es": "ALF",
-    "fr": "ALF",
-    "pt": "ALF",
-    "de": "ALF"
-   },
-   "reviewed": true,
-   "source": "youssef"
-  },
-  {
-   "id": "num_frank1000",
-   "topic": "numbers",
-   "darija": "Alf frank (= 10 DH)",
-   "arabic": "ألف فرنك",
-   "arabic_reviewed": false,
-   "tr": {
-    "en": "1000 frank = 10 dirhams",
-    "es": "1000 frank = 10 dírhams",
-    "fr": "1000 frank = 10 dirhams",
-    "pt": "1000 frank = 10 dirrãs",
-    "de": "1000 Frank = 10 Dirham"
-   },
-   "pron": {
-    "en": "ALF FRANK",
-    "es": "ALF FRANK",
-    "fr": "ALF FRANK",
-    "pt": "ALF FRANK",
-    "de": "ALF FRANK"
-   },
-   "reviewed": true,
-   "source": "youssef"
-  },
-  {
-   "id": "go_where",
-   "topic": "getting_around",
-   "darija": "Fin kayn…?",
-   "arabic": "فين كاين…؟",
-   "arabic_reviewed": false,
-   "tr": {
-    "en": "Where is…?",
-    "es": "¿Dónde está…?",
-    "fr": "Où est… ?",
-    "pt": "Onde fica…?",
-    "de": "Wo ist…?"
-   },
-   "pron": {
-    "en": "FEEN KAYN…?",
-    "es": "FIN KÁIN…?",
-    "fr": "FINE KAÏNE… ?",
-    "pt": "FÍN KÁIN…?",
-    "de": "FIN KAIN…?"
-   },
-   "reviewed": true,
-   "source": "youssef"
-  },
-  {
-   "id": "go_stop",
-   "topic": "getting_around",
-   "darija": "Wqef hna, afak",
-   "arabic": "وقف هنا، عافاك",
-   "arabic_reviewed": false,
-   "tr": {
-    "en": "Stop here, please",
-    "es": "Pare aquí, por favor",
-    "fr": "Arrête-toi ici, s'il te plaît",
-    "pt": "Pare aqui, por favor",
-    "de": "Halten Sie hier, bitte"
-   },
-   "pron": {
-    "en": "WQEF HNA, AA-fak",
-    "es": "UKEF HNA, AA-fak",
-    "fr": "OUKÈF HNA, AA-fak",
-    "pt": "UKÉF HNÁ, AA-fak",
-    "de": "WKEF HNA, AA-fak"
-   },
-   "reviewed": true,
-   "source": "youssef"
-  },
-  {
-   "id": "go_port",
-   "topic": "getting_around",
-   "darija": "L-mersa",
-   "arabic": "المرسى",
-   "arabic_reviewed": false,
-   "tr": {
-    "en": "The port",
-    "es": "El puerto",
-    "fr": "Le port",
-    "pt": "O porto",
-    "de": "Der Hafen"
-   },
-   "pron": {
-    "en": "el-MER-sa",
-    "es": "el-MER-sa",
-    "fr": "el-MÈR-sa",
-    "pt": "el-MÉR-sa",
-    "de": "el-MER-sa"
-   },
-   "reviewed": true,
-   "source": "youssef"
-  },
-  {
-   "id": "go_medina",
-   "topic": "getting_around",
-   "darija": "L-medina",
-   "arabic": "المدينة",
-   "arabic_reviewed": false,
-   "tr": {
-    "en": "The medina (old town)",
-    "es": "La medina (ciudad vieja)",
-    "fr": "La médina (vieille ville)",
-    "pt": "A medina (cidade velha)",
-    "de": "Die Medina (Altstadt)"
-   },
-   "pron": {
-    "en": "el-meh-DEE-na",
-    "es": "el-me-DI-na",
-    "fr": "el-mé-DI-na",
-    "pt": "el-me-DÍ-na",
-    "de": "el-me-DI-na"
-   },
-   "reviewed": true,
-   "source": "youssef"
-  },
-  {
-   "id": "taxi_meter",
-   "topic": "taxi",
-   "darija": "Khdem l-conteur, afak",
-   "arabic": "خدم الكونتور، عافاك",
-   "arabic_reviewed": false,
-   "tr": {
-    "en": "Turn on the meter, please",
-    "es": "Ponga el taxímetro, por favor",
-    "fr": "Mets le compteur, s'il te plaît",
-    "pt": "Ligue o taxímetro, por favor",
-    "de": "Bitte den Taxameter einschalten"
-   },
-   "pron": {
-    "en": "KHDEM el-kon-TEUR, AA-fak",
-    "es": "JDEM el-kon-TER, AA-fak",
-    "fr": "KHDÈM el-kon-TEUR, AA-fak",
-    "pt": "KHDÉM el-kon-TÊR, AA-fak",
-    "de": "CHDEM el-kon-TÖR, AA-fak"
-   },
-   "reviewed": true,
-   "source": "youssef"
-  },
-  {
-   "id": "taxi_howmuchto",
-   "topic": "taxi",
-   "darija": "Bshhal l…?",
-   "arabic": "بشحال لـ…؟",
-   "arabic_reviewed": false,
-   "tr": {
-    "en": "How much to…?",
-    "es": "¿Cuánto cuesta hasta…?",
-    "fr": "C'est combien pour aller à… ?",
-    "pt": "Quanto custa até…?",
-    "de": "Wie viel kostet es bis…?"
-   },
-   "pron": {
-    "en": "b-sh-HAAL l…?",
-    "es": "b-ch-HAL l…?",
-    "fr": "b-ch-HAL l…?",
-    "pt": "b-x-HAL l…?",
-    "de": "b-sch-HAL l…?"
-   },
-   "reviewed": true,
-   "source": "youssef"
-  },
-  {
-   "id": "taxi_takeme",
-   "topic": "taxi",
-   "darija": "Ddini l-had l-blassa, afak",
-   "arabic": "ديني لهاد البلاصة، عافاك",
-   "arabic_reviewed": false,
-   "tr": {
-    "en": "Take me to this place, please (show the address)",
-    "es": "Lléveme a este lugar, por favor (enseñe la dirección)",
-    "fr": "Emmène-moi à cet endroit, s'il te plaît (montre l'adresse)",
-    "pt": "Leve-me a este lugar, por favor (mostre a morada)",
-    "de": "Bringen Sie mich zu diesem Ort, bitte (Adresse zeigen)"
-   },
-   "pron": {
-    "en": "DDEE-nee l-HAD el-BLAS-sa, AA-fak",
-    "es": "DDI-ni l-HAD el-BLAS-sa, AA-fak",
-    "fr": "DDI-ni l-HAD el-BLAS-sa, AA-fak",
-    "pt": "DDI-ni l-HAD el-BLAS-sa, AA-fak",
-    "de": "DDI-ni l-HAD el-BLAS-sa, AA-fak"
-   },
-   "reviewed": true,
-   "source": "youssef"
-  },
-  {
-   "id": "taxi_small",
-   "topic": "taxi",
-   "darija": "Taxi sghir",
-   "arabic": "طاكسي صغير",
-   "arabic_reviewed": false,
-   "tr": {
-    "en": "Petit taxi (inside the city)",
-    "es": "Taxi pequeño (dentro de la ciudad)",
-    "fr": "Petit taxi (en ville)",
-    "pt": "Táxi pequeno (dentro da cidade)",
-    "de": "Kleines Taxi (in der Stadt)"
-   },
-   "pron": {
-    "en": "TAK-see SGHEER",
-    "es": "TAK-si SGHIR",
-    "fr": "TAK-si SRIR",
-    "pt": "TAK-si SGHIR",
-    "de": "TAK-si SRIR"
-   },
-   "reviewed": true,
-   "source": "youssef"
-  },
-  {
-   "id": "taxi_big",
-   "topic": "taxi",
-   "darija": "Taxi kbir",
-   "arabic": "طاكسي كبير",
-   "arabic_reviewed": false,
-   "tr": {
-    "en": "Grand taxi (to other towns, regions or far neighborhoods)",
-    "es": "Taxi grande (a otras ciudades, regiones o barrios lejanos)",
-    "fr": "Grand taxi (vers d'autres villes, régions ou quartiers éloignés)",
-    "pt": "Táxi grande (para outras cidades, regiões ou bairros distantes)",
-    "de": "Großes Taxi (in andere Städte, Regionen oder entfernte Viertel)"
-   },
-   "pron": {
-    "en": "TAK-see KBEER",
-    "es": "TAK-si KBIR",
-    "fr": "TAK-si KBIR",
-    "pt": "TAK-si KBIR",
-    "de": "TAK-si KBIR"
-   },
-   "reviewed": true,
-   "source": "youssef"
-  },
-  {
-   "id": "taxi_herefine",
-   "topic": "taxi",
-   "darija": "Ghir hna, afak",
-   "arabic": "غير هنا، عافاك",
-   "arabic_reviewed": false,
-   "tr": {
-    "en": "Right here, please",
-    "es": "Aquí mismo, por favor",
-    "fr": "Juste ici, s'il te plaît",
-    "pt": "Mesmo aqui, por favor",
-    "de": "Genau hier, bitte"
-   },
-   "pron": {
-    "en": "GHEER HNA, AA-fak",
-    "es": "GHIR HNA, AA-fak",
-    "fr": "RIR HNA, AA-fak",
-    "pt": "GHIR HNA, AA-fak",
-    "de": "RIR HNA, AA-fak"
-   },
-   "reviewed": true,
-   "source": "youssef"
-  },
-  {
-   "id": "taxi_slowly",
-   "topic": "taxi",
-   "darija": "Beshwiya, afak",
-   "arabic": "بشوية، عافاك",
-   "arabic_reviewed": false,
-   "tr": {
-    "en": "Slowly, please",
-    "es": "Despacio, por favor",
-    "fr": "Doucement, s'il te plaît",
-    "pt": "Devagar, por favor",
-    "de": "Langsam, bitte"
-   },
-   "pron": {
-    "en": "besh-WEE-ya, AA-fak",
-    "es": "bech-UI-ya, AA-fak",
-    "fr": "bech-OUI-ya, AA-fak",
-    "pt": "bex-UI-ya, AA-fak",
-    "de": "besch-WI-ja, AA-fak"
-   },
-   "reviewed": true,
-   "source": "youssef"
-  },
-  {
-   "id": "dir_far",
-   "topic": "directions",
-   "darija": "B3id",
-   "arabic": "بعيد",
-   "arabic_reviewed": false,
-   "tr": {
-    "en": "Far",
-    "es": "Lejos",
-    "fr": "Loin",
-    "pt": "Longe",
-    "de": "Weit"
-   },
-   "pron": {
-    "en": "b-AYD",
-    "es": "b-ÁID",
-    "fr": "b-AÏD",
-    "pt": "b-AID",
-    "de": "b-AID"
-   },
-   "reviewed": true,
-   "source": "youssef"
-  },
-  {
-   "id": "dir_isitfar",
-   "topic": "directions",
-   "darija": "Wash b3id?",
-   "arabic": "واش بعيد؟",
-   "arabic_reviewed": false,
-   "tr": {
-    "en": "Is it far?",
-    "es": "¿Está lejos?",
-    "fr": "C'est loin ?",
-    "pt": "É longe?",
-    "de": "Ist es weit?"
-   },
-   "pron": {
-    "en": "WASH b-AYD?",
-    "es": "UACH b-ÁID?",
-    "fr": "OUACH b-AÏD?",
-    "pt": "UAX b-AID?",
-    "de": "WASCH b-AID?"
-   },
-   "reviewed": true,
-   "source": "youssef"
-  },
-  {
-   "id": "dir_right",
-   "topic": "directions",
-   "darija": "L-limen",
-   "arabic": "لليمن",
-   "arabic_reviewed": false,
-   "tr": {
-    "en": "To the right",
-    "es": "A la derecha",
-    "fr": "À droite",
-    "pt": "À direita",
-    "de": "Nach rechts"
-   },
-   "pron": {
-    "en": "el-LEE-men",
-    "es": "el-LI-men",
-    "fr": "el-LI-men",
-    "pt": "el-LI-men",
-    "de": "el-LI-men"
-   },
-   "reviewed": true,
-   "source": "youssef"
-  },
-  {
-   "id": "dir_left",
-   "topic": "directions",
-   "darija": "L-lisser",
-   "arabic": "لليسر",
-   "arabic_reviewed": false,
-   "tr": {
-    "en": "To the left",
-    "es": "A la izquierda",
-    "fr": "À gauche",
-    "pt": "À esquerda",
-    "de": "Nach links"
-   },
-   "pron": {
-    "en": "el-LEE-ser",
-    "es": "el-LI-ser",
-    "fr": "el-LI-ser",
-    "pt": "el-LI-ser",
-    "de": "el-LI-ser"
-   },
-   "reviewed": true,
-   "source": "youssef"
-  },
-  {
-   "id": "dir_straight",
-   "topic": "directions",
-   "darija": "Nishan",
-   "arabic": "نيشان",
-   "arabic_reviewed": false,
-   "tr": {
-    "en": "Straight ahead",
-    "es": "Todo recto",
-    "fr": "Tout droit",
-    "pt": "Sempre em frente",
-    "de": "Geradeaus"
-   },
-   "pron": {
-    "en": "nee-SHAAN",
-    "es": "ni-CHAN",
-    "fr": "ni-CHAN",
-    "pt": "ni-XAN",
-    "de": "ni-SCHAN"
-   },
-   "reviewed": true,
-   "source": "youssef"
-  },
-  {
-   "id": "dir_near",
-   "topic": "directions",
-   "darija": "Qrib",
-   "arabic": "قريب",
-   "arabic_reviewed": false,
-   "tr": {
-    "en": "Near",
-    "es": "Cerca",
-    "fr": "Près",
-    "pt": "Perto",
-    "de": "Nah"
-   },
-   "pron": {
-    "en": "QREEB",
-    "es": "KRIB",
-    "fr": "KRIB",
-    "pt": "KRIB",
-    "de": "KRIB"
-   },
-   "reviewed": true,
-   "source": "youssef"
-  },
-  {
-   "id": "dir_lost",
-   "topic": "directions",
-   "darija": "Tlft",
-   "arabic": "تلفت",
-   "arabic_reviewed": false,
-   "tr": {
-    "en": "I'm lost",
-    "es": "Me he perdido",
-    "fr": "Je suis perdu",
-    "pt": "Estou perdido",
-    "de": "Ich habe mich verlaufen"
-   },
-   "pron": {
-    "en": "TLEFT",
-    "es": "TLEFT",
-    "fr": "TLEFT",
-    "pt": "TLEFT",
-    "de": "TLEFT"
-   },
-   "reviewed": true,
-   "source": "youssef"
-  },
-  {
-   "id": "dir_toilet",
-   "topic": "directions",
-   "darija": "Fin kayna t-twalit?",
-   "arabic": "فين كاينة الطواليت؟",
-   "arabic_reviewed": false,
-   "tr": {
-    "en": "Where is the toilet?",
-    "es": "¿Dónde está el baño?",
-    "fr": "Où sont les toilettes ?",
-    "pt": "Onde fica a casa de banho?",
-    "de": "Wo ist die Toilette?"
-   },
-   "pron": {
-    "en": "FEEN KAY-na et-twa-LEET?",
-    "es": "FIN KÁI-na et-tua-LIT?",
-    "fr": "FIN KAÏ-na et-toua-LIT?",
-    "pt": "FIN KAI-na et-tua-LIT?",
-    "de": "FIN KAI-na et-twa-LIT?"
-   },
-   "reviewed": true,
-   "source": "youssef"
-  },
-  {
-   "id": "cafe_tea",
-   "topic": "cafe",
-   "darija": "Atay",
-   "arabic": "أتاي",
-   "arabic_reviewed": false,
-   "tr": {
-    "en": "Mint tea",
-    "es": "Té con menta",
-    "fr": "Thé à la menthe",
-    "pt": "Chá de hortelã",
-    "de": "Minztee"
-   },
-   "pron": {
-    "en": "a-TAY",
-    "es": "a-TÁI",
-    "fr": "a-TAÏ",
-    "pt": "a-TÁI",
-    "de": "a-TAI"
-   },
-   "reviewed": true,
-   "source": "youssef"
-  },
-  {
-   "id": "cafe_coffee",
-   "topic": "cafe",
-   "darija": "Qahwa",
-   "arabic": "قهوة",
-   "arabic_reviewed": false,
-   "tr": {
-    "en": "Coffee",
-    "es": "Café",
-    "fr": "Café",
-    "pt": "Café",
-    "de": "Kaffee"
-   },
-   "pron": {
-    "en": "QAH-wa",
-    "es": "KAH-ua",
-    "fr": "KAH-oua",
-    "pt": "KÁ-ua",
-    "de": "KAH-wa"
-   },
-   "reviewed": true,
-   "source": "youssef"
-  },
-  {
-   "id": "cafe_bill",
-   "topic": "cafe",
-   "darija": "L-hsab, afak",
-   "arabic": "الحساب، عافاك",
-   "arabic_reviewed": false,
-   "tr": {
-    "en": "The bill, please",
-    "es": "La cuenta, por favor",
-    "fr": "L'addition, s'il te plaît",
-    "pt": "A conta, por favor",
-    "de": "Die Rechnung, bitte"
-   },
-   "pron": {
-    "en": "el-h-SAAB, AA-fak",
-    "es": "el-h-SAB, AA-fak",
-    "fr": "el-HSAB, AA-fak",
-    "pt": "el-h-SÁB, AA-fak",
-    "de": "el-h-SAB, AA-fak"
-   },
-   "reviewed": true,
-   "source": "youssef"
-  },
-  {
-   "id": "food_menu",
-   "topic": "cafe",
-   "darija": "L-menu, afak",
-   "arabic": "المينو، عافاك",
-   "arabic_reviewed": false,
-   "tr": {
-    "en": "The menu, please",
-    "es": "La carta, por favor",
-    "fr": "Le menu, s'il te plaît",
-    "pt": "O menu, por favor",
-    "de": "Die Karte, bitte"
-   },
-   "pron": {
-    "en": "el-MEH-noo, AA-fak",
-    "es": "el-MEH-nu, AA-fak",
-    "fr": "el-MEH-nou, AA-fak",
-    "pt": "el-MEH-nu, AA-fak",
-    "de": "el-MEH-nu, AA-fak"
-   },
-   "reviewed": true,
-   "source": "youssef"
-  },
-  {
-   "id": "food_nosugar",
-   "topic": "cafe",
-   "darija": "Bla sokkar",
-   "arabic": "بلا سكر",
-   "arabic_reviewed": false,
-   "tr": {
-    "en": "No sugar",
-    "es": "Sin azúcar",
-    "fr": "Sans sucre",
-    "pt": "Sem açúcar",
-    "de": "Ohne Zucker"
-   },
-   "pron": {
-    "en": "BLA SOK-kar",
-    "es": "BLA SOK-kar",
-    "fr": "BLA SOK-kar",
-    "pt": "BLA SOK-kar",
-    "de": "BLA SOK-kar"
-   },
-   "reviewed": true,
-   "source": "youssef"
-  },
-  {
-   "id": "food_water",
-   "topic": "cafe",
-   "darija": "L-ma",
-   "arabic": "الما",
-   "arabic_reviewed": false,
-   "tr": {
-    "en": "Water",
-    "es": "Agua",
-    "fr": "De l'eau",
-    "pt": "Água",
-    "de": "Wasser"
-   },
-   "pron": {
-    "en": "el-MAA",
-    "es": "el-MA",
-    "fr": "el-MA",
-    "pt": "el-MA",
-    "de": "el-MA"
-   },
-   "reviewed": true,
-   "source": "youssef"
-  },
-  {
-   "id": "food_bottle",
-   "topic": "cafe",
-   "darija": "Qer3a dyal l-ma",
-   "arabic": "قرعة ديال الما",
-   "arabic_reviewed": false,
-   "tr": {
-    "en": "A bottle of water",
-    "es": "Una botella de agua",
-    "fr": "Une bouteille d'eau",
-    "pt": "Uma garrafa de água",
-    "de": "Eine Flasche Wasser"
-   },
-   "pron": {
-    "en": "QER-a DYAL el-MAA",
-    "es": "KER-a DYAL el-MA",
-    "fr": "KER-a DYAL el-MA",
-    "pt": "KER-a DYAL el-MA",
-    "de": "KER-a DJAL el-MA"
-   },
-   "reviewed": true,
-   "source": "youssef"
-  },
-  {
-   "id": "food_delicious",
-   "topic": "cafe",
-   "darija": "Bnin",
-   "arabic": "بنين",
-   "arabic_reviewed": false,
-   "tr": {
-    "en": "Delicious",
-    "es": "Delicioso",
-    "fr": "Délicieux",
-    "pt": "Delicioso",
-    "de": "Lecker"
-   },
-   "pron": {
-    "en": "BNEEN",
-    "es": "BNIN",
-    "fr": "BNIN",
-    "pt": "BNIN",
-    "de": "BNIN"
-   },
-   "reviewed": true,
-   "source": "youssef"
-  },
-  {
-   "id": "food_nomeat",
-   "topic": "cafe",
-   "darija": "Ma kanakoulsh l-lham",
-   "arabic": "ما كناكلش اللحم",
-   "arabic_reviewed": false,
-   "tr": {
-    "en": "I don't eat meat",
-    "es": "No como carne",
-    "fr": "Je ne mange pas de viande",
-    "pt": "Não como carne",
-    "de": "Ich esse kein Fleisch"
-   },
-   "pron": {
-    "en": "ma ka-na-KOOLSH el-LHAM",
-    "es": "ma ka-na-KULCH el-LHAM",
-    "fr": "ma ka-na-KOULCH el-LHAM",
-    "pt": "ma ka-na-KULX el-LHAM",
-    "de": "ma ka-na-KULSCH el-LHAM"
-   },
-   "reviewed": true,
-   "source": "youssef"
-  },
-  {
-   "id": "food_notspicy",
-   "topic": "cafe",
-   "darija": "Bla l-har",
-   "arabic": "بلا الحار",
-   "arabic_reviewed": false,
-   "tr": {
-    "en": "Not spicy",
-    "es": "Sin picante",
-    "fr": "Pas piquant",
-    "pt": "Sem picante",
-    "de": "Nicht scharf"
-   },
-   "pron": {
-    "en": "BLA el-HAAR",
-    "es": "BLA el-HAR",
-    "fr": "BLA el-HAR",
-    "pt": "BLA el-HAR",
-    "de": "BLA el-HAR"
-   },
-   "reviewed": true,
-   "source": "youssef"
-  },
-  {
-   "id": "food_another",
-   "topic": "cafe",
-   "darija": "Wahed akhor, afak",
-   "arabic": "واحد آخور، عافاك",
-   "arabic_reviewed": false,
-   "tr": {
-    "en": "One more, please",
-    "es": "Otro, por favor",
-    "fr": "Un autre, s'il te plaît",
-    "pt": "Mais um, por favor",
-    "de": "Noch eins, bitte"
-   },
-   "pron": {
-    "en": "WAA-hed AA-khor, AA-fak",
-    "es": "UA-hed A-jor, AA-fak",
-    "fr": "OUA-hed A-khor, AA-fak",
-    "pt": "UA-hed A-khor, AA-fak",
-    "de": "WA-hed A-chor, AA-fak"
-   },
-   "reviewed": true,
-   "source": "youssef"
-  },
-  {
-   "id": "hotel_booking",
-   "topic": "hotel",
-   "darija": "Andi reservation",
-   "arabic": "عندي ريزيرفاسيون",
-   "arabic_reviewed": false,
-   "tr": {
-    "en": "I have a reservation",
-    "es": "Tengo una reserva",
-    "fr": "J'ai une réservation",
-    "pt": "Tenho uma reserva",
-    "de": "Ich habe eine Reservierung"
-   },
-   "pron": {
-    "en": "AN-dee re-zer-va-SYON",
-    "es": "AN-di re-ser-va-SYON",
-    "fr": "AN-di re-zer-va-SYON",
-    "pt": "AN-di re-zer-va-SYON",
-    "de": "AN-di re-ser-va-SJON"
-   },
-   "reviewed": true,
-   "source": "youssef"
-  },
-  {
-   "id": "hotel_room",
-   "topic": "hotel",
-   "darija": "L-bit",
-   "arabic": "البيت",
-   "arabic_reviewed": false,
-   "tr": {
-    "en": "The room",
-    "es": "La habitación",
-    "fr": "La chambre",
-    "pt": "O quarto",
-    "de": "Das Zimmer"
-   },
-   "pron": {
-    "en": "el-BEET",
-    "es": "el-BIT",
-    "fr": "el-BIT",
-    "pt": "el-BIT",
-    "de": "el-BIT"
-   },
-   "reviewed": true,
-   "source": "youssef"
-  },
-  {
-   "id": "hotel_key",
-   "topic": "hotel",
-   "darija": "S-sarut",
-   "arabic": "الساروت",
-   "arabic_reviewed": false,
-   "tr": {
-    "en": "The key",
-    "es": "La llave",
-    "fr": "La clé",
-    "pt": "A chave",
-    "de": "Der Schlüssel"
-   },
-   "pron": {
-    "en": "es-sa-ROOT",
-    "es": "es-sa-RUT",
-    "fr": "es-sa-ROUT",
-    "pt": "es-sa-RUT",
-    "de": "es-sa-RUT"
-   },
-   "reviewed": true,
-   "source": "youssef"
-  },
-  {
-   "id": "hotel_wifi",
-   "topic": "hotel",
-   "darija": "Shnu l-code dyal l-wifi?",
-   "arabic": "شنو الكود ديال الويفي؟",
-   "arabic_reviewed": false,
-   "tr": {
-    "en": "What's the wifi password?",
-    "es": "¿Cuál es la clave del wifi?",
-    "fr": "C'est quoi le code du wifi ?",
-    "pt": "Qual é a senha do wifi?",
-    "de": "Wie ist das WLAN-Passwort?"
-   },
-   "pron": {
-    "en": "SHNOO el-KOD DYAL el-wee-FEE?",
-    "es": "CHNU el-KOD DYAL el-ui-FI?",
-    "fr": "CHNOU el-KOD DYAL el-oui-FI?",
-    "pt": "XNU el-KOD DYAL el-ui-FI?",
-    "de": "SCHNU el-KOD DJAL el-wi-FI?"
-   },
-   "reviewed": true,
-   "source": "youssef"
-  },
-  {
-   "id": "hotel_hotwater",
-   "topic": "hotel",
-   "darija": "Ma kaynsh l-ma s-skhoun",
-   "arabic": "ما كاينش الما السخون",
-   "arabic_reviewed": false,
-   "tr": {
-    "en": "There's no hot water",
-    "es": "No hay agua caliente",
-    "fr": "Il n'y a pas d'eau chaude",
-    "pt": "Não há água quente",
-    "de": "Es gibt kein warmes Wasser"
-   },
-   "pron": {
-    "en": "ma KAYNSH el-MAA es-SKHOON",
-    "es": "ma KÁINCH el-MA es-SJUN",
-    "fr": "ma KAÏNCH el-MA es-SKHOUN",
-    "pt": "ma KAINX el-MA es-SKHUN",
-    "de": "ma KAINSCH el-MA es-SCHUN"
-   },
-   "reviewed": true,
-   "source": "youssef"
-  },
-  {
-   "id": "hotel_breakfast",
-   "topic": "hotel",
-   "darija": "Fuqash l-ftour?",
-   "arabic": "فوقاش الفطور؟",
-   "arabic_reviewed": false,
-   "tr": {
-    "en": "What time is breakfast?",
-    "es": "¿A qué hora es el desayuno?",
-    "fr": "À quelle heure est le petit-déjeuner ?",
-    "pt": "A que horas é o pequeno-almoço?",
-    "de": "Wann gibt es Frühstück?"
-   },
-   "pron": {
-    "en": "foo-QAASH el-FTOOR?",
-    "es": "fu-KACH el-FTUR?",
-    "fr": "fou-KACH el-FTOUR?",
-    "pt": "fu-KAX el-FTUR?",
-    "de": "fu-KASCH el-FTUR?"
-   },
-   "reviewed": true,
-   "source": "youssef"
-  },
-  {
-   "id": "hotel_leaving",
-   "topic": "hotel",
-   "darija": "Ghadi nkhrej ghedda",
-   "arabic": "غادي نخرج غدا",
-   "arabic_reviewed": false,
-   "tr": {
-    "en": "I'm leaving tomorrow",
-    "es": "Me voy mañana",
-    "fr": "Je pars demain",
-    "pt": "Vou-me embora amanhã",
-    "de": "Ich reise morgen ab"
-   },
-   "pron": {
-    "en": "GHAA-dee n-KHREJ GHED-da",
-    "es": "GHA-di n-JREY GHED-da",
-    "fr": "RA-di n-KHREJ RED-da",
-    "pt": "GHA-di n-KHREJ GHED-da",
-    "de": "RA-di n-CHREDSCH RED-da"
-   },
-   "reviewed": true,
-   "source": "youssef"
-  },
-  {
-   "id": "em_help",
-   "topic": "emergency",
-   "darija": "Awnouni!",
-   "arabic": "عاونوني!",
-   "arabic_reviewed": false,
-   "tr": {
-    "en": "Help me!",
-    "es": "¡Ayúdenme!",
-    "fr": "Aidez-moi !",
-    "pt": "Ajudem-me!",
-    "de": "Hilfe!"
-   },
-   "pron": {
-    "en": "aw-NOO-nee!",
-    "es": "au-NU-ni!",
-    "fr": "aou-NOU-ni!",
-    "pt": "au-NU-ni!",
-    "de": "aw-NU-ni!"
-   },
-   "reviewed": true,
-   "source": "youssef"
-  },
-  {
-   "id": "em_police",
-   "topic": "emergency",
-   "darija": "L-bolis (19)",
-   "arabic": "البوليس",
-   "arabic_reviewed": false,
-   "tr": {
-    "en": "The police (call 19)",
-    "es": "La policía (llame al 19)",
-    "fr": "La police (appelle le 19)",
-    "pt": "A polícia (ligue 19)",
-    "de": "Die Polizei (Notruf 19)"
-   },
-   "pron": {
-    "en": "el-bo-LEES",
-    "es": "el-bo-LIS",
-    "fr": "el-bo-LIS",
-    "pt": "el-bo-LIS",
-    "de": "el-bo-LIS"
-   },
-   "reviewed": true,
-   "source": "youssef"
-  },
-  {
-   "id": "em_ambulance",
-   "topic": "emergency",
-   "darija": "L-ambulans (15)",
-   "arabic": "لامبولانس",
-   "arabic_reviewed": false,
-   "tr": {
-    "en": "Ambulance and firefighters (call 15)",
-    "es": "Ambulancia y bomberos (llame al 15)",
-    "fr": "Ambulance et pompiers (appelle le 15)",
-    "pt": "Ambulância e bombeiros (ligue 15)",
-    "de": "Krankenwagen und Feuerwehr (Notruf 15)"
-   },
-   "pron": {
-    "en": "lam-boo-LANS",
-    "es": "lam-bu-LANS",
-    "fr": "lam-bou-LANS",
-    "pt": "lam-bu-LANS",
-    "de": "lam-bu-LANS"
-   },
-   "reviewed": true,
-   "source": "youssef"
-  },
-  {
-   "id": "em_doctor",
-   "topic": "emergency",
-   "darija": "Bghit tbib",
-   "arabic": "بغيت طبيب",
-   "arabic_reviewed": false,
-   "tr": {
-    "en": "I need a doctor",
-    "es": "Necesito un médico",
-    "fr": "J'ai besoin d'un médecin",
-    "pt": "Preciso de um médico",
-    "de": "Ich brauche einen Arzt"
-   },
-   "pron": {
-    "en": "BGHEET TBEEB",
-    "es": "BGHIT TBIB",
-    "fr": "BRIT TBIB",
-    "pt": "BGHIT TBIB",
-    "de": "BRIT TBIB"
-   },
-   "reviewed": true,
-   "source": "youssef"
-  },
-  {
-   "id": "em_pharmacy",
-   "topic": "emergency",
-   "darija": "Fin kayn l-farmasyan?",
-   "arabic": "فين كاين الفرماسيان؟",
-   "arabic_reviewed": false,
-   "tr": {
-    "en": "Where is the pharmacy?",
-    "es": "¿Dónde está la farmacia?",
-    "fr": "Où est la pharmacie ?",
-    "pt": "Onde fica a farmácia?",
-    "de": "Wo ist die Apotheke?"
-   },
-   "pron": {
-    "en": "FEEN KAYN el-far-ma-SYAN?",
-    "es": "FIN KÁIN el-far-ma-SYAN?",
-    "fr": "FIN KAÏN el-far-ma-SYAN?",
-    "pt": "FIN KAIN el-far-ma-SYAN?",
-    "de": "FIN KAIN el-far-ma-SJAN?"
-   },
-   "reviewed": true,
-   "source": "youssef"
-  },
-  {
-   "id": "em_sick",
-   "topic": "emergency",
-   "darija": "Ana mrid / mrida",
-   "arabic": "أنا مريض / مريضة",
-   "arabic_reviewed": false,
-   "tr": {
-    "en": "I'm sick",
-    "es": "Estoy enfermo / enferma",
-    "fr": "Je suis malade",
-    "pt": "Estou doente",
-    "de": "Ich bin krank"
-   },
-   "pron": {
-    "en": "A-na MREED / MREE-da",
-    "es": "A-na MRID / MRI-da",
-    "fr": "A-na MRID / MRI-da",
-    "pt": "A-na MRÍD / MRÍ-da",
-    "de": "A-na MRID / MRI-da"
-   },
-   "reviewed": true,
-   "source": "youssef",
-   "note": {
-    "en": "“mrid” if you are a man, “mrida” if you are a woman.",
-    "es": "“mrid” si eres hombre, “mrida” si eres mujer.",
-    "fr": "« mrid » si tu es un homme, « mrida » si tu es une femme.",
-    "pt": "“mrid” se és homem, “mrida” se és mulher.",
-    "de": "„mrid“, wenn du ein Mann bist, „mrida“, wenn du eine Frau bist."
-   }
-  },
-  {
-   "id": "em_lostthing",
-   "topic": "emergency",
-   "darija": "Tlef liya…",
-   "arabic": "تلف ليا…",
-   "arabic_reviewed": false,
-   "tr": {
-    "en": "I lost my…",
-    "es": "He perdido mi…",
-    "fr": "J'ai perdu mon…",
-    "pt": "Perdi o meu…",
-    "de": "Ich habe … verloren"
-   },
-   "pron": {
-    "en": "TLEF LEE-ya…",
-    "es": "TLEF LI-ya…",
-    "fr": "TLEF LI-ya…",
-    "pt": "TLEF LI-ya…",
-    "de": "TLEF LI-ja…"
-   },
-   "reviewed": true,
-   "source": "youssef"
-  },
-  {
-   "id": "em_callpolice",
-   "topic": "emergency",
-   "darija": "Ayyet l-bolis!",
-   "arabic": "عيط للبوليس!",
-   "arabic_reviewed": false,
-   "tr": {
-    "en": "Call the police!",
-    "es": "¡Llame a la policía!",
-    "fr": "Appelle la police !",
-    "pt": "Chame a polícia!",
-    "de": "Rufen Sie die Polizei!"
-   },
-   "pron": {
-    "en": "AY-yet el-bo-LEES!",
-    "es": "ÁI-yet el-bo-LIS!",
-    "fr": "AÏ-yet el-bo-LIS!",
-    "pt": "AI-yet el-bo-LIS!",
-    "de": "AI-jet el-bo-LIS!"
-   },
-   "reviewed": true,
-   "source": "youssef"
-  },
-  {
-   "id": "time_today",
-   "topic": "time",
-   "darija": "L-yum",
-   "arabic": "اليوم",
-   "arabic_reviewed": false,
-   "tr": {
-    "en": "Today",
-    "es": "Hoy",
-    "fr": "Aujourd'hui",
-    "pt": "Hoje",
-    "de": "Heute"
-   },
-   "pron": {
-    "en": "el-YOOM",
-    "es": "el-YUM",
-    "fr": "el-YOUM",
-    "pt": "el-YUM",
-    "de": "el-JUM"
-   },
-   "reviewed": true,
-   "source": "youssef"
-  },
-  {
-   "id": "time_tomorrow",
-   "topic": "time",
-   "darija": "Ghedda",
-   "arabic": "غدا",
-   "arabic_reviewed": false,
-   "tr": {
-    "en": "Tomorrow",
-    "es": "Mañana",
-    "fr": "Demain",
-    "pt": "Amanhã",
-    "de": "Morgen"
-   },
-   "pron": {
-    "en": "GHED-da",
-    "es": "GHED-da",
-    "fr": "RED-da",
-    "pt": "GHED-da",
-    "de": "RED-da"
-   },
-   "reviewed": true,
-   "source": "youssef"
-  },
-  {
-   "id": "time_yesterday",
-   "topic": "time",
-   "darija": "L-bareh",
-   "arabic": "البارح",
-   "arabic_reviewed": false,
-   "tr": {
-    "en": "Yesterday",
-    "es": "Ayer",
-    "fr": "Hier",
-    "pt": "Ontem",
-    "de": "Gestern"
-   },
-   "pron": {
-    "en": "el-BAA-reh",
-    "es": "el-BA-reh",
-    "fr": "el-BA-reh",
-    "pt": "el-BA-reh",
-    "de": "el-BA-reh"
-   },
-   "reviewed": true,
-   "source": "youssef"
-  },
-  {
-   "id": "time_now",
-   "topic": "time",
-   "darija": "Daba",
-   "arabic": "دابا",
-   "arabic_reviewed": false,
-   "tr": {
-    "en": "Now",
-    "es": "Ahora",
-    "fr": "Maintenant",
-    "pt": "Agora",
-    "de": "Jetzt"
-   },
-   "pron": {
-    "en": "DAA-ba",
-    "es": "DA-ba",
-    "fr": "DA-ba",
-    "pt": "DA-ba",
-    "de": "DA-ba"
-   },
-   "reviewed": true,
-   "source": "youssef"
-  },
-  {
-   "id": "time_whattime",
-   "topic": "time",
-   "darija": "Shhal f s-sa'a?",
-   "arabic": "شحال فالساعة؟",
-   "arabic_reviewed": false,
-   "tr": {
-    "en": "What time is it?",
-    "es": "¿Qué hora es?",
-    "fr": "Quelle heure est-il ?",
-    "pt": "Que horas são?",
-    "de": "Wie spät ist es?"
-   },
-   "pron": {
-    "en": "sh-HAAL fes-SA-a?",
-    "es": "ch-HAL fes-SA-a?",
-    "fr": "ch-HAL fes-SA-a?",
-    "pt": "x-HAL fes-SA-a?",
-    "de": "sch-HAL fes-SA-a?"
-   },
-   "reviewed": true,
-   "source": "youssef"
-  },
-  {
-   "id": "time_mon",
-   "topic": "time",
-   "darija": "L-tnin",
-   "arabic": "التنين",
-   "arabic_reviewed": false,
-   "tr": {
-    "en": "Monday",
-    "es": "Lunes",
-    "fr": "Lundi",
-    "pt": "Segunda-feira",
-    "de": "Montag"
-   },
-   "pron": {
-    "en": "et-NEEN",
-    "es": "et-NIN",
-    "fr": "et-NIN",
-    "pt": "et-NIN",
-    "de": "et-NIN"
-   },
-   "reviewed": true,
-   "source": "youssef"
-  },
-  {
-   "id": "time_tue",
-   "topic": "time",
-   "darija": "T-tlat",
-   "arabic": "التلات",
-   "arabic_reviewed": false,
-   "tr": {
-    "en": "Tuesday",
-    "es": "Martes",
-    "fr": "Mardi",
-    "pt": "Terça-feira",
-    "de": "Dienstag"
-   },
-   "pron": {
-    "en": "et-TLAAT",
-    "es": "et-TLAT",
-    "fr": "et-TLAT",
-    "pt": "et-TLAT",
-    "de": "et-TLAT"
-   },
-   "reviewed": true,
-   "source": "youssef"
-  },
-  {
-   "id": "time_wed",
-   "topic": "time",
-   "darija": "L-arbaa",
-   "arabic": "لاربع",
-   "arabic_reviewed": false,
-   "tr": {
-    "en": "Wednesday",
-    "es": "Miércoles",
-    "fr": "Mercredi",
-    "pt": "Quarta-feira",
-    "de": "Mittwoch"
-   },
-   "pron": {
-    "en": "lar-BAA",
-    "es": "lar-BA",
-    "fr": "lar-BA",
-    "pt": "lar-BA",
-    "de": "lar-BA"
-   },
-   "reviewed": true,
-   "source": "youssef"
-  },
-  {
-   "id": "time_thu",
-   "topic": "time",
-   "darija": "L-khmis",
-   "arabic": "الخميس",
-   "arabic_reviewed": false,
-   "tr": {
-    "en": "Thursday",
-    "es": "Jueves",
-    "fr": "Jeudi",
-    "pt": "Quinta-feira",
-    "de": "Donnerstag"
-   },
-   "pron": {
-    "en": "el-KHMEES",
-    "es": "el-JMIS",
-    "fr": "el-KHMIS",
-    "pt": "el-KHMIS",
-    "de": "el-CHMIS"
-   },
-   "reviewed": true,
-   "source": "youssef"
-  },
-  {
-   "id": "time_fri",
-   "topic": "time",
-   "darija": "J-jemaa",
-   "arabic": "الجمعة",
-   "arabic_reviewed": false,
-   "tr": {
-    "en": "Friday",
-    "es": "Viernes",
-    "fr": "Vendredi",
-    "pt": "Sexta-feira",
-    "de": "Freitag"
-   },
-   "pron": {
-    "en": "ej-JEM-aa",
-    "es": "ey-YEM-a",
-    "fr": "ej-JEM-a",
-    "pt": "ej-JEM-a",
-    "de": "edsch-DSCHEM-a"
-   },
-   "reviewed": true,
-   "source": "youssef"
-  },
-  {
-   "id": "time_sat",
-   "topic": "time",
-   "darija": "S-sebt",
-   "arabic": "السبت",
-   "arabic_reviewed": false,
-   "tr": {
-    "en": "Saturday",
-    "es": "Sábado",
-    "fr": "Samedi",
-    "pt": "Sábado",
-    "de": "Samstag"
-   },
-   "pron": {
-    "en": "es-SEBT",
-    "es": "es-SEBT",
-    "fr": "es-SEBT",
-    "pt": "es-SEBT",
-    "de": "es-SEBT"
-   },
-   "reviewed": true,
-   "source": "youssef"
-  },
-  {
-   "id": "time_sun",
-   "topic": "time",
-   "darija": "L-had",
-   "arabic": "الحد",
-   "arabic_reviewed": false,
-   "tr": {
-    "en": "Sunday",
-    "es": "Domingo",
-    "fr": "Dimanche",
-    "pt": "Domingo",
-    "de": "Sonntag"
-   },
-   "pron": {
-    "en": "el-HADD",
-    "es": "el-HADD",
-    "fr": "el-HADD",
-    "pt": "el-HADD",
-    "de": "el-HADD"
-   },
-   "reviewed": true,
-   "source": "youssef"
-  },
-  {
-   "id": "cul_inshallah",
-   "topic": "culture",
-   "darija": "In sha Allah",
-   "arabic": "إن شاء الله",
-   "arabic_reviewed": false,
-   "tr": {
-    "en": "God willing (a very common answer)",
-    "es": "Si Dios quiere (respuesta muy común)",
-    "fr": "Si Dieu le veut (réponse très courante)",
-    "pt": "Se Deus quiser (resposta muito comum)",
-    "de": "So Gott will (sehr häufige Antwort)"
-   },
-   "pron": {
-    "en": "in-sha-al-LAH",
-    "es": "in-cha-al-LAH",
-    "fr": "in-cha-al-LAH",
-    "pt": "in-xa-al-LAH",
-    "de": "in-scha-al-LAH"
-   },
-   "reviewed": true,
-   "source": "youssef"
-  },
-  {
-   "id": "cul_bismillah",
-   "topic": "culture",
-   "darija": "Bismillah",
-   "arabic": "بسم الله",
-   "arabic_reviewed": false,
-   "tr": {
-    "en": "In the name of God (said before eating)",
-    "es": "En el nombre de Dios (antes de comer)",
-    "fr": "Au nom de Dieu (avant de manger)",
-    "pt": "Em nome de Deus (antes de comer)",
-    "de": "Im Namen Gottes (vor dem Essen)"
-   },
-   "pron": {
-    "en": "bis-mil-LAH",
-    "es": "bis-mil-LAH",
-    "fr": "bis-mil-LAH",
-    "pt": "bis-mil-LAH",
-    "de": "bis-mil-LAH"
-   },
-   "reviewed": true,
-   "source": "youssef"
-  },
-  {
-   "id": "cul_ramadan",
-   "topic": "culture",
-   "darija": "Ramadan mbarek",
-   "arabic": "رمضان مبارك",
-   "arabic_reviewed": false,
-   "tr": {
-    "en": "Happy Ramadan",
-    "es": "Feliz Ramadán",
-    "fr": "Bon Ramadan",
-    "pt": "Feliz Ramadão",
-    "de": "Gesegneten Ramadan"
-   },
-   "pron": {
-    "en": "ra-ma-DAN m-BAA-rek",
-    "es": "ra-ma-DAN m-BA-rek",
-    "fr": "ra-ma-DAN m-BA-rek",
-    "pt": "ra-ma-DAN m-BA-rek",
-    "de": "ra-ma-DAN m-BA-rek"
-   },
-   "reviewed": true,
-   "source": "youssef"
-  },
-  {
-   "id": "cul_tfeddel",
-   "topic": "culture",
-   "darija": "Tfeddel",
-   "arabic": "تفضل",
-   "arabic_reviewed": false,
-   "tr": {
-    "en": "Please, go ahead / Help yourself",
-    "es": "Adelante / Sírvase",
-    "fr": "Je t'en prie / Sers-toi",
-    "pt": "Faça favor / Sirva-se",
-    "de": "Bitte sehr / Greif zu"
-   },
-   "pron": {
-    "en": "t-FED-del",
-    "es": "t-FED-del",
-    "fr": "t-FED-del",
-    "pt": "t-FED-del",
-    "de": "t-FED-del"
-   },
-   "reviewed": true,
-   "source": "youssef"
-  },
-  {
-   "id": "cul_mabrouk",
-   "topic": "culture",
-   "darija": "Mabrouk",
-   "arabic": "مبروك",
-   "arabic_reviewed": false,
-   "tr": {
-    "en": "Congratulations",
-    "es": "Felicidades",
-    "fr": "Félicitations",
-    "pt": "Parabéns",
-    "de": "Glückwunsch"
-   },
-   "pron": {
-    "en": "mab-ROOK",
-    "es": "mab-RUK",
-    "fr": "mab-ROUK",
-    "pt": "mab-RUK",
-    "de": "mab-RUK"
-   },
-   "reviewed": true,
-   "source": "youssef"
-  },
-  {
-   "id": "cul_safi",
-   "topic": "culture",
-   "darija": "Safi, shukran",
-   "arabic": "صافي، شكرا",
-   "arabic_reviewed": false,
-   "tr": {
-    "en": "That's enough, thank you",
-    "es": "Ya es suficiente, gracias",
-    "fr": "Ça suffit, merci",
-    "pt": "Já chega, obrigado",
-    "de": "Das reicht, danke"
-   },
-   "pron": {
-    "en": "SAA-fee, SHOO-kran",
-    "es": "SA-fi, CHU-kran",
-    "fr": "SA-fi, CHOU-krane",
-    "pt": "SA-fi, XU-kran",
-    "de": "SA-fi, SCHU-kran"
-   },
-   "reviewed": true,
-   "source": "youssef"
-  }
- ],
- "tips": [
-  {
-   "id": "tip_dirham_words",
-   "topic": "prices",
-   "reviewed": true,
-   "source": "youssef",
-   "text": {
-    "en": "3 to 10 dirhams: say “drahem” (Tlata drahem). 11 to 19: say “l-derhem” (Hdash l-derhem). 20 and more: say “derhem” (Ashrin derhem).",
-    "es": "De 3 a 10 dírhams se dice “drahem” (Tlata drahem). De 11 a 19, “l-derhem” (Hdash l-derhem). De 20 en adelante, “derhem” (Ashrin derhem).",
-    "fr": "De 3 à 10 dirhams, on dit « drahem » (Tlata drahem). De 11 à 19, « l-derhem » (Hdash l-derhem). À partir de 20, « derhem » (Ashrin derhem).",
-    "pt": "De 3 a 10 dirrãs diz-se “drahem” (Tlata drahem). De 11 a 19, “l-derhem” (Hdash l-derhem). A partir de 20, “derhem” (Ashrin derhem).",
-    "de": "3 bis 10 Dirham: „drahem“ (Tlata drahem). 11 bis 19: „l-derhem“ (Hdash l-derhem). Ab 20: „derhem“ (Ashrin derhem)."
-   }
-  },
-  {
-   "id": "tip_frank",
-   "topic": "prices",
-   "reviewed": true,
-   "source": "youssef",
-   "text": {
-    "en": "Many Moroccans count in “frank”: 100 frank = 1 dirham. So “500 frank” means 5 dirhams, not 500!",
-    "es": "Muchos marroquíes cuentan en “frank”: 100 frank = 1 dírham. Así que “500 frank” son 5 dírhams, ¡no 500!",
-    "fr": "Beaucoup de Marocains comptent en « frank » : 100 frank = 1 dirham. Donc « 500 frank » = 5 dirhams, pas 500 !",
-    "pt": "Muitos marroquinos contam em “frank”: 100 frank = 1 dirrã. Então “500 frank” são 5 dirrãs, não 500!",
-    "de": "Viele Marokkaner rechnen in „Frank“: 100 Frank = 1 Dirham. „500 Frank“ sind also 5 Dirham, nicht 500!"
-   }
-  },
-  {
-   "id": "tip_number3",
-   "topic": "greetings",
-   "reviewed": true,
-   "source": "youssef",
-   "text": {
-    "en": "In text messages, Moroccans write the throat sound “ع” with the number 3 (3achra = ten).",
-    "es": "En los mensajes, los marroquíes escriben el sonido gutural “ع” con el número 3 (3achra = diez).",
-    "fr": "Dans les messages, les Marocains écrivent le son « ع » avec le chiffre 3 (3achra = dix).",
-    "pt": "Nas mensagens, os marroquinos escrevem o som gutural “ع” com o número 3 (3achra = dez).",
-    "de": "In Nachrichten schreiben Marokkaner den Kehllaut „ع“ mit der Zahl 3 (3achra = zehn)."
-   }
-  },
-  {
-   "id": "tip_righthand",
-   "topic": "culture",
-   "reviewed": true,
-   "source": "youssef",
-   "text": {
-    "en": "Use your right hand to eat, give and receive things.",
-    "es": "Usa la mano derecha para comer, dar y recibir cosas.",
-    "fr": "Utilise la main droite pour manger, donner et recevoir.",
-    "pt": "Usa a mão direita para comer, dar e receber.",
-    "de": "Benutze die rechte Hand zum Essen, Geben und Nehmen."
-   }
-  },
-  {
-   "id": "tip_mosque",
-   "topic": "culture",
-   "reviewed": true,
-   "source": "youssef",
-   "text": {
-    "en": "Most mosques are closed to non-Muslims (the Hassan II mosque in Casablanca can be visited). Dress modestly: shoulders and knees covered.",
-    "es": "La mayoría de las mezquitas están cerradas a los no musulmanes (la mezquita Hassan II de Casablanca se puede visitar). Viste con discreción: hombros y rodillas cubiertos.",
-    "fr": "La plupart des mosquées sont fermées aux non-musulmans (la mosquée Hassan II à Casablanca se visite). Tenue discrète : épaules et genoux couverts.",
-    "pt": "A maioria das mesquitas está fechada a não muçulmanos (a mesquita Hassan II em Casablanca pode ser visitada). Vista-se com discrição: ombros e joelhos cobertos.",
-    "de": "Die meisten Moscheen sind für Nichtmuslime geschlossen (die Hassan-II-Moschee in Casablanca kann man besichtigen). Kleide dich dezent: Schultern und Knie bedeckt."
-   }
-  },
-  {
-   "id": "tip_ramadan",
-   "topic": "culture",
-   "reviewed": true,
-   "source": "youssef",
-   "text": {
-    "en": "During Ramadan, during the day, the best is to eat and drink inside: in restaurants that stay open, or at home / at your riad. Avoid eating, drinking or smoking in the street.",
-    "es": "Durante el Ramadán, de día, lo mejor es comer y beber dentro: en los restaurantes que siguen abiertos, o en casa / en tu riad. Evita comer, beber o fumar en la calle.",
-    "fr": "Pendant le Ramadan, en journée, le mieux est de manger et boire à l'intérieur : dans les restaurants qui restent ouverts, ou à la maison / au riad. Évite de manger, boire ou fumer dans la rue.",
-    "pt": "Durante o Ramadão, de dia, o melhor é comer e beber dentro: nos restaurantes que ficam abertos, ou em casa / no riad. Evita comer, beber ou fumar na rua.",
-    "de": "Im Ramadan isst und trinkst du tagsüber am besten drinnen: in Restaurants, die geöffnet bleiben, oder zu Hause / im Riad. Nicht auf der Straße essen, trinken oder rauchen."
-   }
-  },
-  {
-   "id": "tip_emergency",
-   "topic": "emergency",
-   "reviewed": true,
-   "source": "youssef",
-   "text": {
-    "en": "Emergency numbers in Morocco: Police 19 · Ambulance and firefighters 15.",
-    "es": "Números de emergencia en Marruecos: Policía 19 · Ambulancia y bomberos 15.",
-    "fr": "Numéros d'urgence au Maroc : Police 19 · Ambulance et pompiers 15.",
-    "pt": "Números de emergência em Marrocos: Polícia 19 · Ambulância e bombeiros 15.",
-    "de": "Notrufnummern in Marokko: Polizei 19 · Krankenwagen und Feuerwehr 15."
-   }
-  },
-  {
-   "id": "tip_taxi",
-   "topic": "taxi",
-   "reviewed": true,
-   "source": "youssef",
-   "text": {
-    "en": "Petit taxis (small, colored by city) work inside the city with a meter. Grand taxis (big, often shared) go to other towns and regions, but also to far neighborhoods of the same city (in Tangier: from the city center to Bni Makada or to the Ibn Batouta stadium). Agree on the price before.",
-    "es": "Los petit taxis (pequeños, de color según la ciudad) circulan dentro de la ciudad con taxímetro. Los grand taxis (grandes, a menudo compartidos) van a otras ciudades y regiones, pero también a barrios lejanos de la misma ciudad (en Tánger: del centro a Bni Makada o al estadio Ibn Batouta). Acuerda el precio antes.",
-    "fr": "Les petits taxis (couleur selon la ville) roulent en ville au compteur. Les grands taxis (souvent partagés) vont vers d'autres villes et régions, mais aussi vers des quartiers éloignés de la même ville (à Tanger : du centre-ville à Bni Makada ou au grand stade Ibn Batouta). Fixe le prix avant.",
-    "pt": "Os petit taxis (pequenos, cor conforme a cidade) circulam na cidade com taxímetro. Os grand taxis (grandes, muitas vezes partilhados) vão para outras cidades e regiões, mas também para bairros distantes da mesma cidade (em Tânger: do centro para Bni Makada ou para o estádio Ibn Batouta). Combina o preço antes.",
-    "de": "Petit Taxis (klein, Farbe je nach Stadt) fahren in der Stadt mit Taxameter. Grand Taxis (groß, oft geteilt) fahren in andere Städte und Regionen, aber auch in entfernte Viertel derselben Stadt (in Tanger: vom Zentrum nach Bni Makada oder zum Ibn-Batouta-Stadion). Preis vorher vereinbaren."
-   }
-  }
- ],
- "numbers": {
-  "words": [
-   {
-    "n": 0,
-    "w": "Zero",
-    "reviewed": true
-   },
-   {
-    "n": 1,
-    "w": "Wahed",
-    "reviewed": true
-   },
-   {
-    "n": 2,
-    "w": "Jouj",
-    "reviewed": true
-   },
-   {
-    "n": 3,
-    "w": "Tlata",
-    "reviewed": true
-   },
-   {
-    "n": 4,
-    "w": "Rb3a",
-    "reviewed": true
-   },
-   {
-    "n": 5,
-    "w": "Khamsa",
-    "reviewed": true
-   },
-   {
-    "n": 6,
-    "w": "Stta",
-    "reviewed": true
-   },
-   {
-    "n": 7,
-    "w": "Sbaa",
-    "reviewed": true
-   },
-   {
-    "n": 8,
-    "w": "Tmanya",
-    "reviewed": true
-   },
-   {
-    "n": 9,
-    "w": "Tes3oud",
-    "reviewed": true
-   },
-   {
-    "n": 10,
-    "w": "Ashra",
-    "reviewed": true
-   },
-   {
-    "n": 11,
-    "w": "Hdash",
-    "reviewed": true
-   },
-   {
-    "n": 12,
-    "w": "Tnash",
-    "reviewed": true
-   },
-   {
-    "n": 20,
-    "w": "Ashrin",
-    "reviewed": true
-   },
-   {
-    "n": 30,
-    "w": "Tlatin",
-    "reviewed": true
-   },
-   {
-    "n": 40,
-    "w": "Rebain",
-    "reviewed": true
-   },
-   {
-    "n": 50,
-    "w": "Khamsin",
-    "reviewed": true
-   },
-   {
-    "n": 100,
-    "w": "Mya",
-    "reviewed": true
-   },
-   {
-    "n": 200,
-    "w": "Mitin",
-    "reviewed": true
-   },
-   {
-    "n": 500,
-    "w": "Khamsmya",
-    "reviewed": true
-   },
-   {
-    "n": 1000,
-    "w": "Alf",
-    "reviewed": true
-   },
-   {
-    "n": 13,
-    "w": "Tlettash",
-    "reviewed": false
-   },
-   {
-    "n": 14,
-    "w": "Rb3tash",
-    "reviewed": false
-   },
-   {
-    "n": 15,
-    "w": "Khmstash",
-    "reviewed": false
-   },
-   {
-    "n": 16,
-    "w": "Settash",
-    "reviewed": false
-   },
-   {
-    "n": 17,
-    "w": "Sb3tash",
-    "reviewed": false
-   },
-   {
-    "n": 18,
-    "w": "Tmentash",
-    "reviewed": false
-   },
-   {
-    "n": 19,
-    "w": "Tsa3tash",
-    "reviewed": false
-   },
-   {
-    "n": 60,
-    "w": "Settin",
-    "reviewed": false
-   },
-   {
-    "n": 70,
-    "w": "Sb3in",
-    "reviewed": false
-   },
-   {
-    "n": 80,
-    "w": "Tmanin",
-    "reviewed": false
-   },
-   {
-    "n": 90,
-    "w": "Tes3in",
-    "reviewed": false
-   },
-   {
-    "n": 300,
-    "w": "Tletmya",
-    "reviewed": false
-   },
-   {
-    "n": 400,
-    "w": "Rb3mya",
-    "reviewed": false
-   },
-   {
-    "n": 600,
-    "w": "Settmya",
-    "reviewed": false
-   },
-   {
-    "n": 700,
-    "w": "Sb3mya",
-    "reviewed": false
-   },
-   {
-    "n": 800,
-    "w": "Tmenmya",
-    "reviewed": false
-   },
-   {
-    "n": 900,
-    "w": "Tes3mya",
-    "reviewed": false
-   },
-   {
-    "n": 2000,
-    "w": "Alfayn",
-    "reviewed": false
-   },
-   {
-    "n": 3000,
-    "w": "Tlat alaf",
-    "reviewed": false
-   },
-   {
-    "n": 4000,
-    "w": "Rb3 alaf",
-    "reviewed": false
-   },
-   {
-    "n": 5000,
-    "w": "Khams alaf",
-    "reviewed": false
-   },
-   {
-    "n": 6000,
-    "w": "Stt alaf",
-    "reviewed": false
-   },
-   {
-    "n": 7000,
-    "w": "Sb3 alaf",
-    "reviewed": false
-   },
-   {
-    "n": 8000,
-    "w": "Tmen alaf",
-    "reviewed": false
-   },
-   {
-    "n": 9000,
-    "w": "Tes3 alaf",
-    "reviewed": false
-   },
-   {
-    "n": 10000,
-    "w": "Ashr alaf",
-    "reviewed": false
-   }
+  "version": 1,
+  "topics": [
+    {
+      "id": "greetings",
+      "icon": "👋"
+    },
+    {
+      "id": "polite_no",
+      "icon": "🙅"
+    },
+    {
+      "id": "shopping",
+      "icon": "🛍️"
+    },
+    {
+      "id": "prices",
+      "icon": "💰"
+    },
+    {
+      "id": "numbers",
+      "icon": "🔢"
+    },
+    {
+      "id": "getting_around",
+      "icon": "🗺️"
+    },
+    {
+      "id": "taxi",
+      "icon": "🚕"
+    },
+    {
+      "id": "directions",
+      "icon": "🧭"
+    },
+    {
+      "id": "cafe",
+      "icon": "☕"
+    },
+    {
+      "id": "hotel",
+      "icon": "🏨"
+    },
+    {
+      "id": "emergency",
+      "icon": "🆘"
+    },
+    {
+      "id": "time",
+      "icon": "🕐"
+    },
+    {
+      "id": "culture",
+      "icon": "🕌"
+    }
   ],
-  "rules": {
-   "and": {
-    "w": "u",
-    "reviewed": false
-   },
-   "dh1": {
-    "w": "Derhem",
-    "reviewed": false
-   },
-   "dh2": {
-    "w": "Zouj drahem",
-    "reviewed": true
-   },
-   "dh3_10": {
-    "w": "drahem",
-    "reviewed": true
-   },
-   "dh11_19": {
-    "w": "l-derhem",
-    "reviewed": true
-   },
-   "dh20": {
-    "w": "derhem",
-    "reviewed": true
-   },
-   "frank": {
-    "w": "frank",
-    "reviewed": true
-   }
-  }
- },
- "audio_reviewed": [
-  "cafe_bill",
-  "cafe_tea",
-  "dir_toilet",
-  "em_doctor",
-  "em_help",
-  "em_pharmacy",
-  "em_police",
-  "food_water",
-  "go_stop",
-  "go_where",
-  "greet_bye",
-  "greet_fine",
-  "greet_hello",
-  "greet_howareyou",
-  "greet_no",
-  "greet_ok",
-  "greet_please",
-  "greet_sorry",
-  "greet_thanks",
-  "greet_yes",
-  "no_need",
-  "no_thanks",
-  "no_understand",
-  "shop_expensive",
-  "shop_howmuch",
-  "shop_lower",
-  "shop_tellprice",
-  "taxi_herefine",
-  "taxi_meter",
-  "taxi_takeme"
- ]
+  "phrases": [
+    {
+      "id": "greet_hello",
+      "topic": "greetings",
+      "darija": "Salam / Salam alaykum",
+      "arabic": "سلام / السلام عليكم",
+      "arabic_reviewed": false,
+      "tr": {
+        "en": "Hello",
+        "es": "Hola",
+        "fr": "Bonjour",
+        "pt": "Olá",
+        "de": "Hallo"
+      },
+      "pron": {
+        "en": "sa-LAAM / sa-LAAM a-LAY-kum",
+        "es": "sa-LAM / sa-LAM a-LÁI-kum",
+        "fr": "sa-LAM / sa-LAM a-LÈ-koum",
+        "pt": "sa-LAM / sa-LAM a-LÁI-kum",
+        "de": "sa-LAAM / sa-LAAM a-LEI-kum"
+      },
+      "reviewed": true,
+      "source": "youssef",
+      "note": {
+        "en": "“Salam alaykum” is more polite, for elders and shopkeepers.",
+        "es": "“Salam alaykum” es más educado, para mayores y comerciantes.",
+        "fr": "« Salam alaykum » est plus poli, pour les aînés et les commerçants.",
+        "pt": "“Salam alaykum” é mais educado, para os mais velhos e comerciantes.",
+        "de": "„Salam alaykum“ ist höflicher – für Ältere und Händler."
+      }
+    },
+    {
+      "id": "greet_thanks",
+      "topic": "greetings",
+      "darija": "Shukran",
+      "arabic": "شكرا",
+      "arabic_reviewed": false,
+      "tr": {
+        "en": "Thank you",
+        "es": "Gracias",
+        "fr": "Merci",
+        "pt": "Obrigado",
+        "de": "Danke"
+      },
+      "pron": {
+        "en": "SHOO-kran",
+        "es": "CHU-kran",
+        "fr": "CHOU-krane",
+        "pt": "CHU-kran",
+        "de": "SCHU-kran"
+      },
+      "reviewed": true,
+      "source": "youssef"
+    },
+    {
+      "id": "greet_please",
+      "topic": "greetings",
+      "darija": "Afak",
+      "arabic": "عافاك",
+      "arabic_reviewed": false,
+      "tr": {
+        "en": "Please",
+        "es": "Por favor",
+        "fr": "S'il te plaît",
+        "pt": "Por favor",
+        "de": "Bitte"
+      },
+      "pron": {
+        "en": "AA-fak",
+        "es": "AA-fak",
+        "fr": "AA-fak",
+        "pt": "AA-fak",
+        "de": "AA-fak"
+      },
+      "reviewed": true,
+      "source": "youssef"
+    },
+    {
+      "id": "greet_yes",
+      "topic": "greetings",
+      "darija": "Iyeh",
+      "arabic": "إيه",
+      "arabic_reviewed": false,
+      "tr": {
+        "en": "Yes",
+        "es": "Sí",
+        "fr": "Oui",
+        "pt": "Sim",
+        "de": "Ja"
+      },
+      "pron": {
+        "en": "EE-yeh",
+        "es": "Í-ye",
+        "fr": "I-yé",
+        "pt": "Í-ie",
+        "de": "I-jeh"
+      },
+      "reviewed": true,
+      "source": "youssef"
+    },
+    {
+      "id": "greet_no",
+      "topic": "greetings",
+      "darija": "La",
+      "arabic": "لا",
+      "arabic_reviewed": false,
+      "tr": {
+        "en": "No",
+        "es": "No",
+        "fr": "Non",
+        "pt": "Não",
+        "de": "Nein"
+      },
+      "pron": {
+        "en": "LAH",
+        "es": "LA",
+        "fr": "LA",
+        "pt": "LÁ",
+        "de": "LA"
+      },
+      "reviewed": true,
+      "source": "youssef"
+    },
+    {
+      "id": "greet_ok",
+      "topic": "greetings",
+      "darija": "Wakha",
+      "arabic": "واخا",
+      "arabic_reviewed": false,
+      "tr": {
+        "en": "OK",
+        "es": "Vale / De acuerdo",
+        "fr": "D'accord",
+        "pt": "Tá bom",
+        "de": "Okay"
+      },
+      "pron": {
+        "en": "WAH-kha",
+        "es": "UA-ja",
+        "fr": "OUA-kha",
+        "pt": "UÁ-kha",
+        "de": "WA-cha"
+      },
+      "reviewed": true,
+      "source": "youssef"
+    },
+    {
+      "id": "greet_sorry",
+      "topic": "greetings",
+      "darija": "Smeh li",
+      "arabic": "سمح ليا",
+      "arabic_reviewed": false,
+      "tr": {
+        "en": "Sorry / Excuse me",
+        "es": "Perdón / Disculpe",
+        "fr": "Pardon / Excusez-moi",
+        "pt": "Desculpe / Com licença",
+        "de": "Entschuldigung"
+      },
+      "pron": {
+        "en": "SMEH lee",
+        "es": "SMEJ li",
+        "fr": "SMÈH li",
+        "pt": "SMÉ li",
+        "de": "SMEH li"
+      },
+      "reviewed": true,
+      "source": "youssef"
+    },
+    {
+      "id": "greet_bye",
+      "topic": "greetings",
+      "darija": "Bslama",
+      "arabic": "بسلامة",
+      "arabic_reviewed": false,
+      "tr": {
+        "en": "Goodbye",
+        "es": "Adiós",
+        "fr": "Au revoir",
+        "pt": "Tchau",
+        "de": "Tschüss"
+      },
+      "pron": {
+        "en": "b-SLAH-ma",
+        "es": "bs-LA-ma",
+        "fr": "bss-LA-ma",
+        "pt": "bs-LÁ-ma",
+        "de": "bs-LA-ma"
+      },
+      "reviewed": true,
+      "source": "youssef"
+    },
+    {
+      "id": "greet_good",
+      "topic": "greetings",
+      "darija": "Mzyan",
+      "arabic": "مزيان",
+      "arabic_reviewed": false,
+      "tr": {
+        "en": "Good / Great",
+        "es": "Bien / Genial",
+        "fr": "Bien / Super",
+        "pt": "Bom / Ótimo",
+        "de": "Gut / Super"
+      },
+      "pron": {
+        "en": "MZEE-yan",
+        "es": "MZI-ian",
+        "fr": "MZI-yane",
+        "pt": "MZÍ-ian",
+        "de": "MSI-jan"
+      },
+      "reviewed": true,
+      "source": "youssef"
+    },
+    {
+      "id": "greet_howareyou",
+      "topic": "greetings",
+      "darija": "Labas? Kidayr?",
+      "arabic": "لاباس؟ كيداير؟",
+      "arabic_reviewed": false,
+      "tr": {
+        "en": "How are you?",
+        "es": "¿Qué tal?",
+        "fr": "Ça va ?",
+        "pt": "Tudo bem?",
+        "de": "Wie geht's?"
+      },
+      "pron": {
+        "en": "la-BAAS? kee-DAYR?",
+        "es": "la-BAS? ki-DÁIR?",
+        "fr": "la-BAS? ki-DAÏR?",
+        "pt": "la-BAS? ki-DAIR?",
+        "de": "la-BAS? ki-DAIR?"
+      },
+      "reviewed": true,
+      "source": "youssef"
+    },
+    {
+      "id": "greet_fine",
+      "topic": "greetings",
+      "darija": "Labas, l-hamdulillah",
+      "arabic": "لاباس، الحمد لله",
+      "arabic_reviewed": false,
+      "tr": {
+        "en": "I'm fine, thank God",
+        "es": "Bien, gracias a Dios",
+        "fr": "Ça va, Dieu merci",
+        "pt": "Estou bem, graças a Deus",
+        "de": "Gut, Gott sei Dank"
+      },
+      "pron": {
+        "en": "la-BAAS, el-ham-du-LIL-lah",
+        "es": "la-BAS, el-ham-du-LIL-lah",
+        "fr": "la-BAS, el-ham-du-LIL-lah",
+        "pt": "la-BAS, el-ham-du-LIL-lah",
+        "de": "la-BAS, el-ham-du-LIL-lah"
+      },
+      "reviewed": true,
+      "source": "youssef"
+    },
+    {
+      "id": "greet_myname",
+      "topic": "greetings",
+      "darija": "Smiti…",
+      "arabic": "سميتي…",
+      "arabic_reviewed": false,
+      "tr": {
+        "en": "My name is…",
+        "es": "Me llamo…",
+        "fr": "Je m'appelle…",
+        "pt": "Chamo-me…",
+        "de": "Ich heiße…"
+      },
+      "pron": {
+        "en": "SMEE-tee…",
+        "es": "SMI-ti…",
+        "fr": "SMI-ti…",
+        "pt": "SMI-ti…",
+        "de": "SMI-ti…"
+      },
+      "reviewed": true,
+      "source": "youssef"
+    },
+    {
+      "id": "greet_yourname",
+      "topic": "greetings",
+      "darija": "Shnou smiytek?",
+      "arabic": "شنو سميتك؟",
+      "arabic_reviewed": false,
+      "tr": {
+        "en": "What's your name?",
+        "es": "¿Cómo te llamas?",
+        "fr": "Comment tu t'appelles ?",
+        "pt": "Como te chamas?",
+        "de": "Wie heißt du?"
+      },
+      "pron": {
+        "en": "SHNOO smey-TEK?",
+        "es": "CHNU smey-TEK?",
+        "fr": "CHNOU smey-TEK?",
+        "pt": "XNU smey-TEK?",
+        "de": "SCHNU smej-TEK?"
+      },
+      "reviewed": true,
+      "source": "youssef"
+    },
+    {
+      "id": "greet_nice",
+      "topic": "greetings",
+      "darija": "Tsharrafna",
+      "arabic": "تشرفنا",
+      "arabic_reviewed": false,
+      "tr": {
+        "en": "Nice to meet you",
+        "es": "Encantado",
+        "fr": "Enchanté",
+        "pt": "Prazer em conhecer",
+        "de": "Freut mich"
+      },
+      "pron": {
+        "en": "tsha-RRAF-na",
+        "es": "tcha-RRAF-na",
+        "fr": "tcha-RRAF-na",
+        "pt": "txa-RRAF-na",
+        "de": "tscha-RRAF-na"
+      },
+      "reviewed": true,
+      "source": "youssef"
+    },
+    {
+      "id": "greet_welcome",
+      "topic": "greetings",
+      "darija": "Merhba",
+      "arabic": "مرحبا",
+      "arabic_reviewed": false,
+      "tr": {
+        "en": "Welcome",
+        "es": "Bienvenido",
+        "fr": "Bienvenue",
+        "pt": "Bem-vindo",
+        "de": "Willkommen"
+      },
+      "pron": {
+        "en": "mer-HBA",
+        "es": "mer-HBA",
+        "fr": "mer-HBA",
+        "pt": "mer-HBA",
+        "de": "mer-HBA"
+      },
+      "reviewed": true,
+      "source": "youssef"
+    },
+    {
+      "id": "greet_morning",
+      "topic": "greetings",
+      "darija": "Sbah l-khir",
+      "arabic": "صباح الخير",
+      "arabic_reviewed": false,
+      "tr": {
+        "en": "Good morning",
+        "es": "Buenos días",
+        "fr": "Bonjour (le matin)",
+        "pt": "Bom dia",
+        "de": "Guten Morgen"
+      },
+      "pron": {
+        "en": "SBAAH el-KHEER",
+        "es": "SBAH el-JIR",
+        "fr": "SBAH el-KHIR",
+        "pt": "SBAH el-KHIR",
+        "de": "SBAH el-CHIR"
+      },
+      "reviewed": true,
+      "source": "youssef"
+    },
+    {
+      "id": "greet_evening",
+      "topic": "greetings",
+      "darija": "Msa l-khir",
+      "arabic": "مسا الخير",
+      "arabic_reviewed": false,
+      "tr": {
+        "en": "Good evening",
+        "es": "Buenas tardes",
+        "fr": "Bonsoir",
+        "pt": "Boa tarde / Boa noite",
+        "de": "Guten Abend"
+      },
+      "pron": {
+        "en": "MSAA el-KHEER",
+        "es": "MSA el-JIR",
+        "fr": "MSA el-KHIR",
+        "pt": "MSA el-KHIR",
+        "de": "MSA el-CHIR"
+      },
+      "reviewed": true,
+      "source": "youssef"
+    },
+    {
+      "id": "no_thanks",
+      "topic": "polite_no",
+      "darija": "La, shukran",
+      "arabic": "لا، شكرا",
+      "arabic_reviewed": false,
+      "tr": {
+        "en": "No, thank you",
+        "es": "No, gracias",
+        "fr": "Non, merci",
+        "pt": "Não, obrigado",
+        "de": "Nein, danke"
+      },
+      "pron": {
+        "en": "LAH, SHOO-kran",
+        "es": "LA, CHU-kran",
+        "fr": "LA, CHOU-krane",
+        "pt": "LÁ, CHU-kran",
+        "de": "LA, SCHU-kran"
+      },
+      "reviewed": true,
+      "source": "youssef"
+    },
+    {
+      "id": "no_need",
+      "topic": "polite_no",
+      "darija": "Ma bghit walou",
+      "arabic": "ما بغيت والو",
+      "arabic_reviewed": false,
+      "tr": {
+        "en": "I don't need anything",
+        "es": "No necesito nada",
+        "fr": "Je n'ai besoin de rien",
+        "pt": "Não preciso de nada",
+        "de": "Ich brauche nichts"
+      },
+      "pron": {
+        "en": "ma BGHEET wa-LOO",
+        "es": "ma BGHIT ua-LU",
+        "fr": "ma BRIT oua-LOU",
+        "pt": "ma BGHÍT ua-LU",
+        "de": "ma BRIT wa-LU"
+      },
+      "reviewed": true,
+      "source": "youssef"
+    },
+    {
+      "id": "no_understand",
+      "topic": "polite_no",
+      "darija": "Ma fhemtsh",
+      "arabic": "ما فهمتش",
+      "arabic_reviewed": false,
+      "tr": {
+        "en": "I don't understand",
+        "es": "No entiendo",
+        "fr": "Je ne comprends pas",
+        "pt": "Não entendo",
+        "de": "Ich verstehe nicht"
+      },
+      "pron": {
+        "en": "ma f-HEMTSH",
+        "es": "ma f-HEMCH",
+        "fr": "ma f-HÈMTCH",
+        "pt": "ma f-HÊMTCH",
+        "de": "ma f-HEMTSCH"
+      },
+      "reviewed": true,
+      "source": "youssef"
+    },
+    {
+      "id": "shop_howmuch",
+      "topic": "shopping",
+      "darija": "Bshhal?",
+      "arabic": "بشحال؟",
+      "arabic_reviewed": false,
+      "tr": {
+        "en": "How much?",
+        "es": "¿Cuánto cuesta?",
+        "fr": "Combien ?",
+        "pt": "Quanto custa?",
+        "de": "Wie viel?"
+      },
+      "pron": {
+        "en": "b-SH-HAAL?",
+        "es": "bch-HAL?",
+        "fr": "bch-HAL ?",
+        "pt": "bch-HÁL?",
+        "de": "bsch-HAL?"
+      },
+      "reviewed": true,
+      "source": "youssef"
+    },
+    {
+      "id": "shop_tellprice",
+      "topic": "shopping",
+      "darija": "Goul liya t-taman dyal hada / hadi, afak",
+      "arabic": "قول ليا التمن ديال هادا / هادي، عافاك",
+      "arabic_reviewed": false,
+      "tr": {
+        "en": "Tell me the price of this, please",
+        "es": "Dígame el precio de esto, por favor",
+        "fr": "Dis-moi le prix de ça, s'il te plaît",
+        "pt": "Diga-me o preço disto, por favor",
+        "de": "Sagen Sie mir den Preis davon, bitte"
+      },
+      "pron": {
+        "en": "GOOL LEE-ya et-ta-MAN DYAL HAA-da / HAA-dee, AA-fak",
+        "es": "GUL LI-ya et-ta-MAN DYAL HA-da / HA-di, AA-fak",
+        "fr": "GOUL LI-ya et-ta-MAN DYAL HA-da / HA-di, AA-fak",
+        "pt": "GUL LI-ya et-ta-MAN DYAL HA-da / HA-di, AA-fak",
+        "de": "GUL LI-ja et-ta-MAN DJAL HA-da / HA-di, AA-fak"
+      },
+      "note": {
+        "en": "“hada” for a masculine thing, “hadi” for a feminine thing.",
+        "es": "“hada” para algo masculino, “hadi” para algo femenino.",
+        "fr": "« hada » pour une chose masculine, « hadi » pour une chose féminine.",
+        "pt": "“hada” para uma coisa masculina, “hadi” para uma feminina.",
+        "de": "„hada“ für männliche, „hadi“ für weibliche Dinge."
+      },
+      "reviewed": true,
+      "source": "youssef"
+    },
+    {
+      "id": "shop_expensive",
+      "topic": "shopping",
+      "darija": "Ghali bzaf",
+      "arabic": "غالي بزاف",
+      "arabic_reviewed": false,
+      "tr": {
+        "en": "Too expensive",
+        "es": "Muy caro",
+        "fr": "Trop cher",
+        "pt": "Muito caro",
+        "de": "Zu teuer"
+      },
+      "pron": {
+        "en": "GHAA-lee b-ZAAF",
+        "es": "GHA-li b-SAF",
+        "fr": "RA-li b-ZAF",
+        "pt": "GHÁ-li b-ZÁF",
+        "de": "RA-li b-SAF"
+      },
+      "reviewed": true,
+      "source": "youssef"
+    },
+    {
+      "id": "shop_lower",
+      "topic": "shopping",
+      "darija": "Nqes shwiya",
+      "arabic": "نقص شوية",
+      "arabic_reviewed": false,
+      "tr": {
+        "en": "Lower it a bit",
+        "es": "Bájelo un poco",
+        "fr": "Baisse un peu",
+        "pt": "Abaixa um pouco",
+        "de": "Etwas billiger, bitte"
+      },
+      "pron": {
+        "en": "N-qes SHWEE-ya",
+        "es": "N-kes CHUÍ-ia",
+        "fr": "N-kess CHWI-ya",
+        "pt": "N-kés XUÍ-ia",
+        "de": "N-kes SCHWI-ja"
+      },
+      "reviewed": true,
+      "source": "youssef"
+    },
+    {
+      "id": "shop_alot",
+      "topic": "shopping",
+      "darija": "Bzaf",
+      "arabic": "بزاف",
+      "arabic_reviewed": false,
+      "tr": {
+        "en": "A lot / Very",
+        "es": "Mucho / Muy",
+        "fr": "Beaucoup / Très",
+        "pt": "Muito",
+        "de": "Viel / Sehr"
+      },
+      "pron": {
+        "en": "b-ZAAF",
+        "es": "b-SAF",
+        "fr": "b-ZAF",
+        "pt": "b-ZÁF",
+        "de": "b-SAF"
+      },
+      "reviewed": true,
+      "source": "youssef"
+    },
+    {
+      "id": "shop_taketwo",
+      "topic": "shopping",
+      "darija": "Ghadi nakhod jouj",
+      "arabic": "غادي ناخد جوج",
+      "arabic_reviewed": false,
+      "tr": {
+        "en": "I'll take two",
+        "es": "Me llevo dos",
+        "fr": "J'en prends deux",
+        "pt": "Levo dois",
+        "de": "Ich nehme zwei"
+      },
+      "pron": {
+        "en": "GHAA-dee na-KHOD JOOJ",
+        "es": "GHA-di na-JOD YUY",
+        "fr": "RA-di na-KHOD JOUJ",
+        "pt": "GHA-di na-KHOD JUJ",
+        "de": "RA-di na-CHOD DSCHUDSCH"
+      },
+      "reviewed": true,
+      "source": "youssef"
+    },
+    {
+      "id": "shop_giveme",
+      "topic": "shopping",
+      "darija": "Atini…",
+      "arabic": "عطيني…",
+      "arabic_reviewed": false,
+      "tr": {
+        "en": "Give me…",
+        "es": "Deme…",
+        "fr": "Donne-moi…",
+        "pt": "Dê-me…",
+        "de": "Geben Sie mir…"
+      },
+      "pron": {
+        "en": "AA-tee-nee…",
+        "es": "A-ti-ni…",
+        "fr": "A-ti-ni…",
+        "pt": "A-ti-ni…",
+        "de": "A-ti-ni…"
+      },
+      "reviewed": true,
+      "source": "youssef"
+    },
+    {
+      "id": "shop_lastprice",
+      "topic": "shopping",
+      "darija": "Akhir taman?",
+      "arabic": "آخر تمن؟",
+      "arabic_reviewed": false,
+      "tr": {
+        "en": "Last price?",
+        "es": "¿Último precio?",
+        "fr": "Dernier prix ?",
+        "pt": "Último preço?",
+        "de": "Letzter Preis?"
+      },
+      "pron": {
+        "en": "AA-kheer ta-MAN?",
+        "es": "A-jir ta-MAN?",
+        "fr": "A-khir ta-MAN?",
+        "pt": "A-khir ta-MAN?",
+        "de": "A-chir ta-MAN?"
+      },
+      "reviewed": true,
+      "source": "youssef"
+    },
+    {
+      "id": "shop_looking",
+      "topic": "shopping",
+      "darija": "Ghir kanshouf",
+      "arabic": "غير كنشوف",
+      "arabic_reviewed": false,
+      "tr": {
+        "en": "Just looking",
+        "es": "Solo estoy mirando",
+        "fr": "Je regarde seulement",
+        "pt": "Só estou a ver",
+        "de": "Ich schaue nur"
+      },
+      "pron": {
+        "en": "GHEER kan-SHOOF",
+        "es": "GHIR kan-CHUF",
+        "fr": "RIR kan-CHOUF",
+        "pt": "GHIR kan-XUF",
+        "de": "RIR kan-SCHUF"
+      },
+      "reviewed": true,
+      "source": "youssef"
+    },
+    {
+      "id": "shop_this",
+      "topic": "shopping",
+      "darija": "Hadi",
+      "arabic": "هادي",
+      "arabic_reviewed": false,
+      "tr": {
+        "en": "This one",
+        "es": "Este",
+        "fr": "Celui-ci",
+        "pt": "Este",
+        "de": "Dieses hier"
+      },
+      "pron": {
+        "en": "HAA-dee",
+        "es": "HA-di",
+        "fr": "HA-di",
+        "pt": "HA-di",
+        "de": "HA-di"
+      },
+      "reviewed": true,
+      "source": "youssef"
+    },
+    {
+      "id": "shop_card",
+      "topic": "shopping",
+      "darija": "Wash katqbel la carte?",
+      "arabic": "واش كتقبل لاكارط؟",
+      "arabic_reviewed": false,
+      "tr": {
+        "en": "Do you accept cards?",
+        "es": "¿Acepta tarjeta?",
+        "fr": "Vous acceptez la carte ?",
+        "pt": "Aceita cartão?",
+        "de": "Nehmen Sie Karte?"
+      },
+      "pron": {
+        "en": "WASH kat-QBEL la-KART?",
+        "es": "UACH kat-KBEL la-KART?",
+        "fr": "OUACH kat-KBEL la-KART?",
+        "pt": "UAX kat-KBEL la-KART?",
+        "de": "WASCH kat-KBEL la-KART?"
+      },
+      "reviewed": true,
+      "source": "youssef"
+    },
+    {
+      "id": "price_2",
+      "topic": "prices",
+      "darija": "Zouj drahem",
+      "arabic": "جوج دراهم",
+      "arabic_reviewed": false,
+      "tr": {
+        "en": "2 DH (2 dirhams)",
+        "es": "2 DH (2 dírhams)",
+        "fr": "2 DH (2 dirhams)",
+        "pt": "2 DH (2 dirrãs)",
+        "de": "2 DH (2 Dirham)"
+      },
+      "pron": {
+        "en": "ZOOJ dra-HEM",
+        "es": "SUY dra-HEM",
+        "fr": "ZOUJ dra-HÈM",
+        "pt": "ZÔJ dra-HÉM",
+        "de": "SUSCH dra-HEM"
+      },
+      "reviewed": true,
+      "source": "youssef"
+    },
+    {
+      "id": "price_3",
+      "topic": "prices",
+      "darija": "Tlata drahem",
+      "arabic": "تلاتة دراهم",
+      "arabic_reviewed": false,
+      "tr": {
+        "en": "3 DH (3 dirhams)",
+        "es": "3 DH (3 dírhams)",
+        "fr": "3 DH (3 dirhams)",
+        "pt": "3 DH (3 dirrãs)",
+        "de": "3 DH (3 Dirham)"
+      },
+      "pron": {
+        "en": "TLAA-ta dra-HEM",
+        "es": "TLA-ta dra-HEM",
+        "fr": "TLA-ta dra-HÈM",
+        "pt": "TLÁ-ta dra-HÉM",
+        "de": "TLA-ta dra-HEM"
+      },
+      "reviewed": true,
+      "source": "youssef"
+    },
+    {
+      "id": "price_5",
+      "topic": "prices",
+      "darija": "Khamsa drahem",
+      "arabic": "خمسة دراهم",
+      "arabic_reviewed": false,
+      "tr": {
+        "en": "5 DH (5 dirhams)",
+        "es": "5 DH (5 dírhams)",
+        "fr": "5 DH (5 dirhams)",
+        "pt": "5 DH (5 dirrãs)",
+        "de": "5 DH (5 Dirham)"
+      },
+      "pron": {
+        "en": "KHAM-sa dra-HEM",
+        "es": "JAM-sa dra-HEM",
+        "fr": "KHAM-sa dra-HÈM",
+        "pt": "KHÁM-sa dra-HÉM",
+        "de": "CHAM-sa dra-HEM"
+      },
+      "reviewed": true,
+      "source": "youssef"
+    },
+    {
+      "id": "price_10",
+      "topic": "prices",
+      "darija": "Ashra drahem",
+      "arabic": "عشرة دراهم",
+      "arabic_reviewed": false,
+      "tr": {
+        "en": "10 DH (10 dirhams)",
+        "es": "10 DH (10 dírhams)",
+        "fr": "10 DH (10 dirhams)",
+        "pt": "10 DH (10 dirrãs)",
+        "de": "10 DH (10 Dirham)"
+      },
+      "pron": {
+        "en": "ASH-ra dra-HEM",
+        "es": "ACH-ra dra-HEM",
+        "fr": "ACH-ra dra-HÈM",
+        "pt": "ÁCH-ra dra-HÉM",
+        "de": "ASCH-ra dra-HEM"
+      },
+      "reviewed": true,
+      "source": "youssef"
+    },
+    {
+      "id": "price_11",
+      "topic": "prices",
+      "darija": "Hdash l-derhem",
+      "arabic": "حداش الدرهم",
+      "arabic_reviewed": false,
+      "tr": {
+        "en": "11 DH (11 dirhams)",
+        "es": "11 DH (11 dírhams)",
+        "fr": "11 DH (11 dirhams)",
+        "pt": "11 DH (11 dirrãs)",
+        "de": "11 DH (11 Dirham)"
+      },
+      "pron": {
+        "en": "h-DAASH el-DER-hem",
+        "es": "j-DACH el-DER-jem",
+        "fr": "h-DACH el-DÈR-hèm",
+        "pt": "h-DÁCH el-DÉR-hem",
+        "de": "h-DASCH el-DER-hem"
+      },
+      "reviewed": true,
+      "source": "youssef"
+    },
+    {
+      "id": "price_12",
+      "topic": "prices",
+      "darija": "Tnash l-derhem",
+      "arabic": "طناش الدرهم",
+      "arabic_reviewed": false,
+      "tr": {
+        "en": "12 DH (12 dirhams)",
+        "es": "12 DH (12 dírhams)",
+        "fr": "12 DH (12 dirhams)",
+        "pt": "12 DH (12 dirrãs)",
+        "de": "12 DH (12 Dirham)"
+      },
+      "pron": {
+        "en": "t-NAASH el-DER-hem",
+        "es": "t-NACH el-DER-jem",
+        "fr": "t-NACH el-DÈR-hèm",
+        "pt": "t-NÁCH el-DÉR-hem",
+        "de": "t-NASCH el-DER-hem"
+      },
+      "reviewed": true,
+      "source": "youssef"
+    },
+    {
+      "id": "price_20",
+      "topic": "prices",
+      "darija": "Ashrin derhem",
+      "arabic": "عشرين درهم",
+      "arabic_reviewed": false,
+      "tr": {
+        "en": "20 DH (20 dirhams)",
+        "es": "20 DH (20 dírhams)",
+        "fr": "20 DH (20 dirhams)",
+        "pt": "20 DH (20 dirrãs)",
+        "de": "20 DH (20 Dirham)"
+      },
+      "pron": {
+        "en": "ash-REEN DER-hem",
+        "es": "ach-RIN DER-jem",
+        "fr": "ach-RINE DÈR-hèm",
+        "pt": "ach-RÍN DÉR-hem",
+        "de": "asch-RIN DER-hem"
+      },
+      "reviewed": true,
+      "source": "youssef"
+    },
+    {
+      "id": "price_50",
+      "topic": "prices",
+      "darija": "Khamsin derhem",
+      "arabic": "خمسين درهم",
+      "arabic_reviewed": false,
+      "tr": {
+        "en": "50 DH (50 dirhams)",
+        "es": "50 DH (50 dírhams)",
+        "fr": "50 DH (50 dirhams)",
+        "pt": "50 DH (50 dirrãs)",
+        "de": "50 DH (50 Dirham)"
+      },
+      "pron": {
+        "en": "kham-SEEN DER-hem",
+        "es": "jam-SIN DER-jem",
+        "fr": "kham-SINE DÈR-hèm",
+        "pt": "kham-SÍN DÉR-hem",
+        "de": "cham-SIN DER-hem"
+      },
+      "reviewed": true,
+      "source": "youssef"
+    },
+    {
+      "id": "num_4",
+      "topic": "numbers",
+      "darija": "Rb3a",
+      "arabic": "ربعة",
+      "arabic_reviewed": false,
+      "tr": {
+        "en": "4 (four)",
+        "es": "4 (cuatro)",
+        "fr": "4 (quatre)",
+        "pt": "4 (quatro)",
+        "de": "4 (vier)"
+      },
+      "pron": {
+        "en": "RBAA",
+        "es": "RBA",
+        "fr": "RBA",
+        "pt": "RBA",
+        "de": "RBA"
+      },
+      "reviewed": true,
+      "source": "youssef"
+    },
+    {
+      "id": "num_9",
+      "topic": "numbers",
+      "darija": "Tes3oud",
+      "arabic": "تسعود",
+      "arabic_reviewed": false,
+      "tr": {
+        "en": "9 (nine)",
+        "es": "9 (nueve)",
+        "fr": "9 (neuf)",
+        "pt": "9 (nove)",
+        "de": "9 (neun)"
+      },
+      "pron": {
+        "en": "tas-SOOD",
+        "es": "tas-SUD",
+        "fr": "tas-SOUD",
+        "pt": "tas-SUD",
+        "de": "tas-SUD"
+      },
+      "reviewed": true,
+      "source": "youssef"
+    },
+    {
+      "id": "num_0",
+      "topic": "numbers",
+      "darija": "Zero",
+      "arabic": "زيرو",
+      "arabic_reviewed": false,
+      "tr": {
+        "en": "0 (zero)",
+        "es": "0 (cero)",
+        "fr": "0 (zéro)",
+        "pt": "0 (zero)",
+        "de": "0 (null)"
+      },
+      "pron": {
+        "en": "ZE-ro",
+        "es": "SE-ro",
+        "fr": "ZE-ro",
+        "pt": "ZE-ro",
+        "de": "SE-ro"
+      },
+      "reviewed": true,
+      "source": "youssef"
+    },
+    {
+      "id": "num_1",
+      "topic": "numbers",
+      "darija": "Wahed",
+      "arabic": "واحد",
+      "arabic_reviewed": false,
+      "tr": {
+        "en": "1 (one)",
+        "es": "1 (uno)",
+        "fr": "1 (un)",
+        "pt": "1 (um)",
+        "de": "1 (eins)"
+      },
+      "pron": {
+        "en": "WAA-hed",
+        "es": "UA-hed",
+        "fr": "OUA-hed",
+        "pt": "UA-hed",
+        "de": "WA-hed"
+      },
+      "reviewed": true,
+      "source": "youssef"
+    },
+    {
+      "id": "num_2",
+      "topic": "numbers",
+      "darija": "Jouj",
+      "arabic": "جوج",
+      "arabic_reviewed": false,
+      "tr": {
+        "en": "2 (two)",
+        "es": "2 (dos)",
+        "fr": "2 (deux)",
+        "pt": "2 (dois)",
+        "de": "2 (zwei)"
+      },
+      "pron": {
+        "en": "JOOJ",
+        "es": "YUY",
+        "fr": "JOUJ",
+        "pt": "JUJ",
+        "de": "DSCHUDSCH"
+      },
+      "reviewed": true,
+      "source": "youssef"
+    },
+    {
+      "id": "num_3",
+      "topic": "numbers",
+      "darija": "Tlata",
+      "arabic": "تلاتة",
+      "arabic_reviewed": false,
+      "tr": {
+        "en": "3 (three)",
+        "es": "3 (tres)",
+        "fr": "3 (trois)",
+        "pt": "3 (três)",
+        "de": "3 (drei)"
+      },
+      "pron": {
+        "en": "TLAA-ta",
+        "es": "TLA-ta",
+        "fr": "TLA-ta",
+        "pt": "TLA-ta",
+        "de": "TLA-ta"
+      },
+      "reviewed": true,
+      "source": "youssef"
+    },
+    {
+      "id": "num_5",
+      "topic": "numbers",
+      "darija": "Khamsa",
+      "arabic": "خمسة",
+      "arabic_reviewed": false,
+      "tr": {
+        "en": "5 (five)",
+        "es": "5 (cinco)",
+        "fr": "5 (cinq)",
+        "pt": "5 (cinco)",
+        "de": "5 (fünf)"
+      },
+      "pron": {
+        "en": "KHAM-sa",
+        "es": "JAM-sa",
+        "fr": "KHAM-sa",
+        "pt": "KHAM-sa",
+        "de": "CHAM-sa"
+      },
+      "reviewed": true,
+      "source": "youssef"
+    },
+    {
+      "id": "num_6",
+      "topic": "numbers",
+      "darija": "Stta",
+      "arabic": "ستة",
+      "arabic_reviewed": false,
+      "tr": {
+        "en": "6 (six)",
+        "es": "6 (seis)",
+        "fr": "6 (six)",
+        "pt": "6 (seis)",
+        "de": "6 (sechs)"
+      },
+      "pron": {
+        "en": "STTA",
+        "es": "STTA",
+        "fr": "STTA",
+        "pt": "STTA",
+        "de": "STTA"
+      },
+      "reviewed": true,
+      "source": "youssef"
+    },
+    {
+      "id": "num_7",
+      "topic": "numbers",
+      "darija": "Sbaa",
+      "arabic": "سبعة",
+      "arabic_reviewed": false,
+      "tr": {
+        "en": "7 (seven)",
+        "es": "7 (siete)",
+        "fr": "7 (sept)",
+        "pt": "7 (sete)",
+        "de": "7 (sieben)"
+      },
+      "pron": {
+        "en": "SBAA",
+        "es": "SBA",
+        "fr": "SBA",
+        "pt": "SBA",
+        "de": "SBA"
+      },
+      "reviewed": true,
+      "source": "youssef"
+    },
+    {
+      "id": "num_8",
+      "topic": "numbers",
+      "darija": "Tmanya",
+      "arabic": "تمنية",
+      "arabic_reviewed": false,
+      "tr": {
+        "en": "8 (eight)",
+        "es": "8 (ocho)",
+        "fr": "8 (huit)",
+        "pt": "8 (oito)",
+        "de": "8 (acht)"
+      },
+      "pron": {
+        "en": "TMAN-ya",
+        "es": "TMAN-ya",
+        "fr": "TMAN-ya",
+        "pt": "TMAN-ya",
+        "de": "TMAN-ja"
+      },
+      "reviewed": true,
+      "source": "youssef"
+    },
+    {
+      "id": "num_10",
+      "topic": "numbers",
+      "darija": "Ashra",
+      "arabic": "عشرة",
+      "arabic_reviewed": false,
+      "tr": {
+        "en": "10 (ten)",
+        "es": "10 (diez)",
+        "fr": "10 (dix)",
+        "pt": "10 (dez)",
+        "de": "10 (zehn)"
+      },
+      "pron": {
+        "en": "ASH-ra",
+        "es": "ACH-ra",
+        "fr": "ACH-ra",
+        "pt": "AX-ra",
+        "de": "ASCH-ra"
+      },
+      "reviewed": true,
+      "source": "youssef"
+    },
+    {
+      "id": "num_20",
+      "topic": "numbers",
+      "darija": "Ashrin",
+      "arabic": "عشرين",
+      "arabic_reviewed": false,
+      "tr": {
+        "en": "20 (twenty)",
+        "es": "20 (veinte)",
+        "fr": "20 (vingt)",
+        "pt": "20 (vinte)",
+        "de": "20 (zwanzig)"
+      },
+      "pron": {
+        "en": "ash-REEN",
+        "es": "ach-RIN",
+        "fr": "ach-RIN",
+        "pt": "ax-RIN",
+        "de": "asch-RIN"
+      },
+      "reviewed": true,
+      "source": "youssef"
+    },
+    {
+      "id": "num_30",
+      "topic": "numbers",
+      "darija": "Tlatin",
+      "arabic": "تلاتين",
+      "arabic_reviewed": false,
+      "tr": {
+        "en": "30 (thirty)",
+        "es": "30 (treinta)",
+        "fr": "30 (trente)",
+        "pt": "30 (trinta)",
+        "de": "30 (dreißig)"
+      },
+      "pron": {
+        "en": "tla-TEEN",
+        "es": "tla-TIN",
+        "fr": "tla-TIN",
+        "pt": "tla-TIN",
+        "de": "tla-TIN"
+      },
+      "reviewed": true,
+      "source": "youssef"
+    },
+    {
+      "id": "num_40",
+      "topic": "numbers",
+      "darija": "Rebain",
+      "arabic": "ربعين",
+      "arabic_reviewed": false,
+      "tr": {
+        "en": "40 (forty)",
+        "es": "40 (cuarenta)",
+        "fr": "40 (quarante)",
+        "pt": "40 (quarenta)",
+        "de": "40 (vierzig)"
+      },
+      "pron": {
+        "en": "reb-AYN",
+        "es": "reb-ÁIN",
+        "fr": "reb-AÏN",
+        "pt": "reb-AIN",
+        "de": "reb-AIN"
+      },
+      "reviewed": true,
+      "source": "youssef"
+    },
+    {
+      "id": "num_50",
+      "topic": "numbers",
+      "darija": "Khamsin",
+      "arabic": "خمسين",
+      "arabic_reviewed": false,
+      "tr": {
+        "en": "50 (fifty)",
+        "es": "50 (cincuenta)",
+        "fr": "50 (cinquante)",
+        "pt": "50 (cinquenta)",
+        "de": "50 (fünfzig)"
+      },
+      "pron": {
+        "en": "kham-SEEN",
+        "es": "jam-SIN",
+        "fr": "kham-SIN",
+        "pt": "kham-SIN",
+        "de": "cham-SIN"
+      },
+      "reviewed": true,
+      "source": "youssef"
+    },
+    {
+      "id": "num_100",
+      "topic": "numbers",
+      "darija": "Mya",
+      "arabic": "مية",
+      "arabic_reviewed": false,
+      "tr": {
+        "en": "100 (one hundred)",
+        "es": "100 (cien)",
+        "fr": "100 (cent)",
+        "pt": "100 (cem)",
+        "de": "100 (hundert)"
+      },
+      "pron": {
+        "en": "MYA",
+        "es": "MYA",
+        "fr": "MYA",
+        "pt": "MYA",
+        "de": "MJA"
+      },
+      "reviewed": true,
+      "source": "youssef"
+    },
+    {
+      "id": "num_200",
+      "topic": "numbers",
+      "darija": "Mitin",
+      "arabic": "ميتين",
+      "arabic_reviewed": false,
+      "tr": {
+        "en": "200",
+        "es": "200",
+        "fr": "200",
+        "pt": "200",
+        "de": "200"
+      },
+      "pron": {
+        "en": "mee-TEEN",
+        "es": "mi-TIN",
+        "fr": "mi-TIN",
+        "pt": "mi-TIN",
+        "de": "mi-TIN"
+      },
+      "reviewed": true,
+      "source": "youssef"
+    },
+    {
+      "id": "num_500",
+      "topic": "numbers",
+      "darija": "Khamsmya",
+      "arabic": "خمسمية",
+      "arabic_reviewed": false,
+      "tr": {
+        "en": "500",
+        "es": "500",
+        "fr": "500",
+        "pt": "500",
+        "de": "500"
+      },
+      "pron": {
+        "en": "khams-MYA",
+        "es": "jams-MYA",
+        "fr": "khams-MYA",
+        "pt": "khams-MYA",
+        "de": "chams-MJA"
+      },
+      "reviewed": true,
+      "source": "youssef"
+    },
+    {
+      "id": "num_1000",
+      "topic": "numbers",
+      "darija": "Alf",
+      "arabic": "ألف",
+      "arabic_reviewed": false,
+      "tr": {
+        "en": "1000",
+        "es": "1000",
+        "fr": "1000",
+        "pt": "1000",
+        "de": "1000"
+      },
+      "pron": {
+        "en": "ALF",
+        "es": "ALF",
+        "fr": "ALF",
+        "pt": "ALF",
+        "de": "ALF"
+      },
+      "reviewed": true,
+      "source": "youssef"
+    },
+    {
+      "id": "num_frank1000",
+      "topic": "numbers",
+      "darija": "Alf frank (= 10 DH)",
+      "arabic": "ألف فرنك",
+      "arabic_reviewed": false,
+      "tr": {
+        "en": "1000 frank = 10 dirhams",
+        "es": "1000 frank = 10 dírhams",
+        "fr": "1000 frank = 10 dirhams",
+        "pt": "1000 frank = 10 dirrãs",
+        "de": "1000 Frank = 10 Dirham"
+      },
+      "pron": {
+        "en": "ALF FRANK",
+        "es": "ALF FRANK",
+        "fr": "ALF FRANK",
+        "pt": "ALF FRANK",
+        "de": "ALF FRANK"
+      },
+      "reviewed": true,
+      "source": "youssef"
+    },
+    {
+      "id": "go_where",
+      "topic": "getting_around",
+      "darija": "Fin kayn…?",
+      "arabic": "فين كاين…؟",
+      "arabic_reviewed": false,
+      "tr": {
+        "en": "Where is…?",
+        "es": "¿Dónde está…?",
+        "fr": "Où est… ?",
+        "pt": "Onde fica…?",
+        "de": "Wo ist…?"
+      },
+      "pron": {
+        "en": "FEEN KAYN…?",
+        "es": "FIN KÁIN…?",
+        "fr": "FINE KAÏNE… ?",
+        "pt": "FÍN KÁIN…?",
+        "de": "FIN KAIN…?"
+      },
+      "reviewed": true,
+      "source": "youssef"
+    },
+    {
+      "id": "go_stop",
+      "topic": "getting_around",
+      "darija": "Wqef hna, afak",
+      "arabic": "وقف هنا، عافاك",
+      "arabic_reviewed": false,
+      "tr": {
+        "en": "Stop here, please",
+        "es": "Pare aquí, por favor",
+        "fr": "Arrête-toi ici, s'il te plaît",
+        "pt": "Pare aqui, por favor",
+        "de": "Halten Sie hier, bitte"
+      },
+      "pron": {
+        "en": "WQEF HNA, AA-fak",
+        "es": "UKEF HNA, AA-fak",
+        "fr": "OUKÈF HNA, AA-fak",
+        "pt": "UKÉF HNÁ, AA-fak",
+        "de": "WKEF HNA, AA-fak"
+      },
+      "reviewed": true,
+      "source": "youssef"
+    },
+    {
+      "id": "go_port",
+      "topic": "getting_around",
+      "darija": "L-mersa",
+      "arabic": "المرسى",
+      "arabic_reviewed": false,
+      "tr": {
+        "en": "The port",
+        "es": "El puerto",
+        "fr": "Le port",
+        "pt": "O porto",
+        "de": "Der Hafen"
+      },
+      "pron": {
+        "en": "el-MER-sa",
+        "es": "el-MER-sa",
+        "fr": "el-MÈR-sa",
+        "pt": "el-MÉR-sa",
+        "de": "el-MER-sa"
+      },
+      "reviewed": true,
+      "source": "youssef"
+    },
+    {
+      "id": "go_medina",
+      "topic": "getting_around",
+      "darija": "L-medina",
+      "arabic": "المدينة",
+      "arabic_reviewed": false,
+      "tr": {
+        "en": "The medina (old town)",
+        "es": "La medina (ciudad vieja)",
+        "fr": "La médina (vieille ville)",
+        "pt": "A medina (cidade velha)",
+        "de": "Die Medina (Altstadt)"
+      },
+      "pron": {
+        "en": "el-meh-DEE-na",
+        "es": "el-me-DI-na",
+        "fr": "el-mé-DI-na",
+        "pt": "el-me-DÍ-na",
+        "de": "el-me-DI-na"
+      },
+      "reviewed": true,
+      "source": "youssef"
+    },
+    {
+      "id": "taxi_meter",
+      "topic": "taxi",
+      "darija": "Khdem l-conteur, afak",
+      "arabic": "خدم الكونتور، عافاك",
+      "arabic_reviewed": false,
+      "tr": {
+        "en": "Turn on the meter, please",
+        "es": "Ponga el taxímetro, por favor",
+        "fr": "Mets le compteur, s'il te plaît",
+        "pt": "Ligue o taxímetro, por favor",
+        "de": "Bitte den Taxameter einschalten"
+      },
+      "pron": {
+        "en": "KHDEM el-kon-TEUR, AA-fak",
+        "es": "JDEM el-kon-TER, AA-fak",
+        "fr": "KHDÈM el-kon-TEUR, AA-fak",
+        "pt": "KHDÉM el-kon-TÊR, AA-fak",
+        "de": "CHDEM el-kon-TÖR, AA-fak"
+      },
+      "reviewed": true,
+      "source": "youssef"
+    },
+    {
+      "id": "taxi_howmuchto",
+      "topic": "taxi",
+      "darija": "Bshhal l…?",
+      "arabic": "بشحال لـ…؟",
+      "arabic_reviewed": false,
+      "tr": {
+        "en": "How much to…?",
+        "es": "¿Cuánto cuesta hasta…?",
+        "fr": "C'est combien pour aller à… ?",
+        "pt": "Quanto custa até…?",
+        "de": "Wie viel kostet es bis…?"
+      },
+      "pron": {
+        "en": "b-sh-HAAL l…?",
+        "es": "b-ch-HAL l…?",
+        "fr": "b-ch-HAL l…?",
+        "pt": "b-x-HAL l…?",
+        "de": "b-sch-HAL l…?"
+      },
+      "reviewed": true,
+      "source": "youssef"
+    },
+    {
+      "id": "taxi_takeme",
+      "topic": "taxi",
+      "darija": "Ddini l-had l-blassa, afak",
+      "arabic": "ديني لهاد البلاصة، عافاك",
+      "arabic_reviewed": false,
+      "tr": {
+        "en": "Take me to this place, please (show the address)",
+        "es": "Lléveme a este lugar, por favor (enseñe la dirección)",
+        "fr": "Emmène-moi à cet endroit, s'il te plaît (montre l'adresse)",
+        "pt": "Leve-me a este lugar, por favor (mostre a morada)",
+        "de": "Bringen Sie mich zu diesem Ort, bitte (Adresse zeigen)"
+      },
+      "pron": {
+        "en": "DDEE-nee l-HAD el-BLAS-sa, AA-fak",
+        "es": "DDI-ni l-HAD el-BLAS-sa, AA-fak",
+        "fr": "DDI-ni l-HAD el-BLAS-sa, AA-fak",
+        "pt": "DDI-ni l-HAD el-BLAS-sa, AA-fak",
+        "de": "DDI-ni l-HAD el-BLAS-sa, AA-fak"
+      },
+      "reviewed": true,
+      "source": "youssef"
+    },
+    {
+      "id": "taxi_small",
+      "topic": "taxi",
+      "darija": "Taxi sghir",
+      "arabic": "طاكسي صغير",
+      "arabic_reviewed": false,
+      "tr": {
+        "en": "Petit taxi (inside the city)",
+        "es": "Taxi pequeño (dentro de la ciudad)",
+        "fr": "Petit taxi (en ville)",
+        "pt": "Táxi pequeno (dentro da cidade)",
+        "de": "Kleines Taxi (in der Stadt)"
+      },
+      "pron": {
+        "en": "TAK-see SGHEER",
+        "es": "TAK-si SGHIR",
+        "fr": "TAK-si SRIR",
+        "pt": "TAK-si SGHIR",
+        "de": "TAK-si SRIR"
+      },
+      "reviewed": true,
+      "source": "youssef"
+    },
+    {
+      "id": "taxi_big",
+      "topic": "taxi",
+      "darija": "Taxi kbir",
+      "arabic": "طاكسي كبير",
+      "arabic_reviewed": false,
+      "tr": {
+        "en": "Grand taxi (to other towns, regions or far neighborhoods)",
+        "es": "Taxi grande (a otras ciudades, regiones o barrios lejanos)",
+        "fr": "Grand taxi (vers d'autres villes, régions ou quartiers éloignés)",
+        "pt": "Táxi grande (para outras cidades, regiões ou bairros distantes)",
+        "de": "Großes Taxi (in andere Städte, Regionen oder entfernte Viertel)"
+      },
+      "pron": {
+        "en": "TAK-see KBEER",
+        "es": "TAK-si KBIR",
+        "fr": "TAK-si KBIR",
+        "pt": "TAK-si KBIR",
+        "de": "TAK-si KBIR"
+      },
+      "reviewed": true,
+      "source": "youssef"
+    },
+    {
+      "id": "taxi_herefine",
+      "topic": "taxi",
+      "darija": "Ghir hna, afak",
+      "arabic": "غير هنا، عافاك",
+      "arabic_reviewed": false,
+      "tr": {
+        "en": "Right here, please",
+        "es": "Aquí mismo, por favor",
+        "fr": "Juste ici, s'il te plaît",
+        "pt": "Mesmo aqui, por favor",
+        "de": "Genau hier, bitte"
+      },
+      "pron": {
+        "en": "GHEER HNA, AA-fak",
+        "es": "GHIR HNA, AA-fak",
+        "fr": "RIR HNA, AA-fak",
+        "pt": "GHIR HNA, AA-fak",
+        "de": "RIR HNA, AA-fak"
+      },
+      "reviewed": true,
+      "source": "youssef"
+    },
+    {
+      "id": "taxi_slowly",
+      "topic": "taxi",
+      "darija": "Beshwiya, afak",
+      "arabic": "بشوية، عافاك",
+      "arabic_reviewed": false,
+      "tr": {
+        "en": "Slowly, please",
+        "es": "Despacio, por favor",
+        "fr": "Doucement, s'il te plaît",
+        "pt": "Devagar, por favor",
+        "de": "Langsam, bitte"
+      },
+      "pron": {
+        "en": "besh-WEE-ya, AA-fak",
+        "es": "bech-UI-ya, AA-fak",
+        "fr": "bech-OUI-ya, AA-fak",
+        "pt": "bex-UI-ya, AA-fak",
+        "de": "besch-WI-ja, AA-fak"
+      },
+      "reviewed": true,
+      "source": "youssef"
+    },
+    {
+      "id": "dir_far",
+      "topic": "directions",
+      "darija": "B3id",
+      "arabic": "بعيد",
+      "arabic_reviewed": false,
+      "tr": {
+        "en": "Far",
+        "es": "Lejos",
+        "fr": "Loin",
+        "pt": "Longe",
+        "de": "Weit"
+      },
+      "pron": {
+        "en": "b-AYD",
+        "es": "b-ÁID",
+        "fr": "b-AÏD",
+        "pt": "b-AID",
+        "de": "b-AID"
+      },
+      "reviewed": true,
+      "source": "youssef"
+    },
+    {
+      "id": "dir_isitfar",
+      "topic": "directions",
+      "darija": "Wash b3id?",
+      "arabic": "واش بعيد؟",
+      "arabic_reviewed": false,
+      "tr": {
+        "en": "Is it far?",
+        "es": "¿Está lejos?",
+        "fr": "C'est loin ?",
+        "pt": "É longe?",
+        "de": "Ist es weit?"
+      },
+      "pron": {
+        "en": "WASH b-AYD?",
+        "es": "UACH b-ÁID?",
+        "fr": "OUACH b-AÏD?",
+        "pt": "UAX b-AID?",
+        "de": "WASCH b-AID?"
+      },
+      "reviewed": true,
+      "source": "youssef"
+    },
+    {
+      "id": "dir_right",
+      "topic": "directions",
+      "darija": "L-limen",
+      "arabic": "لليمن",
+      "arabic_reviewed": false,
+      "tr": {
+        "en": "To the right",
+        "es": "A la derecha",
+        "fr": "À droite",
+        "pt": "À direita",
+        "de": "Nach rechts"
+      },
+      "pron": {
+        "en": "el-LEE-men",
+        "es": "el-LI-men",
+        "fr": "el-LI-men",
+        "pt": "el-LI-men",
+        "de": "el-LI-men"
+      },
+      "reviewed": true,
+      "source": "youssef"
+    },
+    {
+      "id": "dir_left",
+      "topic": "directions",
+      "darija": "L-lisser",
+      "arabic": "لليسر",
+      "arabic_reviewed": false,
+      "tr": {
+        "en": "To the left",
+        "es": "A la izquierda",
+        "fr": "À gauche",
+        "pt": "À esquerda",
+        "de": "Nach links"
+      },
+      "pron": {
+        "en": "el-LEE-ser",
+        "es": "el-LI-ser",
+        "fr": "el-LI-ser",
+        "pt": "el-LI-ser",
+        "de": "el-LI-ser"
+      },
+      "reviewed": true,
+      "source": "youssef"
+    },
+    {
+      "id": "dir_straight",
+      "topic": "directions",
+      "darija": "Nishan",
+      "arabic": "نيشان",
+      "arabic_reviewed": false,
+      "tr": {
+        "en": "Straight ahead",
+        "es": "Todo recto",
+        "fr": "Tout droit",
+        "pt": "Sempre em frente",
+        "de": "Geradeaus"
+      },
+      "pron": {
+        "en": "nee-SHAAN",
+        "es": "ni-CHAN",
+        "fr": "ni-CHAN",
+        "pt": "ni-XAN",
+        "de": "ni-SCHAN"
+      },
+      "reviewed": true,
+      "source": "youssef"
+    },
+    {
+      "id": "dir_near",
+      "topic": "directions",
+      "darija": "Qrib",
+      "arabic": "قريب",
+      "arabic_reviewed": false,
+      "tr": {
+        "en": "Near",
+        "es": "Cerca",
+        "fr": "Près",
+        "pt": "Perto",
+        "de": "Nah"
+      },
+      "pron": {
+        "en": "QREEB",
+        "es": "KRIB",
+        "fr": "KRIB",
+        "pt": "KRIB",
+        "de": "KRIB"
+      },
+      "reviewed": true,
+      "source": "youssef"
+    },
+    {
+      "id": "dir_lost",
+      "topic": "directions",
+      "darija": "Tlft",
+      "arabic": "تلفت",
+      "arabic_reviewed": false,
+      "tr": {
+        "en": "I'm lost",
+        "es": "Me he perdido",
+        "fr": "Je suis perdu",
+        "pt": "Estou perdido",
+        "de": "Ich habe mich verlaufen"
+      },
+      "pron": {
+        "en": "TLEFT",
+        "es": "TLEFT",
+        "fr": "TLEFT",
+        "pt": "TLEFT",
+        "de": "TLEFT"
+      },
+      "reviewed": true,
+      "source": "youssef"
+    },
+    {
+      "id": "dir_toilet",
+      "topic": "directions",
+      "darija": "Fin kayna t-twalit?",
+      "arabic": "فين كاينة الطواليت؟",
+      "arabic_reviewed": false,
+      "tr": {
+        "en": "Where is the toilet?",
+        "es": "¿Dónde está el baño?",
+        "fr": "Où sont les toilettes ?",
+        "pt": "Onde fica a casa de banho?",
+        "de": "Wo ist die Toilette?"
+      },
+      "pron": {
+        "en": "FEEN KAY-na et-twa-LEET?",
+        "es": "FIN KÁI-na et-tua-LIT?",
+        "fr": "FIN KAÏ-na et-toua-LIT?",
+        "pt": "FIN KAI-na et-tua-LIT?",
+        "de": "FIN KAI-na et-twa-LIT?"
+      },
+      "reviewed": true,
+      "source": "youssef"
+    },
+    {
+      "id": "cafe_tea",
+      "topic": "cafe",
+      "darija": "Atay",
+      "arabic": "أتاي",
+      "arabic_reviewed": false,
+      "tr": {
+        "en": "Mint tea",
+        "es": "Té con menta",
+        "fr": "Thé à la menthe",
+        "pt": "Chá de hortelã",
+        "de": "Minztee"
+      },
+      "pron": {
+        "en": "a-TAY",
+        "es": "a-TÁI",
+        "fr": "a-TAÏ",
+        "pt": "a-TÁI",
+        "de": "a-TAI"
+      },
+      "reviewed": true,
+      "source": "youssef"
+    },
+    {
+      "id": "cafe_coffee",
+      "topic": "cafe",
+      "darija": "Qahwa",
+      "arabic": "قهوة",
+      "arabic_reviewed": false,
+      "tr": {
+        "en": "Coffee",
+        "es": "Café",
+        "fr": "Café",
+        "pt": "Café",
+        "de": "Kaffee"
+      },
+      "pron": {
+        "en": "QAH-wa",
+        "es": "KAH-ua",
+        "fr": "KAH-oua",
+        "pt": "KÁ-ua",
+        "de": "KAH-wa"
+      },
+      "reviewed": true,
+      "source": "youssef"
+    },
+    {
+      "id": "cafe_bill",
+      "topic": "cafe",
+      "darija": "L-hsab, afak",
+      "arabic": "الحساب، عافاك",
+      "arabic_reviewed": false,
+      "tr": {
+        "en": "The bill, please",
+        "es": "La cuenta, por favor",
+        "fr": "L'addition, s'il te plaît",
+        "pt": "A conta, por favor",
+        "de": "Die Rechnung, bitte"
+      },
+      "pron": {
+        "en": "el-h-SAAB, AA-fak",
+        "es": "el-h-SAB, AA-fak",
+        "fr": "el-HSAB, AA-fak",
+        "pt": "el-h-SÁB, AA-fak",
+        "de": "el-h-SAB, AA-fak"
+      },
+      "reviewed": true,
+      "source": "youssef"
+    },
+    {
+      "id": "food_menu",
+      "topic": "cafe",
+      "darija": "L-menu, afak",
+      "arabic": "المينو، عافاك",
+      "arabic_reviewed": false,
+      "tr": {
+        "en": "The menu, please",
+        "es": "La carta, por favor",
+        "fr": "Le menu, s'il te plaît",
+        "pt": "O menu, por favor",
+        "de": "Die Karte, bitte"
+      },
+      "pron": {
+        "en": "el-MEH-noo, AA-fak",
+        "es": "el-MEH-nu, AA-fak",
+        "fr": "el-MEH-nou, AA-fak",
+        "pt": "el-MEH-nu, AA-fak",
+        "de": "el-MEH-nu, AA-fak"
+      },
+      "reviewed": true,
+      "source": "youssef"
+    },
+    {
+      "id": "food_nosugar",
+      "topic": "cafe",
+      "darija": "Bla sokkar",
+      "arabic": "بلا سكر",
+      "arabic_reviewed": false,
+      "tr": {
+        "en": "No sugar",
+        "es": "Sin azúcar",
+        "fr": "Sans sucre",
+        "pt": "Sem açúcar",
+        "de": "Ohne Zucker"
+      },
+      "pron": {
+        "en": "BLA SOK-kar",
+        "es": "BLA SOK-kar",
+        "fr": "BLA SOK-kar",
+        "pt": "BLA SOK-kar",
+        "de": "BLA SOK-kar"
+      },
+      "reviewed": true,
+      "source": "youssef"
+    },
+    {
+      "id": "food_water",
+      "topic": "cafe",
+      "darija": "L-ma",
+      "arabic": "الما",
+      "arabic_reviewed": false,
+      "tr": {
+        "en": "Water",
+        "es": "Agua",
+        "fr": "De l'eau",
+        "pt": "Água",
+        "de": "Wasser"
+      },
+      "pron": {
+        "en": "el-MAA",
+        "es": "el-MA",
+        "fr": "el-MA",
+        "pt": "el-MA",
+        "de": "el-MA"
+      },
+      "reviewed": true,
+      "source": "youssef"
+    },
+    {
+      "id": "food_bottle",
+      "topic": "cafe",
+      "darija": "Qer3a dyal l-ma",
+      "arabic": "قرعة ديال الما",
+      "arabic_reviewed": false,
+      "tr": {
+        "en": "A bottle of water",
+        "es": "Una botella de agua",
+        "fr": "Une bouteille d'eau",
+        "pt": "Uma garrafa de água",
+        "de": "Eine Flasche Wasser"
+      },
+      "pron": {
+        "en": "QER-a DYAL el-MAA",
+        "es": "KER-a DYAL el-MA",
+        "fr": "KER-a DYAL el-MA",
+        "pt": "KER-a DYAL el-MA",
+        "de": "KER-a DJAL el-MA"
+      },
+      "reviewed": true,
+      "source": "youssef"
+    },
+    {
+      "id": "food_delicious",
+      "topic": "cafe",
+      "darija": "Bnin",
+      "arabic": "بنين",
+      "arabic_reviewed": false,
+      "tr": {
+        "en": "Delicious",
+        "es": "Delicioso",
+        "fr": "Délicieux",
+        "pt": "Delicioso",
+        "de": "Lecker"
+      },
+      "pron": {
+        "en": "BNEEN",
+        "es": "BNIN",
+        "fr": "BNIN",
+        "pt": "BNIN",
+        "de": "BNIN"
+      },
+      "reviewed": true,
+      "source": "youssef"
+    },
+    {
+      "id": "food_nomeat",
+      "topic": "cafe",
+      "darija": "Ma kanakoulsh l-lham",
+      "arabic": "ما كناكلش اللحم",
+      "arabic_reviewed": false,
+      "tr": {
+        "en": "I don't eat meat",
+        "es": "No como carne",
+        "fr": "Je ne mange pas de viande",
+        "pt": "Não como carne",
+        "de": "Ich esse kein Fleisch"
+      },
+      "pron": {
+        "en": "ma ka-na-KOOLSH el-LHAM",
+        "es": "ma ka-na-KULCH el-LHAM",
+        "fr": "ma ka-na-KOULCH el-LHAM",
+        "pt": "ma ka-na-KULX el-LHAM",
+        "de": "ma ka-na-KULSCH el-LHAM"
+      },
+      "reviewed": true,
+      "source": "youssef"
+    },
+    {
+      "id": "food_notspicy",
+      "topic": "cafe",
+      "darija": "Bla l-har",
+      "arabic": "بلا الحار",
+      "arabic_reviewed": false,
+      "tr": {
+        "en": "Not spicy",
+        "es": "Sin picante",
+        "fr": "Pas piquant",
+        "pt": "Sem picante",
+        "de": "Nicht scharf"
+      },
+      "pron": {
+        "en": "BLA el-HAAR",
+        "es": "BLA el-HAR",
+        "fr": "BLA el-HAR",
+        "pt": "BLA el-HAR",
+        "de": "BLA el-HAR"
+      },
+      "reviewed": true,
+      "source": "youssef"
+    },
+    {
+      "id": "food_another",
+      "topic": "cafe",
+      "darija": "Wahed akhor, afak",
+      "arabic": "واحد آخور، عافاك",
+      "arabic_reviewed": false,
+      "tr": {
+        "en": "One more, please",
+        "es": "Otro, por favor",
+        "fr": "Un autre, s'il te plaît",
+        "pt": "Mais um, por favor",
+        "de": "Noch eins, bitte"
+      },
+      "pron": {
+        "en": "WAA-hed AA-khor, AA-fak",
+        "es": "UA-hed A-jor, AA-fak",
+        "fr": "OUA-hed A-khor, AA-fak",
+        "pt": "UA-hed A-khor, AA-fak",
+        "de": "WA-hed A-chor, AA-fak"
+      },
+      "reviewed": true,
+      "source": "youssef"
+    },
+    {
+      "id": "hotel_booking",
+      "topic": "hotel",
+      "darija": "Andi reservation",
+      "arabic": "عندي ريزيرفاسيون",
+      "arabic_reviewed": false,
+      "tr": {
+        "en": "I have a reservation",
+        "es": "Tengo una reserva",
+        "fr": "J'ai une réservation",
+        "pt": "Tenho uma reserva",
+        "de": "Ich habe eine Reservierung"
+      },
+      "pron": {
+        "en": "AN-dee re-zer-va-SYON",
+        "es": "AN-di re-ser-va-SYON",
+        "fr": "AN-di re-zer-va-SYON",
+        "pt": "AN-di re-zer-va-SYON",
+        "de": "AN-di re-ser-va-SJON"
+      },
+      "reviewed": true,
+      "source": "youssef"
+    },
+    {
+      "id": "hotel_room",
+      "topic": "hotel",
+      "darija": "L-bit",
+      "arabic": "البيت",
+      "arabic_reviewed": false,
+      "tr": {
+        "en": "The room",
+        "es": "La habitación",
+        "fr": "La chambre",
+        "pt": "O quarto",
+        "de": "Das Zimmer"
+      },
+      "pron": {
+        "en": "el-BEET",
+        "es": "el-BIT",
+        "fr": "el-BIT",
+        "pt": "el-BIT",
+        "de": "el-BIT"
+      },
+      "reviewed": true,
+      "source": "youssef"
+    },
+    {
+      "id": "hotel_key",
+      "topic": "hotel",
+      "darija": "S-sarut",
+      "arabic": "الساروت",
+      "arabic_reviewed": false,
+      "tr": {
+        "en": "The key",
+        "es": "La llave",
+        "fr": "La clé",
+        "pt": "A chave",
+        "de": "Der Schlüssel"
+      },
+      "pron": {
+        "en": "es-sa-ROOT",
+        "es": "es-sa-RUT",
+        "fr": "es-sa-ROUT",
+        "pt": "es-sa-RUT",
+        "de": "es-sa-RUT"
+      },
+      "reviewed": true,
+      "source": "youssef"
+    },
+    {
+      "id": "hotel_wifi",
+      "topic": "hotel",
+      "darija": "Shnu l-code dyal l-wifi?",
+      "arabic": "شنو الكود ديال الويفي؟",
+      "arabic_reviewed": false,
+      "tr": {
+        "en": "What's the wifi password?",
+        "es": "¿Cuál es la clave del wifi?",
+        "fr": "C'est quoi le code du wifi ?",
+        "pt": "Qual é a senha do wifi?",
+        "de": "Wie ist das WLAN-Passwort?"
+      },
+      "pron": {
+        "en": "SHNOO el-KOD DYAL el-wee-FEE?",
+        "es": "CHNU el-KOD DYAL el-ui-FI?",
+        "fr": "CHNOU el-KOD DYAL el-oui-FI?",
+        "pt": "XNU el-KOD DYAL el-ui-FI?",
+        "de": "SCHNU el-KOD DJAL el-wi-FI?"
+      },
+      "reviewed": true,
+      "source": "youssef"
+    },
+    {
+      "id": "hotel_hotwater",
+      "topic": "hotel",
+      "darija": "Ma kaynsh l-ma s-skhoun",
+      "arabic": "ما كاينش الما السخون",
+      "arabic_reviewed": false,
+      "tr": {
+        "en": "There's no hot water",
+        "es": "No hay agua caliente",
+        "fr": "Il n'y a pas d'eau chaude",
+        "pt": "Não há água quente",
+        "de": "Es gibt kein warmes Wasser"
+      },
+      "pron": {
+        "en": "ma KAYNSH el-MAA es-SKHOON",
+        "es": "ma KÁINCH el-MA es-SJUN",
+        "fr": "ma KAÏNCH el-MA es-SKHOUN",
+        "pt": "ma KAINX el-MA es-SKHUN",
+        "de": "ma KAINSCH el-MA es-SCHUN"
+      },
+      "reviewed": true,
+      "source": "youssef"
+    },
+    {
+      "id": "hotel_breakfast",
+      "topic": "hotel",
+      "darija": "Fuqash l-ftour?",
+      "arabic": "فوقاش الفطور؟",
+      "arabic_reviewed": false,
+      "tr": {
+        "en": "What time is breakfast?",
+        "es": "¿A qué hora es el desayuno?",
+        "fr": "À quelle heure est le petit-déjeuner ?",
+        "pt": "A que horas é o pequeno-almoço?",
+        "de": "Wann gibt es Frühstück?"
+      },
+      "pron": {
+        "en": "foo-QAASH el-FTOOR?",
+        "es": "fu-KACH el-FTUR?",
+        "fr": "fou-KACH el-FTOUR?",
+        "pt": "fu-KAX el-FTUR?",
+        "de": "fu-KASCH el-FTUR?"
+      },
+      "reviewed": true,
+      "source": "youssef"
+    },
+    {
+      "id": "hotel_leaving",
+      "topic": "hotel",
+      "darija": "Ghadi nkhrej ghedda",
+      "arabic": "غادي نخرج غدا",
+      "arabic_reviewed": false,
+      "tr": {
+        "en": "I'm leaving tomorrow",
+        "es": "Me voy mañana",
+        "fr": "Je pars demain",
+        "pt": "Vou-me embora amanhã",
+        "de": "Ich reise morgen ab"
+      },
+      "pron": {
+        "en": "GHAA-dee n-KHREJ GHED-da",
+        "es": "GHA-di n-JREY GHED-da",
+        "fr": "RA-di n-KHREJ RED-da",
+        "pt": "GHA-di n-KHREJ GHED-da",
+        "de": "RA-di n-CHREDSCH RED-da"
+      },
+      "reviewed": true,
+      "source": "youssef"
+    },
+    {
+      "id": "em_help",
+      "topic": "emergency",
+      "darija": "Awnouni!",
+      "arabic": "عاونوني!",
+      "arabic_reviewed": false,
+      "tr": {
+        "en": "Help me!",
+        "es": "¡Ayúdenme!",
+        "fr": "Aidez-moi !",
+        "pt": "Ajudem-me!",
+        "de": "Hilfe!"
+      },
+      "pron": {
+        "en": "aw-NOO-nee!",
+        "es": "au-NU-ni!",
+        "fr": "aou-NOU-ni!",
+        "pt": "au-NU-ni!",
+        "de": "aw-NU-ni!"
+      },
+      "reviewed": true,
+      "source": "youssef"
+    },
+    {
+      "id": "em_police",
+      "topic": "emergency",
+      "darija": "L-bolis (19)",
+      "arabic": "البوليس",
+      "arabic_reviewed": false,
+      "tr": {
+        "en": "The police (call 19)",
+        "es": "La policía (llame al 19)",
+        "fr": "La police (appelle le 19)",
+        "pt": "A polícia (ligue 19)",
+        "de": "Die Polizei (Notruf 19)"
+      },
+      "pron": {
+        "en": "el-bo-LEES",
+        "es": "el-bo-LIS",
+        "fr": "el-bo-LIS",
+        "pt": "el-bo-LIS",
+        "de": "el-bo-LIS"
+      },
+      "reviewed": true,
+      "source": "youssef"
+    },
+    {
+      "id": "em_ambulance",
+      "topic": "emergency",
+      "darija": "L-ambulans (15)",
+      "arabic": "لامبولانس",
+      "arabic_reviewed": false,
+      "tr": {
+        "en": "Ambulance and firefighters (call 15)",
+        "es": "Ambulancia y bomberos (llame al 15)",
+        "fr": "Ambulance et pompiers (appelle le 15)",
+        "pt": "Ambulância e bombeiros (ligue 15)",
+        "de": "Krankenwagen und Feuerwehr (Notruf 15)"
+      },
+      "pron": {
+        "en": "lam-boo-LANS",
+        "es": "lam-bu-LANS",
+        "fr": "lam-bou-LANS",
+        "pt": "lam-bu-LANS",
+        "de": "lam-bu-LANS"
+      },
+      "reviewed": true,
+      "source": "youssef"
+    },
+    {
+      "id": "em_doctor",
+      "topic": "emergency",
+      "darija": "Bghit tbib",
+      "arabic": "بغيت طبيب",
+      "arabic_reviewed": false,
+      "tr": {
+        "en": "I need a doctor",
+        "es": "Necesito un médico",
+        "fr": "J'ai besoin d'un médecin",
+        "pt": "Preciso de um médico",
+        "de": "Ich brauche einen Arzt"
+      },
+      "pron": {
+        "en": "BGHEET TBEEB",
+        "es": "BGHIT TBIB",
+        "fr": "BRIT TBIB",
+        "pt": "BGHIT TBIB",
+        "de": "BRIT TBIB"
+      },
+      "reviewed": true,
+      "source": "youssef"
+    },
+    {
+      "id": "em_pharmacy",
+      "topic": "emergency",
+      "darija": "Fin kayn l-farmasyan?",
+      "arabic": "فين كاين الفرماسيان؟",
+      "arabic_reviewed": false,
+      "tr": {
+        "en": "Where is the pharmacy?",
+        "es": "¿Dónde está la farmacia?",
+        "fr": "Où est la pharmacie ?",
+        "pt": "Onde fica a farmácia?",
+        "de": "Wo ist die Apotheke?"
+      },
+      "pron": {
+        "en": "FEEN KAYN el-far-ma-SYAN?",
+        "es": "FIN KÁIN el-far-ma-SYAN?",
+        "fr": "FIN KAÏN el-far-ma-SYAN?",
+        "pt": "FIN KAIN el-far-ma-SYAN?",
+        "de": "FIN KAIN el-far-ma-SJAN?"
+      },
+      "reviewed": true,
+      "source": "youssef"
+    },
+    {
+      "id": "em_sick",
+      "topic": "emergency",
+      "darija": "Ana mrid / mrida",
+      "arabic": "أنا مريض / مريضة",
+      "arabic_reviewed": false,
+      "tr": {
+        "en": "I'm sick",
+        "es": "Estoy enfermo / enferma",
+        "fr": "Je suis malade",
+        "pt": "Estou doente",
+        "de": "Ich bin krank"
+      },
+      "pron": {
+        "en": "A-na MREED / MREE-da",
+        "es": "A-na MRID / MRI-da",
+        "fr": "A-na MRID / MRI-da",
+        "pt": "A-na MRÍD / MRÍ-da",
+        "de": "A-na MRID / MRI-da"
+      },
+      "reviewed": true,
+      "source": "youssef",
+      "note": {
+        "en": "“mrid” if you are a man, “mrida” if you are a woman.",
+        "es": "“mrid” si eres hombre, “mrida” si eres mujer.",
+        "fr": "« mrid » si tu es un homme, « mrida » si tu es une femme.",
+        "pt": "“mrid” se és homem, “mrida” se és mulher.",
+        "de": "„mrid“, wenn du ein Mann bist, „mrida“, wenn du eine Frau bist."
+      }
+    },
+    {
+      "id": "em_lostthing",
+      "topic": "emergency",
+      "darija": "Tlef liya…",
+      "arabic": "تلف ليا…",
+      "arabic_reviewed": false,
+      "tr": {
+        "en": "I lost my…",
+        "es": "He perdido mi…",
+        "fr": "J'ai perdu mon…",
+        "pt": "Perdi o meu…",
+        "de": "Ich habe … verloren"
+      },
+      "pron": {
+        "en": "TLEF LEE-ya…",
+        "es": "TLEF LI-ya…",
+        "fr": "TLEF LI-ya…",
+        "pt": "TLEF LI-ya…",
+        "de": "TLEF LI-ja…"
+      },
+      "reviewed": true,
+      "source": "youssef"
+    },
+    {
+      "id": "em_callpolice",
+      "topic": "emergency",
+      "darija": "Ayyet l-bolis!",
+      "arabic": "عيط للبوليس!",
+      "arabic_reviewed": false,
+      "tr": {
+        "en": "Call the police!",
+        "es": "¡Llame a la policía!",
+        "fr": "Appelle la police !",
+        "pt": "Chame a polícia!",
+        "de": "Rufen Sie die Polizei!"
+      },
+      "pron": {
+        "en": "AY-yet el-bo-LEES!",
+        "es": "ÁI-yet el-bo-LIS!",
+        "fr": "AÏ-yet el-bo-LIS!",
+        "pt": "AI-yet el-bo-LIS!",
+        "de": "AI-jet el-bo-LIS!"
+      },
+      "reviewed": true,
+      "source": "youssef"
+    },
+    {
+      "id": "time_today",
+      "topic": "time",
+      "darija": "L-yum",
+      "arabic": "اليوم",
+      "arabic_reviewed": false,
+      "tr": {
+        "en": "Today",
+        "es": "Hoy",
+        "fr": "Aujourd'hui",
+        "pt": "Hoje",
+        "de": "Heute"
+      },
+      "pron": {
+        "en": "el-YOOM",
+        "es": "el-YUM",
+        "fr": "el-YOUM",
+        "pt": "el-YUM",
+        "de": "el-JUM"
+      },
+      "reviewed": true,
+      "source": "youssef"
+    },
+    {
+      "id": "time_tomorrow",
+      "topic": "time",
+      "darija": "Ghedda",
+      "arabic": "غدا",
+      "arabic_reviewed": false,
+      "tr": {
+        "en": "Tomorrow",
+        "es": "Mañana",
+        "fr": "Demain",
+        "pt": "Amanhã",
+        "de": "Morgen"
+      },
+      "pron": {
+        "en": "GHED-da",
+        "es": "GHED-da",
+        "fr": "RED-da",
+        "pt": "GHED-da",
+        "de": "RED-da"
+      },
+      "reviewed": true,
+      "source": "youssef"
+    },
+    {
+      "id": "time_yesterday",
+      "topic": "time",
+      "darija": "L-bareh",
+      "arabic": "البارح",
+      "arabic_reviewed": false,
+      "tr": {
+        "en": "Yesterday",
+        "es": "Ayer",
+        "fr": "Hier",
+        "pt": "Ontem",
+        "de": "Gestern"
+      },
+      "pron": {
+        "en": "el-BAA-reh",
+        "es": "el-BA-reh",
+        "fr": "el-BA-reh",
+        "pt": "el-BA-reh",
+        "de": "el-BA-reh"
+      },
+      "reviewed": true,
+      "source": "youssef"
+    },
+    {
+      "id": "time_now",
+      "topic": "time",
+      "darija": "Daba",
+      "arabic": "دابا",
+      "arabic_reviewed": false,
+      "tr": {
+        "en": "Now",
+        "es": "Ahora",
+        "fr": "Maintenant",
+        "pt": "Agora",
+        "de": "Jetzt"
+      },
+      "pron": {
+        "en": "DAA-ba",
+        "es": "DA-ba",
+        "fr": "DA-ba",
+        "pt": "DA-ba",
+        "de": "DA-ba"
+      },
+      "reviewed": true,
+      "source": "youssef"
+    },
+    {
+      "id": "time_whattime",
+      "topic": "time",
+      "darija": "Shhal f s-sa'a?",
+      "arabic": "شحال فالساعة؟",
+      "arabic_reviewed": false,
+      "tr": {
+        "en": "What time is it?",
+        "es": "¿Qué hora es?",
+        "fr": "Quelle heure est-il ?",
+        "pt": "Que horas são?",
+        "de": "Wie spät ist es?"
+      },
+      "pron": {
+        "en": "sh-HAAL fes-SA-a?",
+        "es": "ch-HAL fes-SA-a?",
+        "fr": "ch-HAL fes-SA-a?",
+        "pt": "x-HAL fes-SA-a?",
+        "de": "sch-HAL fes-SA-a?"
+      },
+      "reviewed": true,
+      "source": "youssef"
+    },
+    {
+      "id": "time_mon",
+      "topic": "time",
+      "darija": "L-tnin",
+      "arabic": "التنين",
+      "arabic_reviewed": false,
+      "tr": {
+        "en": "Monday",
+        "es": "Lunes",
+        "fr": "Lundi",
+        "pt": "Segunda-feira",
+        "de": "Montag"
+      },
+      "pron": {
+        "en": "et-NEEN",
+        "es": "et-NIN",
+        "fr": "et-NIN",
+        "pt": "et-NIN",
+        "de": "et-NIN"
+      },
+      "reviewed": true,
+      "source": "youssef"
+    },
+    {
+      "id": "time_tue",
+      "topic": "time",
+      "darija": "T-tlat",
+      "arabic": "التلات",
+      "arabic_reviewed": false,
+      "tr": {
+        "en": "Tuesday",
+        "es": "Martes",
+        "fr": "Mardi",
+        "pt": "Terça-feira",
+        "de": "Dienstag"
+      },
+      "pron": {
+        "en": "et-TLAAT",
+        "es": "et-TLAT",
+        "fr": "et-TLAT",
+        "pt": "et-TLAT",
+        "de": "et-TLAT"
+      },
+      "reviewed": true,
+      "source": "youssef"
+    },
+    {
+      "id": "time_wed",
+      "topic": "time",
+      "darija": "L-arbaa",
+      "arabic": "لاربع",
+      "arabic_reviewed": false,
+      "tr": {
+        "en": "Wednesday",
+        "es": "Miércoles",
+        "fr": "Mercredi",
+        "pt": "Quarta-feira",
+        "de": "Mittwoch"
+      },
+      "pron": {
+        "en": "lar-BAA",
+        "es": "lar-BA",
+        "fr": "lar-BA",
+        "pt": "lar-BA",
+        "de": "lar-BA"
+      },
+      "reviewed": true,
+      "source": "youssef"
+    },
+    {
+      "id": "time_thu",
+      "topic": "time",
+      "darija": "L-khmis",
+      "arabic": "الخميس",
+      "arabic_reviewed": false,
+      "tr": {
+        "en": "Thursday",
+        "es": "Jueves",
+        "fr": "Jeudi",
+        "pt": "Quinta-feira",
+        "de": "Donnerstag"
+      },
+      "pron": {
+        "en": "el-KHMEES",
+        "es": "el-JMIS",
+        "fr": "el-KHMIS",
+        "pt": "el-KHMIS",
+        "de": "el-CHMIS"
+      },
+      "reviewed": true,
+      "source": "youssef"
+    },
+    {
+      "id": "time_fri",
+      "topic": "time",
+      "darija": "J-jemaa",
+      "arabic": "الجمعة",
+      "arabic_reviewed": false,
+      "tr": {
+        "en": "Friday",
+        "es": "Viernes",
+        "fr": "Vendredi",
+        "pt": "Sexta-feira",
+        "de": "Freitag"
+      },
+      "pron": {
+        "en": "ej-JEM-aa",
+        "es": "ey-YEM-a",
+        "fr": "ej-JEM-a",
+        "pt": "ej-JEM-a",
+        "de": "edsch-DSCHEM-a"
+      },
+      "reviewed": true,
+      "source": "youssef"
+    },
+    {
+      "id": "time_sat",
+      "topic": "time",
+      "darija": "S-sebt",
+      "arabic": "السبت",
+      "arabic_reviewed": false,
+      "tr": {
+        "en": "Saturday",
+        "es": "Sábado",
+        "fr": "Samedi",
+        "pt": "Sábado",
+        "de": "Samstag"
+      },
+      "pron": {
+        "en": "es-SEBT",
+        "es": "es-SEBT",
+        "fr": "es-SEBT",
+        "pt": "es-SEBT",
+        "de": "es-SEBT"
+      },
+      "reviewed": true,
+      "source": "youssef"
+    },
+    {
+      "id": "time_sun",
+      "topic": "time",
+      "darija": "L-had",
+      "arabic": "الحد",
+      "arabic_reviewed": false,
+      "tr": {
+        "en": "Sunday",
+        "es": "Domingo",
+        "fr": "Dimanche",
+        "pt": "Domingo",
+        "de": "Sonntag"
+      },
+      "pron": {
+        "en": "el-HADD",
+        "es": "el-HADD",
+        "fr": "el-HADD",
+        "pt": "el-HADD",
+        "de": "el-HADD"
+      },
+      "reviewed": true,
+      "source": "youssef"
+    },
+    {
+      "id": "cul_inshallah",
+      "topic": "culture",
+      "darija": "In sha Allah",
+      "arabic": "إن شاء الله",
+      "arabic_reviewed": false,
+      "tr": {
+        "en": "God willing (a very common answer)",
+        "es": "Si Dios quiere (respuesta muy común)",
+        "fr": "Si Dieu le veut (réponse très courante)",
+        "pt": "Se Deus quiser (resposta muito comum)",
+        "de": "So Gott will (sehr häufige Antwort)"
+      },
+      "pron": {
+        "en": "in-sha-al-LAH",
+        "es": "in-cha-al-LAH",
+        "fr": "in-cha-al-LAH",
+        "pt": "in-xa-al-LAH",
+        "de": "in-scha-al-LAH"
+      },
+      "reviewed": true,
+      "source": "youssef"
+    },
+    {
+      "id": "cul_bismillah",
+      "topic": "culture",
+      "darija": "Bismillah",
+      "arabic": "بسم الله",
+      "arabic_reviewed": false,
+      "tr": {
+        "en": "In the name of God (said before eating)",
+        "es": "En el nombre de Dios (antes de comer)",
+        "fr": "Au nom de Dieu (avant de manger)",
+        "pt": "Em nome de Deus (antes de comer)",
+        "de": "Im Namen Gottes (vor dem Essen)"
+      },
+      "pron": {
+        "en": "bis-mil-LAH",
+        "es": "bis-mil-LAH",
+        "fr": "bis-mil-LAH",
+        "pt": "bis-mil-LAH",
+        "de": "bis-mil-LAH"
+      },
+      "reviewed": true,
+      "source": "youssef"
+    },
+    {
+      "id": "cul_ramadan",
+      "topic": "culture",
+      "darija": "Ramadan mbarek",
+      "arabic": "رمضان مبارك",
+      "arabic_reviewed": false,
+      "tr": {
+        "en": "Happy Ramadan",
+        "es": "Feliz Ramadán",
+        "fr": "Bon Ramadan",
+        "pt": "Feliz Ramadão",
+        "de": "Gesegneten Ramadan"
+      },
+      "pron": {
+        "en": "ra-ma-DAN m-BAA-rek",
+        "es": "ra-ma-DAN m-BA-rek",
+        "fr": "ra-ma-DAN m-BA-rek",
+        "pt": "ra-ma-DAN m-BA-rek",
+        "de": "ra-ma-DAN m-BA-rek"
+      },
+      "reviewed": true,
+      "source": "youssef"
+    },
+    {
+      "id": "cul_tfeddel",
+      "topic": "culture",
+      "darija": "Tfeddel",
+      "arabic": "تفضل",
+      "arabic_reviewed": false,
+      "tr": {
+        "en": "Please, go ahead / Help yourself",
+        "es": "Adelante / Sírvase",
+        "fr": "Je t'en prie / Sers-toi",
+        "pt": "Faça favor / Sirva-se",
+        "de": "Bitte sehr / Greif zu"
+      },
+      "pron": {
+        "en": "t-FED-del",
+        "es": "t-FED-del",
+        "fr": "t-FED-del",
+        "pt": "t-FED-del",
+        "de": "t-FED-del"
+      },
+      "reviewed": true,
+      "source": "youssef"
+    },
+    {
+      "id": "cul_mabrouk",
+      "topic": "culture",
+      "darija": "Mabrouk",
+      "arabic": "مبروك",
+      "arabic_reviewed": false,
+      "tr": {
+        "en": "Congratulations",
+        "es": "Felicidades",
+        "fr": "Félicitations",
+        "pt": "Parabéns",
+        "de": "Glückwunsch"
+      },
+      "pron": {
+        "en": "mab-ROOK",
+        "es": "mab-RUK",
+        "fr": "mab-ROUK",
+        "pt": "mab-RUK",
+        "de": "mab-RUK"
+      },
+      "reviewed": true,
+      "source": "youssef"
+    },
+    {
+      "id": "cul_safi",
+      "topic": "culture",
+      "darija": "Safi, shukran",
+      "arabic": "صافي، شكرا",
+      "arabic_reviewed": false,
+      "tr": {
+        "en": "That's enough, thank you",
+        "es": "Ya es suficiente, gracias",
+        "fr": "Ça suffit, merci",
+        "pt": "Já chega, obrigado",
+        "de": "Das reicht, danke"
+      },
+      "pron": {
+        "en": "SAA-fee, SHOO-kran",
+        "es": "SA-fi, CHU-kran",
+        "fr": "SA-fi, CHOU-krane",
+        "pt": "SA-fi, XU-kran",
+        "de": "SA-fi, SCHU-kran"
+      },
+      "reviewed": true,
+      "source": "youssef"
+    }
+  ],
+  "tips": [
+    {
+      "id": "tip_dirham_words",
+      "topic": "prices",
+      "reviewed": true,
+      "source": "youssef",
+      "text": {
+        "en": "3 to 10 dirhams: say “drahem” (Tlata drahem). 11 to 19: say “l-derhem” (Hdash l-derhem). 20 and more: say “derhem” (Ashrin derhem).",
+        "es": "De 3 a 10 dírhams se dice “drahem” (Tlata drahem). De 11 a 19, “l-derhem” (Hdash l-derhem). De 20 en adelante, “derhem” (Ashrin derhem).",
+        "fr": "De 3 à 10 dirhams, on dit « drahem » (Tlata drahem). De 11 à 19, « l-derhem » (Hdash l-derhem). À partir de 20, « derhem » (Ashrin derhem).",
+        "pt": "De 3 a 10 dirrãs diz-se “drahem” (Tlata drahem). De 11 a 19, “l-derhem” (Hdash l-derhem). A partir de 20, “derhem” (Ashrin derhem).",
+        "de": "3 bis 10 Dirham: „drahem“ (Tlata drahem). 11 bis 19: „l-derhem“ (Hdash l-derhem). Ab 20: „derhem“ (Ashrin derhem)."
+      }
+    },
+    {
+      "id": "tip_frank",
+      "topic": "prices",
+      "reviewed": true,
+      "source": "youssef",
+      "text": {
+        "en": "Many Moroccans count in “frank”: 100 frank = 1 dirham. So “500 frank” means 5 dirhams, not 500!",
+        "es": "Muchos marroquíes cuentan en “frank”: 100 frank = 1 dírham. Así que “500 frank” son 5 dírhams, ¡no 500!",
+        "fr": "Beaucoup de Marocains comptent en « frank » : 100 frank = 1 dirham. Donc « 500 frank » = 5 dirhams, pas 500 !",
+        "pt": "Muitos marroquinos contam em “frank”: 100 frank = 1 dirrã. Então “500 frank” são 5 dirrãs, não 500!",
+        "de": "Viele Marokkaner rechnen in „Frank“: 100 Frank = 1 Dirham. „500 Frank“ sind also 5 Dirham, nicht 500!"
+      }
+    },
+    {
+      "id": "tip_number3",
+      "topic": "greetings",
+      "reviewed": true,
+      "source": "youssef",
+      "text": {
+        "en": "In text messages, Moroccans write the throat sound “ع” with the number 3 (3achra = ten).",
+        "es": "En los mensajes, los marroquíes escriben el sonido gutural “ع” con el número 3 (3achra = diez).",
+        "fr": "Dans les messages, les Marocains écrivent le son « ع » avec le chiffre 3 (3achra = dix).",
+        "pt": "Nas mensagens, os marroquinos escrevem o som gutural “ع” com o número 3 (3achra = dez).",
+        "de": "In Nachrichten schreiben Marokkaner den Kehllaut „ع“ mit der Zahl 3 (3achra = zehn)."
+      }
+    },
+    {
+      "id": "tip_righthand",
+      "topic": "culture",
+      "reviewed": true,
+      "source": "youssef",
+      "text": {
+        "en": "Use your right hand to eat, give and receive things.",
+        "es": "Usa la mano derecha para comer, dar y recibir cosas.",
+        "fr": "Utilise la main droite pour manger, donner et recevoir.",
+        "pt": "Usa a mão direita para comer, dar e receber.",
+        "de": "Benutze die rechte Hand zum Essen, Geben und Nehmen."
+      }
+    },
+    {
+      "id": "tip_mosque",
+      "topic": "culture",
+      "reviewed": true,
+      "source": "youssef",
+      "text": {
+        "en": "Most mosques are closed to non-Muslims (the Hassan II mosque in Casablanca can be visited). Dress modestly: shoulders and knees covered.",
+        "es": "La mayoría de las mezquitas están cerradas a los no musulmanes (la mezquita Hassan II de Casablanca se puede visitar). Viste con discreción: hombros y rodillas cubiertos.",
+        "fr": "La plupart des mosquées sont fermées aux non-musulmans (la mosquée Hassan II à Casablanca se visite). Tenue discrète : épaules et genoux couverts.",
+        "pt": "A maioria das mesquitas está fechada a não muçulmanos (a mesquita Hassan II em Casablanca pode ser visitada). Vista-se com discrição: ombros e joelhos cobertos.",
+        "de": "Die meisten Moscheen sind für Nichtmuslime geschlossen (die Hassan-II-Moschee in Casablanca kann man besichtigen). Kleide dich dezent: Schultern und Knie bedeckt."
+      }
+    },
+    {
+      "id": "tip_ramadan",
+      "topic": "culture",
+      "reviewed": true,
+      "source": "youssef",
+      "text": {
+        "en": "During Ramadan, during the day, the best is to eat and drink inside: in restaurants that stay open, or at home / at your riad. Avoid eating, drinking or smoking in the street.",
+        "es": "Durante el Ramadán, de día, lo mejor es comer y beber dentro: en los restaurantes que siguen abiertos, o en casa / en tu riad. Evita comer, beber o fumar en la calle.",
+        "fr": "Pendant le Ramadan, en journée, le mieux est de manger et boire à l'intérieur : dans les restaurants qui restent ouverts, ou à la maison / au riad. Évite de manger, boire ou fumer dans la rue.",
+        "pt": "Durante o Ramadão, de dia, o melhor é comer e beber dentro: nos restaurantes que ficam abertos, ou em casa / no riad. Evita comer, beber ou fumar na rua.",
+        "de": "Im Ramadan isst und trinkst du tagsüber am besten drinnen: in Restaurants, die geöffnet bleiben, oder zu Hause / im Riad. Nicht auf der Straße essen, trinken oder rauchen."
+      }
+    },
+    {
+      "id": "tip_emergency",
+      "topic": "emergency",
+      "reviewed": true,
+      "source": "youssef",
+      "text": {
+        "en": "Emergency numbers in Morocco: Police 19 · Ambulance and firefighters 15.",
+        "es": "Números de emergencia en Marruecos: Policía 19 · Ambulancia y bomberos 15.",
+        "fr": "Numéros d'urgence au Maroc : Police 19 · Ambulance et pompiers 15.",
+        "pt": "Números de emergência em Marrocos: Polícia 19 · Ambulância e bombeiros 15.",
+        "de": "Notrufnummern in Marokko: Polizei 19 · Krankenwagen und Feuerwehr 15."
+      }
+    },
+    {
+      "id": "tip_taxi",
+      "topic": "taxi",
+      "reviewed": true,
+      "source": "youssef",
+      "text": {
+        "en": "Petit taxis (small, colored by city) work inside the city with a meter. Grand taxis (big, often shared) go to other towns and regions, but also to far neighborhoods of the same city (in Tangier: from the city center to Bni Makada or to the Ibn Batouta stadium). Agree on the price before.",
+        "es": "Los petit taxis (pequeños, de color según la ciudad) circulan dentro de la ciudad con taxímetro. Los grand taxis (grandes, a menudo compartidos) van a otras ciudades y regiones, pero también a barrios lejanos de la misma ciudad (en Tánger: del centro a Bni Makada o al estadio Ibn Batouta). Acuerda el precio antes.",
+        "fr": "Les petits taxis (couleur selon la ville) roulent en ville au compteur. Les grands taxis (souvent partagés) vont vers d'autres villes et régions, mais aussi vers des quartiers éloignés de la même ville (à Tanger : du centre-ville à Bni Makada ou au grand stade Ibn Batouta). Fixe le prix avant.",
+        "pt": "Os petit taxis (pequenos, cor conforme a cidade) circulam na cidade com taxímetro. Os grand taxis (grandes, muitas vezes partilhados) vão para outras cidades e regiões, mas também para bairros distantes da mesma cidade (em Tânger: do centro para Bni Makada ou para o estádio Ibn Batouta). Combina o preço antes.",
+        "de": "Petit Taxis (klein, Farbe je nach Stadt) fahren in der Stadt mit Taxameter. Grand Taxis (groß, oft geteilt) fahren in andere Städte und Regionen, aber auch in entfernte Viertel derselben Stadt (in Tanger: vom Zentrum nach Bni Makada oder zum Ibn-Batouta-Stadion). Preis vorher vereinbaren."
+      }
+    }
+  ],
+  "numbers": {
+    "words": [
+      {
+        "n": 0,
+        "w": "Zero",
+        "reviewed": true
+      },
+      {
+        "n": 1,
+        "w": "Wahed",
+        "reviewed": true
+      },
+      {
+        "n": 2,
+        "w": "Jouj",
+        "reviewed": true
+      },
+      {
+        "n": 3,
+        "w": "Tlata",
+        "reviewed": true
+      },
+      {
+        "n": 4,
+        "w": "Rb3a",
+        "reviewed": true
+      },
+      {
+        "n": 5,
+        "w": "Khamsa",
+        "reviewed": true
+      },
+      {
+        "n": 6,
+        "w": "Stta",
+        "reviewed": true
+      },
+      {
+        "n": 7,
+        "w": "Sbaa",
+        "reviewed": true
+      },
+      {
+        "n": 8,
+        "w": "Tmanya",
+        "reviewed": true
+      },
+      {
+        "n": 9,
+        "w": "Tes3oud",
+        "reviewed": true
+      },
+      {
+        "n": 10,
+        "w": "Ashra",
+        "reviewed": true
+      },
+      {
+        "n": 11,
+        "w": "Hdash",
+        "reviewed": true
+      },
+      {
+        "n": 12,
+        "w": "Tnash",
+        "reviewed": true
+      },
+      {
+        "n": 20,
+        "w": "Ashrin",
+        "reviewed": true
+      },
+      {
+        "n": 30,
+        "w": "Tlatin",
+        "reviewed": true
+      },
+      {
+        "n": 40,
+        "w": "Rebain",
+        "reviewed": true
+      },
+      {
+        "n": 50,
+        "w": "Khamsin",
+        "reviewed": true
+      },
+      {
+        "n": 100,
+        "w": "Mya",
+        "reviewed": true
+      },
+      {
+        "n": 200,
+        "w": "Mitin",
+        "reviewed": true
+      },
+      {
+        "n": 500,
+        "w": "Khamsmya",
+        "reviewed": true
+      },
+      {
+        "n": 1000,
+        "w": "Alf",
+        "reviewed": true
+      },
+      {
+        "n": 13,
+        "w": "Tlettash",
+        "reviewed": false
+      },
+      {
+        "n": 14,
+        "w": "Rb3tash",
+        "reviewed": false
+      },
+      {
+        "n": 15,
+        "w": "Khmstash",
+        "reviewed": false
+      },
+      {
+        "n": 16,
+        "w": "Settash",
+        "reviewed": false
+      },
+      {
+        "n": 17,
+        "w": "Sb3tash",
+        "reviewed": false
+      },
+      {
+        "n": 18,
+        "w": "Tmentash",
+        "reviewed": false
+      },
+      {
+        "n": 19,
+        "w": "Tsa3tash",
+        "reviewed": false
+      },
+      {
+        "n": 60,
+        "w": "Settin",
+        "reviewed": false
+      },
+      {
+        "n": 70,
+        "w": "Sb3in",
+        "reviewed": false
+      },
+      {
+        "n": 80,
+        "w": "Tmanin",
+        "reviewed": false
+      },
+      {
+        "n": 90,
+        "w": "Tes3in",
+        "reviewed": false
+      },
+      {
+        "n": 300,
+        "w": "Tletmya",
+        "reviewed": false
+      },
+      {
+        "n": 400,
+        "w": "Rb3mya",
+        "reviewed": false
+      },
+      {
+        "n": 600,
+        "w": "Settmya",
+        "reviewed": false
+      },
+      {
+        "n": 700,
+        "w": "Sb3mya",
+        "reviewed": false
+      },
+      {
+        "n": 800,
+        "w": "Tmenmya",
+        "reviewed": false
+      },
+      {
+        "n": 900,
+        "w": "Tes3mya",
+        "reviewed": false
+      },
+      {
+        "n": 2000,
+        "w": "Alfayn",
+        "reviewed": false
+      },
+      {
+        "n": 3000,
+        "w": "Tlat alaf",
+        "reviewed": false
+      },
+      {
+        "n": 4000,
+        "w": "Rb3 alaf",
+        "reviewed": false
+      },
+      {
+        "n": 5000,
+        "w": "Khams alaf",
+        "reviewed": false
+      },
+      {
+        "n": 6000,
+        "w": "Stt alaf",
+        "reviewed": false
+      },
+      {
+        "n": 7000,
+        "w": "Sb3 alaf",
+        "reviewed": false
+      },
+      {
+        "n": 8000,
+        "w": "Tmen alaf",
+        "reviewed": false
+      },
+      {
+        "n": 9000,
+        "w": "Tes3 alaf",
+        "reviewed": false
+      },
+      {
+        "n": 10000,
+        "w": "Ashr alaf",
+        "reviewed": false
+      }
+    ],
+    "rules": {
+      "and": {
+        "w": "u",
+        "reviewed": false
+      },
+      "dh1": {
+        "w": "Derhem",
+        "reviewed": false
+      },
+      "dh2": {
+        "w": "Zouj drahem",
+        "reviewed": true
+      },
+      "dh3_10": {
+        "w": "drahem",
+        "reviewed": true
+      },
+      "dh11_19": {
+        "w": "l-derhem",
+        "reviewed": true
+      },
+      "dh20": {
+        "w": "derhem",
+        "reviewed": true
+      },
+      "frank": {
+        "w": "frank",
+        "reviewed": true
+      }
+    }
+  },
+  "audio_reviewed": [
+    "cafe_bill",
+    "cafe_tea",
+    "dir_toilet",
+    "em_doctor",
+    "em_help",
+    "em_pharmacy",
+    "em_police",
+    "food_water",
+    "go_stop",
+    "go_where",
+    "greet_bye",
+    "greet_fine",
+    "greet_hello",
+    "greet_howareyou",
+    "greet_no",
+    "greet_ok",
+    "greet_please",
+    "greet_sorry",
+    "greet_thanks",
+    "greet_yes",
+    "no_need",
+    "no_thanks",
+    "no_understand",
+    "shop_expensive",
+    "shop_howmuch",
+    "shop_lower",
+    "shop_tellprice",
+    "taxi_herefine",
+    "taxi_meter",
+    "taxi_takeme",
+    "cafe_coffee",
+    "cul_bismillah",
+    "cul_inshallah",
+    "cul_mabrouk",
+    "cul_ramadan",
+    "cul_safi",
+    "cul_tfeddel",
+    "dir_far",
+    "dir_isitfar",
+    "dir_near",
+    "dir_straight",
+    "em_ambulance",
+    "em_callpolice",
+    "em_lostthing",
+    "em_sick",
+    "food_another",
+    "food_bottle",
+    "food_delicious",
+    "food_nomeat",
+    "food_nosugar",
+    "food_notspicy",
+    "go_medina",
+    "go_port",
+    "greet_evening",
+    "greet_good",
+    "greet_morning",
+    "greet_myname",
+    "greet_welcome",
+    "greet_yourname",
+    "hotel_booking",
+    "hotel_breakfast",
+    "hotel_hotwater",
+    "hotel_key",
+    "hotel_leaving",
+    "hotel_room",
+    "hotel_wifi",
+    "num_0",
+    "num_1",
+    "num_10",
+    "num_100",
+    "num_1000",
+    "num_2",
+    "num_20",
+    "num_200",
+    "num_3",
+    "num_30",
+    "num_4",
+    "num_40",
+    "num_5",
+    "num_50",
+    "num_500",
+    "num_6",
+    "num_7",
+    "num_8",
+    "num_9",
+    "num_frank1000",
+    "price_10",
+    "price_11",
+    "price_12",
+    "price_2",
+    "price_20",
+    "price_3",
+    "price_5",
+    "price_50",
+    "shop_alot",
+    "shop_card",
+    "shop_giveme",
+    "shop_lastprice",
+    "shop_looking",
+    "shop_taketwo",
+    "shop_this",
+    "taxi_big",
+    "taxi_slowly",
+    "taxi_small",
+    "time_fri",
+    "time_mon",
+    "time_now",
+    "time_sat",
+    "time_sun",
+    "time_thu",
+    "time_today",
+    "time_tomorrow",
+    "time_tue",
+    "time_wed",
+    "time_whattime",
+    "time_yesterday"
+  ]
 }
