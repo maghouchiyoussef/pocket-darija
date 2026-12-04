@@ -60,7 +60,7 @@
       "topic": "greetings",
       "darija": "Salam / Salam alaykum",
       "arabic": "سلام / السلام عليكم",
-      "arabic_reviewed": false,
+      "arabic_reviewed": true,
       "tr": {
         "en": "Hello",
         "es": "Hola",
@@ -90,7 +90,7 @@
       "topic": "greetings",
       "darija": "Shukran",
       "arabic": "شكرا",
-      "arabic_reviewed": false,
+      "arabic_reviewed": true,
       "tr": {
         "en": "Thank you",
         "es": "Gracias",
@@ -113,7 +113,7 @@
       "topic": "greetings",
       "darija": "Afak",
       "arabic": "عافاك",
-      "arabic_reviewed": false,
+      "arabic_reviewed": true,
       "tr": {
         "en": "Please",
         "es": "Por favor",
@@ -136,7 +136,7 @@
       "topic": "greetings",
       "darija": "Iyeh",
       "arabic": "إيه",
-      "arabic_reviewed": false,
+      "arabic_reviewed": true,
       "tr": {
         "en": "Yes",
         "es": "Sí",
@@ -159,7 +159,7 @@
       "topic": "greetings",
       "darija": "La",
       "arabic": "لا",
-      "arabic_reviewed": false,
+      "arabic_reviewed": true,
       "tr": {
         "en": "No",
         "es": "No",
@@ -182,7 +182,7 @@
       "topic": "greetings",
       "darija": "Wakha",
       "arabic": "واخا",
-      "arabic_reviewed": false,
+      "arabic_reviewed": true,
       "tr": {
         "en": "OK",
         "es": "Vale / De acuerdo",
@@ -205,7 +205,7 @@
       "topic": "greetings",
       "darija": "Smeh li",
       "arabic": "سمح ليا",
-      "arabic_reviewed": false,
+      "arabic_reviewed": true,
       "tr": {
         "en": "Sorry / Excuse me",
         "es": "Perdón / Disculpe",
@@ -228,7 +228,7 @@
       "topic": "greetings",
       "darija": "Bslama",
       "arabic": "بسلامة",
-      "arabic_reviewed": false,
+      "arabic_reviewed": true,
       "tr": {
         "en": "Goodbye",
         "es": "Adiós",
@@ -251,7 +251,7 @@
       "topic": "greetings",
       "darija": "Mzyan",
       "arabic": "مزيان",
-      "arabic_reviewed": false,
+      "arabic_reviewed": true,
       "tr": {
         "en": "Good / Great",
         "es": "Bien / Genial",
@@ -274,7 +274,7 @@
       "topic": "greetings",
       "darija": "Labas? Kidayr?",
       "arabic": "لاباس؟ كيداير؟",
-      "arabic_reviewed": false,
+      "arabic_reviewed": true,
       "tr": {
         "en": "How are you?",
         "es": "¿Qué tal?",
@@ -297,7 +297,7 @@
       "topic": "greetings",
       "darija": "Labas, l-hamdulillah",
       "arabic": "لاباس، الحمد لله",
-      "arabic_reviewed": false,
+      "arabic_reviewed": true,
       "tr": {
         "en": "I'm fine, thank God",
         "es": "Bien, gracias a Dios",
@@ -320,7 +320,7 @@
       "topic": "greetings",
       "darija": "Smiti…",
       "arabic": "سميتي…",
-      "arabic_reviewed": false,
+      "arabic_reviewed": true,
       "tr": {
         "en": "My name is…",
         "es": "Me llamo…",
@@ -343,7 +343,7 @@
       "topic": "greetings",
       "darija": "Shnou smiytek?",
       "arabic": "شنو سميتك؟",
-      "arabic_reviewed": false,
+      "arabic_reviewed": true,
       "tr": {
         "en": "What's your name?",
         "es": "¿Cómo te llamas?",
@@ -366,7 +366,7 @@
       "topic": "greetings",
       "darija": "Tsharrafna",
       "arabic": "تشرفنا",
-      "arabic_reviewed": false,
+      "arabic_reviewed": true,
       "tr": {
         "en": "Nice to meet you",
         "es": "Encantado",
@@ -389,7 +389,7 @@
       "topic": "greetings",
       "darija": "Merhba",
       "arabic": "مرحبا",
-      "arabic_reviewed": false,
+      "arabic_reviewed": true,
       "tr": {
         "en": "Welcome",
         "es": "Bienvenido",
@@ -412,7 +412,7 @@
       "topic": "greetings",
       "darija": "Sbah l-khir",
       "arabic": "صباح الخير",
-      "arabic_reviewed": false,
+      "arabic_reviewed": true,
       "tr": {
         "en": "Good morning",
         "es": "Buenos días",
@@ -435,7 +435,7 @@
       "topic": "greetings",
       "darija": "Msa l-khir",
       "arabic": "مسا الخير",
-      "arabic_reviewed": false,
+      "arabic_reviewed": true,
       "tr": {
         "en": "Good evening",
         "es": "Buenas tardes",
@@ -458,7 +458,7 @@
       "topic": "polite_no",
       "darija": "La, shukran",
       "arabic": "لا، شكرا",
-      "arabic_reviewed": false,
+      "arabic_reviewed": true,
       "tr": {
         "en": "No, thank you",
         "es": "No, gracias",
@@ -481,7 +481,7 @@
       "topic": "polite_no",
       "darija": "Ma bghit walou",
       "arabic": "ما بغيت والو",
-      "arabic_reviewed": false,
+      "arabic_reviewed": true,
       "tr": {
         "en": "I don't need anything",
         "es": "No necesito nada",
@@ -504,7 +504,7 @@
       "topic": "polite_no",
       "darija": "Ma fhemtsh",
       "arabic": "ما فهمتش",
-      "arabic_reviewed": false,
+      "arabic_reviewed": true,
       "tr": {
         "en": "I don't understand",
         "es": "No entiendo",
@@ -527,7 +527,7 @@
       "topic": "shopping",
       "darija": "Bshhal?",
       "arabic": "بشحال؟",
-      "arabic_reviewed": false,
+      "arabic_reviewed": true,
       "tr": {
         "en": "How much?",
         "es": "¿Cuánto cuesta?",
@@ -550,7 +550,7 @@
       "topic": "shopping",
       "darija": "Goul liya t-taman dyal hada / hadi, afak",
       "arabic": "قول ليا التمن ديال هادا / هادي، عافاك",
-      "arabic_reviewed": false,
+      "arabic_reviewed": true,
       "tr": {
         "en": "Tell me the price of this, please",
         "es": "Dígame el precio de esto, por favor",
@@ -580,7 +580,7 @@
       "topic": "shopping",
       "darija": "Ghali bzaf",
       "arabic": "غالي بزاف",
-      "arabic_reviewed": false,
+      "arabic_reviewed": true,
       "tr": {
         "en": "Too expensive",
         "es": "Muy caro",
@@ -603,7 +603,7 @@
       "topic": "shopping",
       "darija": "Nqes shwiya",
       "arabic": "نقص شوية",
-      "arabic_reviewed": false,
+      "arabic_reviewed": true,
       "tr": {
         "en": "Lower it a bit",
         "es": "Bájelo un poco",
@@ -626,7 +626,7 @@
       "topic": "shopping",
       "darija": "Bzaf",
       "arabic": "بزاف",
-      "arabic_reviewed": false,
+      "arabic_reviewed": true,
       "tr": {
         "en": "A lot / Very",
         "es": "Mucho / Muy",
@@ -649,7 +649,7 @@
       "topic": "shopping",
       "darija": "Ghadi nakhod jouj",
       "arabic": "غادي ناخد جوج",
-      "arabic_reviewed": false,
+      "arabic_reviewed": true,
       "tr": {
         "en": "I'll take two",
         "es": "Me llevo dos",
@@ -672,7 +672,7 @@
       "topic": "shopping",
       "darija": "Atini…",
       "arabic": "عطيني…",
-      "arabic_reviewed": false,
+      "arabic_reviewed": true,
       "tr": {
         "en": "Give me…",
         "es": "Deme…",
@@ -695,7 +695,7 @@
       "topic": "shopping",
       "darija": "Akhir taman?",
       "arabic": "آخر تمن؟",
-      "arabic_reviewed": false,
+      "arabic_reviewed": true,
       "tr": {
         "en": "Last price?",
         "es": "¿Último precio?",
@@ -718,7 +718,7 @@
       "topic": "shopping",
       "darija": "Ghir kanshouf",
       "arabic": "غير كنشوف",
-      "arabic_reviewed": false,
+      "arabic_reviewed": true,
       "tr": {
         "en": "Just looking",
         "es": "Solo estoy mirando",
@@ -741,7 +741,7 @@
       "topic": "shopping",
       "darija": "Hadi",
       "arabic": "هادي",
-      "arabic_reviewed": false,
+      "arabic_reviewed": true,
       "tr": {
         "en": "This one",
         "es": "Este",
@@ -764,7 +764,7 @@
       "topic": "shopping",
       "darija": "Wash katqbel la carte?",
       "arabic": "واش كتقبل لاكارط؟",
-      "arabic_reviewed": false,
+      "arabic_reviewed": true,
       "tr": {
         "en": "Do you accept cards?",
         "es": "¿Acepta tarjeta?",
@@ -787,7 +787,7 @@
       "topic": "prices",
       "darija": "Zouj drahem",
       "arabic": "جوج دراهم",
-      "arabic_reviewed": false,
+      "arabic_reviewed": true,
       "tr": {
         "en": "2 DH (2 dirhams)",
         "es": "2 DH (2 dírhams)",
@@ -810,7 +810,7 @@
       "topic": "prices",
       "darija": "Tlata drahem",
       "arabic": "تلاتة دراهم",
-      "arabic_reviewed": false,
+      "arabic_reviewed": true,
       "tr": {
         "en": "3 DH (3 dirhams)",
         "es": "3 DH (3 dírhams)",
@@ -833,7 +833,7 @@
       "topic": "prices",
       "darija": "Khamsa drahem",
       "arabic": "خمسة دراهم",
-      "arabic_reviewed": false,
+      "arabic_reviewed": true,
       "tr": {
         "en": "5 DH (5 dirhams)",
         "es": "5 DH (5 dírhams)",
@@ -856,7 +856,7 @@
       "topic": "prices",
       "darija": "Ashra drahem",
       "arabic": "عشرة دراهم",
-      "arabic_reviewed": false,
+      "arabic_reviewed": true,
       "tr": {
         "en": "10 DH (10 dirhams)",
         "es": "10 DH (10 dírhams)",
@@ -879,7 +879,7 @@
       "topic": "prices",
       "darija": "Hdash l-derhem",
       "arabic": "حداش الدرهم",
-      "arabic_reviewed": false,
+      "arabic_reviewed": true,
       "tr": {
         "en": "11 DH (11 dirhams)",
         "es": "11 DH (11 dírhams)",
@@ -902,7 +902,7 @@
       "topic": "prices",
       "darija": "Tnash l-derhem",
       "arabic": "طناش الدرهم",
-      "arabic_reviewed": false,
+      "arabic_reviewed": true,
       "tr": {
         "en": "12 DH (12 dirhams)",
         "es": "12 DH (12 dírhams)",
@@ -925,7 +925,7 @@
       "topic": "prices",
       "darija": "Ashrin derhem",
       "arabic": "عشرين درهم",
-      "arabic_reviewed": false,
+      "arabic_reviewed": true,
       "tr": {
         "en": "20 DH (20 dirhams)",
         "es": "20 DH (20 dírhams)",
@@ -948,7 +948,7 @@
       "topic": "prices",
       "darija": "Khamsin derhem",
       "arabic": "خمسين درهم",
-      "arabic_reviewed": false,
+      "arabic_reviewed": true,
       "tr": {
         "en": "50 DH (50 dirhams)",
         "es": "50 DH (50 dírhams)",
@@ -971,7 +971,7 @@
       "topic": "numbers",
       "darija": "Rb3a",
       "arabic": "ربعة",
-      "arabic_reviewed": false,
+      "arabic_reviewed": true,
       "tr": {
         "en": "4 (four)",
         "es": "4 (cuatro)",
@@ -994,7 +994,7 @@
       "topic": "numbers",
       "darija": "Tes3oud",
       "arabic": "تسعود",
-      "arabic_reviewed": false,
+      "arabic_reviewed": true,
       "tr": {
         "en": "9 (nine)",
         "es": "9 (nueve)",
@@ -1017,7 +1017,7 @@
       "topic": "numbers",
       "darija": "Zero",
       "arabic": "زيرو",
-      "arabic_reviewed": false,
+      "arabic_reviewed": true,
       "tr": {
         "en": "0 (zero)",
         "es": "0 (cero)",
@@ -1040,7 +1040,7 @@
       "topic": "numbers",
       "darija": "Wahed",
       "arabic": "واحد",
-      "arabic_reviewed": false,
+      "arabic_reviewed": true,
       "tr": {
         "en": "1 (one)",
         "es": "1 (uno)",
@@ -1063,7 +1063,7 @@
       "topic": "numbers",
       "darija": "Jouj",
       "arabic": "جوج",
-      "arabic_reviewed": false,
+      "arabic_reviewed": true,
       "tr": {
         "en": "2 (two)",
         "es": "2 (dos)",
@@ -1086,7 +1086,7 @@
       "topic": "numbers",
       "darija": "Tlata",
       "arabic": "تلاتة",
-      "arabic_reviewed": false,
+      "arabic_reviewed": true,
       "tr": {
         "en": "3 (three)",
         "es": "3 (tres)",
@@ -1109,7 +1109,7 @@
       "topic": "numbers",
       "darija": "Khamsa",
       "arabic": "خمسة",
-      "arabic_reviewed": false,
+      "arabic_reviewed": true,
       "tr": {
         "en": "5 (five)",
         "es": "5 (cinco)",
@@ -1132,7 +1132,7 @@
       "topic": "numbers",
       "darija": "Stta",
       "arabic": "ستة",
-      "arabic_reviewed": false,
+      "arabic_reviewed": true,
       "tr": {
         "en": "6 (six)",
         "es": "6 (seis)",
@@ -1155,7 +1155,7 @@
       "topic": "numbers",
       "darija": "Sbaa",
       "arabic": "سبعة",
-      "arabic_reviewed": false,
+      "arabic_reviewed": true,
       "tr": {
         "en": "7 (seven)",
         "es": "7 (siete)",
@@ -1178,7 +1178,7 @@
       "topic": "numbers",
       "darija": "Tmanya",
       "arabic": "تمنية",
-      "arabic_reviewed": false,
+      "arabic_reviewed": true,
       "tr": {
         "en": "8 (eight)",
         "es": "8 (ocho)",
@@ -1201,7 +1201,7 @@
       "topic": "numbers",
       "darija": "Ashra",
       "arabic": "عشرة",
-      "arabic_reviewed": false,
+      "arabic_reviewed": true,
       "tr": {
         "en": "10 (ten)",
         "es": "10 (diez)",
@@ -1224,7 +1224,7 @@
       "topic": "numbers",
       "darija": "Ashrin",
       "arabic": "عشرين",
-      "arabic_reviewed": false,
+      "arabic_reviewed": true,
       "tr": {
         "en": "20 (twenty)",
         "es": "20 (veinte)",
@@ -1247,7 +1247,7 @@
       "topic": "numbers",
       "darija": "Tlatin",
       "arabic": "تلاتين",
-      "arabic_reviewed": false,
+      "arabic_reviewed": true,
       "tr": {
         "en": "30 (thirty)",
         "es": "30 (treinta)",
@@ -1270,7 +1270,7 @@
       "topic": "numbers",
       "darija": "Rebain",
       "arabic": "ربعين",
-      "arabic_reviewed": false,
+      "arabic_reviewed": true,
       "tr": {
         "en": "40 (forty)",
         "es": "40 (cuarenta)",
@@ -1293,7 +1293,7 @@
       "topic": "numbers",
       "darija": "Khamsin",
       "arabic": "خمسين",
-      "arabic_reviewed": false,
+      "arabic_reviewed": true,
       "tr": {
         "en": "50 (fifty)",
         "es": "50 (cincuenta)",
@@ -1316,7 +1316,7 @@
       "topic": "numbers",
       "darija": "Mya",
       "arabic": "مية",
-      "arabic_reviewed": false,
+      "arabic_reviewed": true,
       "tr": {
         "en": "100 (one hundred)",
         "es": "100 (cien)",
@@ -1339,7 +1339,7 @@
       "topic": "numbers",
       "darija": "Mitin",
       "arabic": "ميتين",
-      "arabic_reviewed": false,
+      "arabic_reviewed": true,
       "tr": {
         "en": "200",
         "es": "200",
@@ -1362,7 +1362,7 @@
       "topic": "numbers",
       "darija": "Khamsmya",
       "arabic": "خمسمية",
-      "arabic_reviewed": false,
+      "arabic_reviewed": true,
       "tr": {
         "en": "500",
         "es": "500",
@@ -1385,7 +1385,7 @@
       "topic": "numbers",
       "darija": "Alf",
       "arabic": "ألف",
-      "arabic_reviewed": false,
+      "arabic_reviewed": true,
       "tr": {
         "en": "1000",
         "es": "1000",
@@ -1408,7 +1408,7 @@
       "topic": "numbers",
       "darija": "Alf frank (= 10 DH)",
       "arabic": "ألف فرنك",
-      "arabic_reviewed": false,
+      "arabic_reviewed": true,
       "tr": {
         "en": "1000 frank = 10 dirhams",
         "es": "1000 frank = 10 dírhams",
@@ -1431,7 +1431,7 @@
       "topic": "getting_around",
       "darija": "Fin kayn…?",
       "arabic": "فين كاين…؟",
-      "arabic_reviewed": false,
+      "arabic_reviewed": true,
       "tr": {
         "en": "Where is…?",
         "es": "¿Dónde está…?",
@@ -1454,7 +1454,7 @@
       "topic": "getting_around",
       "darija": "Wqef hna, afak",
       "arabic": "وقف هنا، عافاك",
-      "arabic_reviewed": false,
+      "arabic_reviewed": true,
       "tr": {
         "en": "Stop here, please",
         "es": "Pare aquí, por favor",
@@ -1477,7 +1477,7 @@
       "topic": "getting_around",
       "darija": "L-mersa",
       "arabic": "المرسى",
-      "arabic_reviewed": false,
+      "arabic_reviewed": true,
       "tr": {
         "en": "The port",
         "es": "El puerto",
@@ -1500,7 +1500,7 @@
       "topic": "getting_around",
       "darija": "L-medina",
       "arabic": "المدينة",
-      "arabic_reviewed": false,
+      "arabic_reviewed": true,
       "tr": {
         "en": "The medina (old town)",
         "es": "La medina (ciudad vieja)",
@@ -1523,7 +1523,7 @@
       "topic": "taxi",
       "darija": "Khdem l-conteur, afak",
       "arabic": "خدم الكونتور، عافاك",
-      "arabic_reviewed": false,
+      "arabic_reviewed": true,
       "tr": {
         "en": "Turn on the meter, please",
         "es": "Ponga el taxímetro, por favor",
@@ -1546,7 +1546,7 @@
       "topic": "taxi",
       "darija": "Bshhal l…?",
       "arabic": "بشحال لـ…؟",
-      "arabic_reviewed": false,
+      "arabic_reviewed": true,
       "tr": {
         "en": "How much to…?",
         "es": "¿Cuánto cuesta hasta…?",
@@ -1569,7 +1569,7 @@
       "topic": "taxi",
       "darija": "Ddini l-had l-blassa, afak",
       "arabic": "ديني لهاد البلاصة، عافاك",
-      "arabic_reviewed": false,
+      "arabic_reviewed": true,
       "tr": {
         "en": "Take me to this place, please (show the address)",
         "es": "Lléveme a este lugar, por favor (enseñe la dirección)",
@@ -1592,7 +1592,7 @@
       "topic": "taxi",
       "darija": "Taxi sghir",
       "arabic": "طاكسي صغير",
-      "arabic_reviewed": false,
+      "arabic_reviewed": true,
       "tr": {
         "en": "Petit taxi (inside the city)",
         "es": "Taxi pequeño (dentro de la ciudad)",
@@ -1615,7 +1615,7 @@
       "topic": "taxi",
       "darija": "Taxi kbir",
       "arabic": "طاكسي كبير",
-      "arabic_reviewed": false,
+      "arabic_reviewed": true,
       "tr": {
         "en": "Grand taxi (to other towns, regions or far neighborhoods)",
         "es": "Taxi grande (a otras ciudades, regiones o barrios lejanos)",
@@ -1638,7 +1638,7 @@
       "topic": "taxi",
       "darija": "Ghir hna, afak",
       "arabic": "غير هنا، عافاك",
-      "arabic_reviewed": false,
+      "arabic_reviewed": true,
       "tr": {
         "en": "Right here, please",
         "es": "Aquí mismo, por favor",
@@ -1661,7 +1661,7 @@
       "topic": "taxi",
       "darija": "Beshwiya, afak",
       "arabic": "بشوية، عافاك",
-      "arabic_reviewed": false,
+      "arabic_reviewed": true,
       "tr": {
         "en": "Slowly, please",
         "es": "Despacio, por favor",
@@ -1684,7 +1684,7 @@
       "topic": "directions",
       "darija": "B3id",
       "arabic": "بعيد",
-      "arabic_reviewed": false,
+      "arabic_reviewed": true,
       "tr": {
         "en": "Far",
         "es": "Lejos",
@@ -1707,7 +1707,7 @@
       "topic": "directions",
       "darija": "Wash b3id?",
       "arabic": "واش بعيد؟",
-      "arabic_reviewed": false,
+      "arabic_reviewed": true,
       "tr": {
         "en": "Is it far?",
         "es": "¿Está lejos?",
@@ -1730,7 +1730,7 @@
       "topic": "directions",
       "darija": "L-limen",
       "arabic": "لليمن",
-      "arabic_reviewed": false,
+      "arabic_reviewed": true,
       "tr": {
         "en": "To the right",
         "es": "A la derecha",
@@ -1753,7 +1753,7 @@
       "topic": "directions",
       "darija": "L-lisser",
       "arabic": "لليسر",
-      "arabic_reviewed": false,
+      "arabic_reviewed": true,
       "tr": {
         "en": "To the left",
         "es": "A la izquierda",
@@ -1776,7 +1776,7 @@
       "topic": "directions",
       "darija": "Nishan",
       "arabic": "نيشان",
-      "arabic_reviewed": false,
+      "arabic_reviewed": true,
       "tr": {
         "en": "Straight ahead",
         "es": "Todo recto",
@@ -1799,7 +1799,7 @@
       "topic": "directions",
       "darija": "Qrib",
       "arabic": "قريب",
-      "arabic_reviewed": false,
+      "arabic_reviewed": true,
       "tr": {
         "en": "Near",
         "es": "Cerca",
@@ -1822,7 +1822,7 @@
       "topic": "directions",
       "darija": "Tlft",
       "arabic": "تلفت",
-      "arabic_reviewed": false,
+      "arabic_reviewed": true,
       "tr": {
         "en": "I'm lost",
         "es": "Me he perdido",
@@ -1845,7 +1845,7 @@
       "topic": "directions",
       "darija": "Fin kayna t-twalit?",
       "arabic": "فين كاينة الطواليت؟",
-      "arabic_reviewed": false,
+      "arabic_reviewed": true,
       "tr": {
         "en": "Where is the toilet?",
         "es": "¿Dónde está el baño?",
@@ -1868,7 +1868,7 @@
       "topic": "cafe",
       "darija": "Atay",
       "arabic": "أتاي",
-      "arabic_reviewed": false,
+      "arabic_reviewed": true,
       "tr": {
         "en": "Mint tea",
         "es": "Té con menta",
@@ -1891,7 +1891,7 @@
       "topic": "cafe",
       "darija": "Qahwa",
       "arabic": "قهوة",
-      "arabic_reviewed": false,
+      "arabic_reviewed": true,
       "tr": {
         "en": "Coffee",
         "es": "Café",
@@ -1914,7 +1914,7 @@
       "topic": "cafe",
       "darija": "L-hsab, afak",
       "arabic": "الحساب، عافاك",
-      "arabic_reviewed": false,
+      "arabic_reviewed": true,
       "tr": {
         "en": "The bill, please",
         "es": "La cuenta, por favor",
@@ -1937,7 +1937,7 @@
       "topic": "cafe",
       "darija": "Menu, afak",
       "arabic": "المونو، عافاك",
-      "arabic_reviewed": false,
+      "arabic_reviewed": true,
       "tr": {
         "en": "The menu, please",
         "es": "La carta, por favor",
@@ -1960,7 +1960,7 @@
       "topic": "cafe",
       "darija": "Bla sokkar",
       "arabic": "بلا سكر",
-      "arabic_reviewed": false,
+      "arabic_reviewed": true,
       "tr": {
         "en": "No sugar",
         "es": "Sin azúcar",
@@ -1983,7 +1983,7 @@
       "topic": "cafe",
       "darija": "L-ma",
       "arabic": "الما",
-      "arabic_reviewed": false,
+      "arabic_reviewed": true,
       "tr": {
         "en": "Water",
         "es": "Agua",
@@ -2006,7 +2006,7 @@
       "topic": "cafe",
       "darija": "Qer3a dyal l-ma",
       "arabic": "قرعة ديال الما",
-      "arabic_reviewed": false,
+      "arabic_reviewed": true,
       "tr": {
         "en": "A bottle of water",
         "es": "Una botella de agua",
@@ -2029,7 +2029,7 @@
       "topic": "cafe",
       "darija": "Bnin",
       "arabic": "بنين",
-      "arabic_reviewed": false,
+      "arabic_reviewed": true,
       "tr": {
         "en": "Delicious",
         "es": "Delicioso",
@@ -2052,7 +2052,7 @@
       "topic": "cafe",
       "darija": "Ma kanakoulsh l-lham",
       "arabic": "ما كناكلش اللحم",
-      "arabic_reviewed": false,
+      "arabic_reviewed": true,
       "tr": {
         "en": "I don't eat meat",
         "es": "No como carne",
@@ -2075,7 +2075,7 @@
       "topic": "cafe",
       "darija": "Bla l-har",
       "arabic": "بلا الحار",
-      "arabic_reviewed": false,
+      "arabic_reviewed": true,
       "tr": {
         "en": "Not spicy",
         "es": "Sin picante",
@@ -2098,7 +2098,7 @@
       "topic": "cafe",
       "darija": "Wahed akhor, afak",
       "arabic": "واحد آخور، عافاك",
-      "arabic_reviewed": false,
+      "arabic_reviewed": true,
       "tr": {
         "en": "One more, please",
         "es": "Otro, por favor",
@@ -2121,7 +2121,7 @@
       "topic": "hotel",
       "darija": "Andi reservation",
       "arabic": "عندي ريزيرفاسيون",
-      "arabic_reviewed": false,
+      "arabic_reviewed": true,
       "tr": {
         "en": "I have a reservation",
         "es": "Tengo una reserva",
@@ -2144,7 +2144,7 @@
       "topic": "hotel",
       "darija": "L-bit",
       "arabic": "البيت",
-      "arabic_reviewed": false,
+      "arabic_reviewed": true,
       "tr": {
         "en": "The room",
         "es": "La habitación",
@@ -2167,7 +2167,7 @@
       "topic": "hotel",
       "darija": "S-sarut",
       "arabic": "الساروت",
-      "arabic_reviewed": false,
+      "arabic_reviewed": true,
       "tr": {
         "en": "The key",
         "es": "La llave",
@@ -2190,7 +2190,7 @@
       "topic": "hotel",
       "darija": "Shnu l-code dyal l-wifi?",
       "arabic": "شنو الكود ديال الويفي؟",
-      "arabic_reviewed": false,
+      "arabic_reviewed": true,
       "tr": {
         "en": "What's the wifi password?",
         "es": "¿Cuál es la clave del wifi?",
@@ -2213,7 +2213,7 @@
       "topic": "hotel",
       "darija": "Ma kaynsh l-ma s-skhoun",
       "arabic": "ما كاينش الما السخون",
-      "arabic_reviewed": false,
+      "arabic_reviewed": true,
       "tr": {
         "en": "There's no hot water",
         "es": "No hay agua caliente",
@@ -2236,7 +2236,7 @@
       "topic": "hotel",
       "darija": "Fuqash l-ftour?",
       "arabic": "فوقاش الفطور؟",
-      "arabic_reviewed": false,
+      "arabic_reviewed": true,
       "tr": {
         "en": "What time is breakfast?",
         "es": "¿A qué hora es el desayuno?",
@@ -2259,7 +2259,7 @@
       "topic": "hotel",
       "darija": "Ghadi nkhrej ghedda",
       "arabic": "غادي نخرج غدا",
-      "arabic_reviewed": false,
+      "arabic_reviewed": true,
       "tr": {
         "en": "I'm leaving tomorrow",
         "es": "Me voy mañana",
@@ -2282,7 +2282,7 @@
       "topic": "emergency",
       "darija": "Awnouni!",
       "arabic": "عاونوني!",
-      "arabic_reviewed": false,
+      "arabic_reviewed": true,
       "tr": {
         "en": "Help me!",
         "es": "¡Ayúdenme!",
@@ -2305,7 +2305,7 @@
       "topic": "emergency",
       "darija": "L-bolis (19)",
       "arabic": "البوليس",
-      "arabic_reviewed": false,
+      "arabic_reviewed": true,
       "tr": {
         "en": "The police (call 19)",
         "es": "La policía (llame al 19)",
@@ -2328,7 +2328,7 @@
       "topic": "emergency",
       "darija": "L-ambulans (15)",
       "arabic": "لامبولانس",
-      "arabic_reviewed": false,
+      "arabic_reviewed": true,
       "tr": {
         "en": "Ambulance and firefighters (call 15)",
         "es": "Ambulancia y bomberos (llame al 15)",
@@ -2351,7 +2351,7 @@
       "topic": "emergency",
       "darija": "Bghit tbib",
       "arabic": "بغيت طبيب",
-      "arabic_reviewed": false,
+      "arabic_reviewed": true,
       "tr": {
         "en": "I need a doctor",
         "es": "Necesito un médico",
@@ -2374,7 +2374,7 @@
       "topic": "emergency",
       "darija": "Fin kayn l-farmasyan?",
       "arabic": "فين كاين الفرماسيان؟",
-      "arabic_reviewed": false,
+      "arabic_reviewed": true,
       "tr": {
         "en": "Where is the pharmacy?",
         "es": "¿Dónde está la farmacia?",
@@ -2397,7 +2397,7 @@
       "topic": "emergency",
       "darija": "Ana mrid / mrida",
       "arabic": "أنا مريض / مريضة",
-      "arabic_reviewed": false,
+      "arabic_reviewed": true,
       "tr": {
         "en": "I'm sick",
         "es": "Estoy enfermo / enferma",
@@ -2427,7 +2427,7 @@
       "topic": "emergency",
       "darija": "Tlef liya…",
       "arabic": "تلف ليا…",
-      "arabic_reviewed": false,
+      "arabic_reviewed": true,
       "tr": {
         "en": "I lost my…",
         "es": "He perdido mi…",
@@ -2450,7 +2450,7 @@
       "topic": "emergency",
       "darija": "Ayyet l-bolis!",
       "arabic": "عيط للبوليس!",
-      "arabic_reviewed": false,
+      "arabic_reviewed": true,
       "tr": {
         "en": "Call the police!",
         "es": "¡Llame a la policía!",
@@ -2473,7 +2473,7 @@
       "topic": "time",
       "darija": "L-yum",
       "arabic": "اليوم",
-      "arabic_reviewed": false,
+      "arabic_reviewed": true,
       "tr": {
         "en": "Today",
         "es": "Hoy",
@@ -2496,7 +2496,7 @@
       "topic": "time",
       "darija": "Ghedda",
       "arabic": "غدا",
-      "arabic_reviewed": false,
+      "arabic_reviewed": true,
       "tr": {
         "en": "Tomorrow",
         "es": "Mañana",
@@ -2519,7 +2519,7 @@
       "topic": "time",
       "darija": "L-bareh",
       "arabic": "البارح",
-      "arabic_reviewed": false,
+      "arabic_reviewed": true,
       "tr": {
         "en": "Yesterday",
         "es": "Ayer",
@@ -2542,7 +2542,7 @@
       "topic": "time",
       "darija": "Daba",
       "arabic": "دابا",
-      "arabic_reviewed": false,
+      "arabic_reviewed": true,
       "tr": {
         "en": "Now",
         "es": "Ahora",
@@ -2565,7 +2565,7 @@
       "topic": "time",
       "darija": "Shhal f s-sa'a?",
       "arabic": "شحال فالساعة؟",
-      "arabic_reviewed": false,
+      "arabic_reviewed": true,
       "tr": {
         "en": "What time is it?",
         "es": "¿Qué hora es?",
@@ -2588,7 +2588,7 @@
       "topic": "time",
       "darija": "L-tnin",
       "arabic": "التنين",
-      "arabic_reviewed": false,
+      "arabic_reviewed": true,
       "tr": {
         "en": "Monday",
         "es": "Lunes",
@@ -2611,7 +2611,7 @@
       "topic": "time",
       "darija": "T-tlat",
       "arabic": "التلات",
-      "arabic_reviewed": false,
+      "arabic_reviewed": true,
       "tr": {
         "en": "Tuesday",
         "es": "Martes",
@@ -2634,7 +2634,7 @@
       "topic": "time",
       "darija": "L-arbaa",
       "arabic": "لاربع",
-      "arabic_reviewed": false,
+      "arabic_reviewed": true,
       "tr": {
         "en": "Wednesday",
         "es": "Miércoles",
@@ -2657,7 +2657,7 @@
       "topic": "time",
       "darija": "L-khmis",
       "arabic": "الخميس",
-      "arabic_reviewed": false,
+      "arabic_reviewed": true,
       "tr": {
         "en": "Thursday",
         "es": "Jueves",
@@ -2680,7 +2680,7 @@
       "topic": "time",
       "darija": "J-jemaa",
       "arabic": "الجمعة",
-      "arabic_reviewed": false,
+      "arabic_reviewed": true,
       "tr": {
         "en": "Friday",
         "es": "Viernes",
@@ -2703,7 +2703,7 @@
       "topic": "time",
       "darija": "S-sebt",
       "arabic": "السبت",
-      "arabic_reviewed": false,
+      "arabic_reviewed": true,
       "tr": {
         "en": "Saturday",
         "es": "Sábado",
@@ -2726,7 +2726,7 @@
       "topic": "time",
       "darija": "L-had",
       "arabic": "الحد",
-      "arabic_reviewed": false,
+      "arabic_reviewed": true,
       "tr": {
         "en": "Sunday",
         "es": "Domingo",
@@ -2749,7 +2749,7 @@
       "topic": "culture",
       "darija": "In sha Allah",
       "arabic": "إن شاء الله",
-      "arabic_reviewed": false,
+      "arabic_reviewed": true,
       "tr": {
         "en": "God willing (a very common answer)",
         "es": "Si Dios quiere (respuesta muy común)",
@@ -2772,7 +2772,7 @@
       "topic": "culture",
       "darija": "Bismillah",
       "arabic": "بسم الله",
-      "arabic_reviewed": false,
+      "arabic_reviewed": true,
       "tr": {
         "en": "In the name of God (said before eating)",
         "es": "En el nombre de Dios (antes de comer)",
@@ -2795,7 +2795,7 @@
       "topic": "culture",
       "darija": "Ramadan mbarek",
       "arabic": "رمضان مبارك",
-      "arabic_reviewed": false,
+      "arabic_reviewed": true,
       "tr": {
         "en": "Happy Ramadan",
         "es": "Feliz Ramadán",
@@ -2818,7 +2818,7 @@
       "topic": "culture",
       "darija": "Tfeddel",
       "arabic": "تفضل",
-      "arabic_reviewed": false,
+      "arabic_reviewed": true,
       "tr": {
         "en": "Please, go ahead / Help yourself",
         "es": "Adelante / Sírvase",
@@ -2841,7 +2841,7 @@
       "topic": "culture",
       "darija": "Mabrouk",
       "arabic": "مبروك",
-      "arabic_reviewed": false,
+      "arabic_reviewed": true,
       "tr": {
         "en": "Congratulations",
         "es": "Felicidades",
@@ -2864,7 +2864,7 @@
       "topic": "culture",
       "darija": "Safi, shukran",
       "arabic": "صافي، شكرا",
-      "arabic_reviewed": false,
+      "arabic_reviewed": true,
       "tr": {
         "en": "That's enough, thank you",
         "es": "Ya es suficiente, gracias",
