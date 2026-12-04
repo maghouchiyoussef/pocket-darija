@@ -1739,11 +1739,11 @@
         "de": "Nach rechts"
       },
       "pron": {
-        "en": "el-LEE-men",
-        "es": "el-LI-men",
-        "fr": "el-LI-men",
-        "pt": "el-LI-men",
-        "de": "el-LI-men"
+        "en": "lee-YEE-men",
+        "es": "li-II-men",
+        "fr": "li-II-men",
+        "pt": "li-II-men",
+        "de": "li-II-men"
       },
       "reviewed": true,
       "source": "youssef"
@@ -1935,8 +1935,8 @@
     {
       "id": "food_menu",
       "topic": "cafe",
-      "darija": "L-menu, afak",
-      "arabic": "المينو، عافاك",
+      "darija": "L-meni, afak",
+      "arabic": "المني، عافاك",
       "arabic_reviewed": false,
       "tr": {
         "en": "The menu, please",
@@ -1946,11 +1946,11 @@
         "de": "Die Karte, bitte"
       },
       "pron": {
-        "en": "el-MEH-noo, AA-fak",
-        "es": "el-MEH-nu, AA-fak",
-        "fr": "el-MEH-nou, AA-fak",
-        "pt": "el-MEH-nu, AA-fak",
-        "de": "el-MEH-nu, AA-fak"
+        "en": "el-MEH-nee, AA-fak",
+        "es": "el-ME-ni, AA-fak",
+        "fr": "el-MÉ-ni, AA-fak",
+        "pt": "el-MÉ-ni, AA-fak",
+        "de": "el-ME-ni, AA-fak"
       },
       "reviewed": true,
       "source": "youssef"
@@ -3374,6 +3374,9 @@
     "time_tue",
     "time_wed",
     "time_whattime",
-    "time_yesterday"
+    "time_yesterday",
+    "greet_nice",
+    "dir_left",
+    "dir_lost"
   ]
 }
