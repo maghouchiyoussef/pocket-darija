@@ -3377,6 +3377,8 @@
     "time_yesterday",
     "greet_nice",
     "dir_left",
-    "dir_lost"
+    "dir_lost",
+    "dir_right",
+    "food_menu"
   ]
 }
