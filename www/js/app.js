@@ -260,9 +260,8 @@ function sfx(kind){
   }catch(e){}
   try{
     if(N && N.isNative){
-      if(kind === 'ok') N.Haptics.impact({ style: N.ImpactStyle.Medium });
-      else if(kind === 'bad') N.Haptics.vibrate({ duration: 350 });
-      else if(kind === 'win') N.Haptics.notification({ type: N.NotificationType.Success });
+      // vibrate() uses the vibration motor directly (impact() depends on the phone's touch-feedback setting)
+      N.Haptics.vibrate({ duration: kind === 'bad' ? 400 : kind === 'win' ? 250 : 80 }).catch(() => {});
     } else if(navigator.vibrate){ navigator.vibrate(kind === 'bad' ? 350 : 60); }
   }catch(e){}
 }
