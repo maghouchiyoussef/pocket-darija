@@ -6,7 +6,7 @@ const C = window.CONTENT;
 const KEY = 'pd_save_v1';
 
 // ---------- save ----------
-let S = { lang:null, theme:'auto', fs:1, fav:[], known:[], quiz:{} };
+let S = { lang:null, theme:'auto', fs:1, sfx:'on', fav:[], known:[], quiz:{} };
 try{ const r = localStorage.getItem(KEY); if(r) S = Object.assign(S, JSON.parse(r)); }catch(e){}
 const save = () => { try{ localStorage.setItem(KEY, JSON.stringify(S)); }catch(e){} };
 
@@ -38,6 +38,9 @@ const T = {
   noRes:['No phrase found.','No se encontró ninguna frase.','Aucune phrase trouvée.','Nenhuma frase encontrada.','Kein Satz gefunden.'],
   draft:['draft','borrador','brouillon','rascunho','Entwurf'],
   language:['Language','Idioma','Langue','Idioma','Sprache'],
+  sfx:['🔔 Sound & vibration','🔔 Sonido y vibración','🔔 Son et vibreur','🔔 Som e vibração','🔔 Ton & Vibration'],
+  on:['On','Sí','Oui','Sim','An'],
+  off:['Off','No','Non','Não','Aus'],
   theme:['Theme','Tema','Thème','Tema','Design'],
   auto:['Automatic','Automático','Automatique','Automático','Automatisch'],
   light:['Light','Claro','Clair','Claro','Hell'],
@@ -217,7 +220,8 @@ function renderFlash(){
   if(fi >= fIds.length){
     $('#fCard').innerHTML = `<div class="big">🎉</div><div class="mn">${t('doneFlash')}</div>`;
     $('#fBtns').style.display = 'none'; $('#fPos').textContent = '';
-    try{ Ads.maybeInterstitial(); }catch(e){}
+    sfx(qScore >= qs.length/2 ? 'win' : 'bad');
+    setTimeout(() => { try{ Ads.maybeInterstitial(); }catch(e){} }, 900);
     return;
   }
   $('#fBtns').style.display = fShown ? 'flex' : 'none';
@@ -235,6 +239,33 @@ $('#fCard').onclick = () => {
 $('#fKnow').onclick = () => { const id = fIds[fi]; if(!S.known.includes(id)){ S.known.push(id); save(); } fi++; fShown = false; renderFlash(); };
 $('#fAgain').onclick = () => { const id = fIds[fi]; S.known = S.known.filter(x => x !== id); save(); fIds.push(id); fi++; fShown = false; renderFlash(); };
 $('#fBack').onclick = () => { if(fFrom === 'list') openList(listMode, listTopic); else { renderHome(); show('home'); } };
+
+// ---------- sound + vibration (synthesized, no audio files) ----------
+let AC = null;
+function tone(f, start, dur, type, vol){
+  const o = AC.createOscillator(), g = AC.createGain(), t0 = AC.currentTime + start;
+  o.type = type; o.frequency.setValueAtTime(f, t0);
+  g.gain.setValueAtTime(0.0001, t0); g.gain.exponentialRampToValueAtTime(vol, t0 + 0.015);
+  g.gain.exponentialRampToValueAtTime(0.0001, t0 + dur);
+  o.connect(g).connect(AC.destination); o.start(t0); o.stop(t0 + dur + 0.05);
+}
+function sfx(kind){
+  if(S.sfx === 'off') return;
+  try{
+    AC = AC || new (window.AudioContext || window.webkitAudioContext)();
+    if(AC.state === 'suspended') AC.resume();
+    if(kind === 'ok'){ tone(880, 0, 0.18, 'sine', 0.35); tone(1318.5, 0.09, 0.35, 'sine', 0.3); }
+    else if(kind === 'bad'){ tone(196, 0, 0.32, 'square', 0.12); tone(155.6, 0.12, 0.38, 'square', 0.12); }
+    else if(kind === 'win'){ [523.3, 659.3, 784, 1046.5].forEach((f, i) => tone(f, i * 0.12, 0.4, 'triangle', 0.3)); }
+  }catch(e){}
+  try{
+    if(N && N.isNative){
+      if(kind === 'ok') N.Haptics.impact({ style: N.ImpactStyle.Medium });
+      else if(kind === 'bad') N.Haptics.vibrate({ duration: 350 });
+      else if(kind === 'win') N.Haptics.notification({ type: N.NotificationType.Success });
+    } else if(navigator.vibrate){ navigator.vibrate(kind === 'bad' ? 350 : 60); }
+  }catch(e){}
+}
 
 // ---------- quiz ----------
 let qs = [], qi = 0, qScore = 0, qLock = false, qPool = [];
@@ -278,8 +309,8 @@ function renderQ(){
     if(qLock || b.disabled) return; qLock = true;
     const k = +b.dataset.k, all = document.querySelectorAll('#qOpts .opt2');
     all[q.c].classList.add('ok');
-    if(k === q.c){ qScore++; try{ N && N.isNative && N.Haptics.impact({style:N.ImpactStyle.Light}); }catch(e){} }
-    else { b.classList.add('bad'); try{ N && N.isNative && N.Haptics.notification({type:N.NotificationType.Error}); }catch(e){} }
+    if(k === q.c){ qScore++; sfx('ok'); }
+    else { b.classList.add('bad'); sfx('bad'); }
     setTimeout(() => { qi++; renderQ(); }, 1100);
   });
 }
@@ -335,6 +366,7 @@ function openSettings(){
   $('#sBody').innerHTML =
     `<div class="sec">${t('language')}</div>` + LANGS.map(l => opt('lang', l, LANG_NAMES[l])).join('')
     + `<div class="sec">${t('theme')}</div>` + opt('theme','auto',t('auto')) + opt('theme','light',t('light')) + opt('theme','dark',t('dark'))
+    + `<div class="sec">${t('sfx')}</div>` + opt('sfx','on',t('on')) + opt('sfx','off',t('off'))
     + `<div class="sec">${t('size')}</div>` + opt('fs',1,t('normal')) + opt('fs',1.15,t('large')) + opt('fs',1.3,t('xl'))
     + (Ads.privacyRequired ? `<div class="sec"></div><button class="opt" id="sPriv">${t('privacy')}</button>` : '')
     + `<div class="sec">${t('about')}</div><div class="about">${esc(t('aboutTxt'))}<p>${t('more')} <a href="https://tangierinsider.com" id="sLink">TangierInsider.com</a></p>`
