@@ -10,3 +10,7 @@ Offline Moroccan Darija phrasebook for tourists. UI in English, Español, Franç
 ## Build
 `.github/workflows/android.yml` builds on every push. Branch `builds`: `app-debug.apk` (test, with drafts),
 `app-unsigned.aab` and `app-release-signed.aab` (reviewed only; signed when secrets `PD_KEYSTORE_BASE64`, `PD_KEYSTORE_PASSWORD`, `PD_KEY_ALIAS` exist).
+
+## V2 plan
+- In-app purchase "Remove ads" at USD 1.99 (one-time, non-consumable), decided by Youssef. Needs Play Billing + Restore purchase.
+- Word-of-the-day widget.
