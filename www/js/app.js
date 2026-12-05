@@ -65,6 +65,7 @@ const T = {
   knownCount:['known','sabidas','connues','sabidas','gekonnt'],
   qAsk:['How do you say…','¿Cómo se dice…?','Comment dit-on…','Como se diz…','Wie sagt man…'],
   qScore:['Your score','Tu puntuación','Ton score','A tua pontuação','Dein Ergebnis'],
+  hint:['🎬 50/50 hint (short video)','🎬 Pista 50/50 (vídeo corto)','🎬 Indice 50/50 (courte vidéo)','🎬 Dica 50/50 (vídeo curto)','🎬 50/50-Tipp (kurzes Video)'],
   qRetry:['Try again','Repetir','Recommencer','Repetir','Nochmal'],
   qBack:['Back to the list','Volver a la lista','Retour à la liste','Voltar à lista','Zurück zur Liste'],
   best:['Best','Mejor','Meilleur','Melhor','Bestes'],
@@ -262,9 +263,19 @@ function renderQ(){
   const q = qs[qi];
   $('#qPos').textContent = (qi+1) + '/' + qs.length;
   $('#qQ').innerHTML = `<div class="lab">${t('qAsk')}</div><div class="mn" style="font-size:1.5rem;font-weight:700">${esc(q.p.tr[S.lang])}</div>`;
-  $('#qOpts').innerHTML = q.opts.map((o, k) => `<button class="opt2" data-k="${k}">${esc(o.darija)}</button>`).join('');
+  $('#qOpts').innerHTML = q.opts.map((o, k) => `<button class="opt2" data-k="${k}">${esc(o.darija)}</button>`).join('')
+    + (Ads.rewardedAvailable() ? `<button class="btn ghost" id="qHint" style="width:100%;margin-top:4px">${t('hint')}</button>` : '');
+  const hb = $('#qHint');
+  if(hb) hb.onclick = async () => {
+    if(qLock) return; hb.disabled = true;
+    const ok = await Ads.showRewarded();
+    if(!ok || qs[qi] !== q){ hb.disabled = false; return; }
+    const all = document.querySelectorAll('#qOpts .opt2');
+    shuffle(q.opts.map((_, k) => k).filter(k => k !== q.c)).slice(0, 2).forEach(k => { all[k].disabled = true; all[k].style.opacity = '.3'; });
+    hb.remove();
+  };
   document.querySelectorAll('#qOpts .opt2').forEach(b => b.onclick = () => {
-    if(qLock) return; qLock = true;
+    if(qLock || b.disabled) return; qLock = true;
     const k = +b.dataset.k, all = document.querySelectorAll('#qOpts .opt2');
     all[q.c].classList.add('ok');
     if(k === q.c){ qScore++; try{ N && N.isNative && N.Haptics.impact({style:N.ImpactStyle.Light}); }catch(e){} }
