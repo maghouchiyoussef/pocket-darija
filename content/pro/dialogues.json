@@ -700,6 +700,193 @@
      }
     }
    ]
+  },
+  {
+   "id": "dlg_home",
+   "topic": "culture",
+   "darija_reviewed": true,
+   "title": {
+    "en": "Invited for Friday lunch",
+    "es": "Invitado a comer el viernes",
+    "fr": "Invité au déjeuner du vendredi",
+    "pt": "Convidado para o almoço de sexta",
+    "de": "Zum Freitagsessen eingeladen"
+   },
+   "lines": [
+    {
+     "who": "local",
+     "darija": "Tfeddel, dkhol! Merhba bik f darna.",
+     "arabic": "تفضل، دخل! مرحبا بيك فدارنا.",
+     "tr": {
+      "en": "Come in! Welcome to our home.",
+      "es": "¡Pase! Bienvenido a nuestra casa.",
+      "fr": "Entrez ! Bienvenue chez nous.",
+      "pt": "Entre! Bem-vindo à nossa casa.",
+      "de": "Kommen Sie herein! Willkommen bei uns."
+     },
+     "pron": {
+      "en": "t-FED-del, d-KHOL! mer-HBA beek f-DAR-na.",
+      "es": "t-FÉ-del, d-JOL! mer-HBA bik f-DÁR-na.",
+      "fr": "t-FÈ-del, d-KHOL ! mer-HBA bik f-DAR-na.",
+      "pt": "t-FÉ-del, d-KHÓL! mer-HBA bik f-DÁR-na.",
+      "de": "t-FED-del, d-CHOL! mer-HBA bik f-DAR-na."
+     }
+    },
+    {
+     "who": "tourist",
+     "darija": "Llah ykhellik. Dar zwina bezzaf!",
+     "arabic": "الله يخليك. دار زوينة بزاف!",
+     "tr": {
+      "en": "Thank you. What a beautiful house!",
+      "es": "Gracias. ¡Qué casa tan bonita!",
+      "fr": "Merci. Quelle belle maison !",
+      "pt": "Obrigado. Que casa tão bonita!",
+      "de": "Danke. Was für ein schönes Haus!"
+     },
+     "pron": {
+      "en": "L-LAAH y-KHEL-leek. DAAR z-WEE-na bez-ZAAF!",
+      "es": "L-LÁ i-JÉL-lik. DAR z-UÍ-na bez-ZAF!",
+      "fr": "L-LAH y-KHÈL-lik. DAR z-OUI-na bez-ZAF !",
+      "pt": "L-LÁ i-KHÉL-lik. DAR z-UÍ-na bez-ZAF!",
+      "de": "L-LAAH j-CHEL-lik. DAAR s-WI-na bes-SAAF!"
+     }
+    },
+    {
+     "who": "local",
+     "darija": "Gles, gles. L-yum l-jem3a, kayn l-kesksu.",
+     "arabic": "گلس، گلس. اليوم الجمعة، كاين الكسكسو.",
+     "tr": {
+      "en": "Sit, sit. It's Friday, there's couscous.",
+      "es": "Siéntese, siéntese. Hoy es viernes, hay cuscús.",
+      "fr": "Asseyez-vous. Aujourd'hui c'est vendredi, il y a du couscous.",
+      "pt": "Sente-se, sente-se. Hoje é sexta, há cuscuz.",
+      "de": "Setzen Sie sich. Heute ist Freitag, es gibt Couscous."
+     },
+     "pron": {
+      "en": "G-LES, G-LES. el-YOOM el-JEM-a, KAYN el-KES-koo.",
+      "es": "G-LES, G-LES. el-YUM el-YÉM-a, KÁIN el-KÉS-ku.",
+      "fr": "G-LÈS, G-LÈS. el-YOUM el-JÈM-a, KAÏNE el-KÈS-kou.",
+      "pt": "G-LÉS, G-LÉS. el-YÚM el-JÉM-a, KÁIN el-KÉS-ku.",
+      "de": "G-LES, G-LES. el-JUUM el-DSCHEM-a, KAIN el-KES-ku."
+     },
+     "note": {
+      "en": "Couscous on Friday is a tradition in many Moroccan homes.",
+      "es": "El cuscús del viernes es tradición en muchas casas marroquíes.",
+      "fr": "Le couscous du vendredi est une tradition dans beaucoup de foyers marocains.",
+      "pt": "O cuscuz de sexta é tradição em muitas casas marroquinas.",
+      "de": "Couscous am Freitag ist in vielen marokkanischen Familien Tradition."
+     }
+    },
+    {
+     "who": "tourist",
+     "darija": "Bismillah. … Bnin bezzaf!",
+     "arabic": "بسم الله. … بنين بزاف!",
+     "tr": {
+      "en": "Bismillah. … It's delicious!",
+      "es": "Bismillah. … ¡Está buenísimo!",
+      "fr": "Bismillah. … C'est délicieux !",
+      "pt": "Bismillah. … Está delicioso!",
+      "de": "Bismillah. … Sehr lecker!"
+     },
+     "pron": {
+      "en": "bis-MIL-lah. … b-NEEN bez-ZAAF!",
+      "es": "bis-MÍL-la. … b-NIN bez-ZAF!",
+      "fr": "bis-MIL-lah. … b-NINE bez-ZAF !",
+      "pt": "bis-MÍL-la. … b-NÍN bez-ZAF!",
+      "de": "bis-MIL-lah. … b-NIN bes-SAAF!"
+     },
+     "note": {
+      "en": "People say “Bismillah” (in the name of God) before eating. Guests are not expected to, but it is always appreciated.",
+      "es": "Se dice “Bismillah” (en el nombre de Dios) antes de comer. No se espera del invitado, pero se agradece.",
+      "fr": "On dit « Bismillah » (au nom de Dieu) avant de manger. Ce n'est pas obligatoire pour un invité, mais c'est apprécié.",
+      "pt": "Diz-se “Bismillah” (em nome de Deus) antes de comer. Não se espera do convidado, mas é apreciado.",
+      "de": "Vor dem Essen sagt man „Bismillah“ (im Namen Gottes). Von Gästen wird es nicht erwartet, aber gern gesehen."
+     }
+    },
+    {
+     "who": "local",
+     "darija": "Bssaha! Zid kul, ma t7shemsh.",
+     "arabic": "بالصحة! زيد كول، ما تحشمش.",
+     "tr": {
+      "en": "Enjoy! Eat more, don't be shy.",
+      "es": "¡Que aproveche! Coma más, no se corte.",
+      "fr": "Bon appétit ! Reprenez-en, ne soyez pas timide.",
+      "pt": "Bom proveito! Coma mais, não tenha vergonha.",
+      "de": "Guten Appetit! Nehmen Sie noch, keine Scheu."
+     },
+     "pron": {
+      "en": "b-SAH-ha! ZEED KOOL, ma t-HSHEMSH.",
+      "es": "b-SÁJ-ja! ZID KUL, ma t-JCHEMCH.",
+      "fr": "b-SAH-ha ! ZID KOUL, ma t-HCHÈMCH.",
+      "pt": "b-SÁH-ha! ZÍD KÚL, ma t-HXÉMX.",
+      "de": "b-SAH-ha! SID KUL, ma t-HSCHEMSCH."
+     },
+     "note": {
+      "en": "Hosts often insist that you eat more. Saying “Shbe3t, l-hamdu lillah” is a polite way to stop.",
+      "es": "El anfitrión suele insistir. Decir “Shbe3t, l-hamdu lillah” es una forma educada de parar.",
+      "fr": "L'hôte insiste souvent. Dire « Shbe3t, l-hamdu lillah » est une façon polie de s'arrêter.",
+      "pt": "O anfitrião costuma insistir. Dizer “Shbe3t, l-hamdu lillah” é uma forma educada de parar.",
+      "de": "Gastgeber bestehen oft darauf, dass man mehr isst. „Shbe3t, l-hamdu lillah“ ist eine höfliche Art aufzuhören."
+     }
+    },
+    {
+     "who": "tourist",
+     "darija": "Shbe3t, l-hamdu lillah.",
+     "arabic": "شبعت، الحمد لله.",
+     "tr": {
+      "en": "I'm full, thank God.",
+      "es": "Estoy lleno, gracias a Dios.",
+      "fr": "J'ai bien mangé, Dieu merci.",
+      "pt": "Estou cheio, graças a Deus.",
+      "de": "Ich bin satt, Gott sei Dank."
+     },
+     "pron": {
+      "en": "SHBE-at, el-HAM-doo lil-LAAH.",
+      "es": "CHBÉ-at, el-JAM-du lil-LÁ.",
+      "fr": "CHBÈ-at, el-HAM-dou lil-LAH.",
+      "pt": "XBÉ-at, el-HAM-du lil-LÁ.",
+      "de": "SCHBE-at, el-HAM-du lil-LAAH."
+     }
+    },
+    {
+     "who": "local",
+     "darija": "Ila jiti f Rmdan, ftar m3ana!",
+     "arabic": "إلا جيتي فرمضان، فطر معانا!",
+     "tr": {
+      "en": "If you come in Ramadan, break the fast with us!",
+      "es": "¡Si viene en Ramadán, rompa el ayuno con nosotros!",
+      "fr": "Si vous venez pendant le Ramadan, venez rompre le jeûne avec nous !",
+      "pt": "Se vier no Ramadão, quebre o jejum connosco!",
+      "de": "Wenn Sie im Ramadan kommen, brechen Sie das Fasten mit uns!"
+     },
+     "pron": {
+      "en": "EE-la JEE-tee f-rem-DAAN, f-TAR m-AA-na!",
+      "es": "Í-la YÍ-ti f-rem-DÁN, f-TAR m-Á-na!",
+      "fr": "I-la JI-ti f-rèm-DANE, f-TAR m-A-na !",
+      "pt": "Í-la JÍ-ti f-rem-DÁN, f-TÁR m-Á-na!",
+      "de": "I-la DSCHI-ti f-rem-DAAN, f-TAR m-AA-na!"
+     }
+    },
+    {
+     "who": "tourist",
+     "darija": "In sha Allah! Shukran 3la kolshi.",
+     "arabic": "إن شاء الله! شكرا على كلشي.",
+     "tr": {
+      "en": "God willing! Thank you for everything.",
+      "es": "¡Si Dios quiere! Gracias por todo.",
+      "fr": "Inch'Allah ! Merci pour tout.",
+      "pt": "Se Deus quiser! Obrigado por tudo.",
+      "de": "So Gott will! Danke für alles."
+     },
+     "pron": {
+      "en": "in-sha-AL-lah! SHOOK-ran a-la KOL-shee.",
+      "es": "in-cha-AL-la! CHUK-ran a-la KÓL-chi.",
+      "fr": "inn-cha-AL-lah ! CHOUK-rane a-la KOL-chi.",
+      "pt": "in-xa-AL-la! XÚK-ran a-la KÓL-xi.",
+      "de": "in-scha-AL-lah! SCHUK-ran a-la KOL-schi."
+     }
+    }
+   ]
   }
  ]
 }
