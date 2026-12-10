@@ -1,892 +1,912 @@
 {
- "version": 1,
- "note": "Pocket Darija Pro (plan B: topics unlocked with an opt-in rewarded ad). Darija + Arabic reviewed by Youssef (Tangier). Translations and 'say it like' drafted by Claude, audio not generated yet.",
- "dialogues": [
-  {
-   "id": "dlg_taxi",
-   "topic": "taxi",
-   "darija_reviewed": true,
-   "title": {
-    "en": "In the taxi",
-    "es": "En el taxi",
-    "fr": "Dans le taxi",
-    "pt": "No táxi",
-    "de": "Im Taxi"
-   },
-   "lines": [
+  "version": 1,
+  "note": "Pocket Darija Pro (plan B: topics unlocked with an opt-in rewarded ad). Darija + Arabic reviewed by Youssef (Tangier). Translations and 'say it like' drafted by Claude, audio not generated yet.",
+  "dialogues": [
     {
-     "who": "tourist",
-     "darija": "Salam! Wash nta khawi?",
-     "arabic": "سلام! واش نتا خاوي؟",
-     "tr": {
-      "en": "Hi! Are you free?",
-      "es": "¡Hola! ¿Está libre?",
-      "fr": "Bonjour ! Vous êtes libre ?",
-      "pt": "Olá! Está livre?",
-      "de": "Hallo! Sind Sie frei?"
-     },
-     "pron": {
-      "en": "sa-LAAM! wash N-ta KHAA-wee?",
-      "es": "sa-LAM! uach N-ta JA-ui?",
-      "fr": "sa-LAM ! ouach N-ta KHA-oui ?",
-      "pt": "sa-LAM! uax N-ta KHA-ui?",
-      "de": "sa-LAAM! wasch N-ta CHAA-wi?"
-     }
+      "id": "dlg_taxi",
+      "topic": "taxi",
+      "darija_reviewed": true,
+      "title": {
+        "en": "In the taxi",
+        "es": "En el taxi",
+        "fr": "Dans le taxi",
+        "pt": "No táxi",
+        "de": "Im Taxi"
+      },
+      "lines": [
+        {
+          "who": "tourist",
+          "darija": "Salam! Wash nta khawi?",
+          "arabic": "سلام! واش نتا خاوي؟",
+          "tr": {
+            "en": "Hi! Are you free?",
+            "es": "¡Hola! ¿Está libre?",
+            "fr": "Bonjour ! Vous êtes libre ?",
+            "pt": "Olá! Está livre?",
+            "de": "Hallo! Sind Sie frei?"
+          },
+          "pron": {
+            "en": "sa-LAAM! wash N-ta KHAA-wee?",
+            "es": "sa-LAM! uach N-ta JA-ui?",
+            "fr": "sa-LAM ! ouach N-ta KHA-oui ?",
+            "pt": "sa-LAM! uax N-ta KHA-ui?",
+            "de": "sa-LAAM! wasch N-ta CHAA-wi?"
+          }
+        },
+        {
+          "who": "local",
+          "darija": "Ah, tfeddel. Fin ghadi?",
+          "arabic": "آه، تفضل. فين غادي؟",
+          "tr": {
+            "en": "Yes, get in. Where are you going?",
+            "es": "Sí, suba. ¿Adónde va?",
+            "fr": "Oui, montez. Vous allez où ?",
+            "pt": "Sim, entre. Para onde vai?",
+            "de": "Ja, steigen Sie ein. Wohin fahren Sie?"
+          },
+          "pron": {
+            "en": "aah, t-FED-del. FEEN GHAA-dee?",
+            "es": "a, t-FÉ-del. FIN RA-di?",
+            "fr": "a, t-FÈ-del. FINE RHA-di ?",
+            "pt": "a, t-FÉ-del. FÍN RA-di?",
+            "de": "aa, t-FED-del. FIN RHAA-di?"
+          }
+        },
+        {
+          "who": "tourist",
+          "darija": "L-Qasba, afak. Khdem l-conteur.",
+          "arabic": "القصبة، عافاك. خدم الكونتور.",
+          "tr": {
+            "en": "To the Kasbah, please. Turn on the meter.",
+            "es": "A la Kasbah, por favor. Ponga el taxímetro.",
+            "fr": "À la Kasbah, s'il vous plaît. Mettez le compteur.",
+            "pt": "Para a Kasbah, por favor. Ligue o taxímetro.",
+            "de": "Zur Kasbah, bitte. Schalten Sie das Taxameter ein."
+          },
+          "pron": {
+            "en": "el-KAS-ba, AA-fak. KHDEM el-kon-TEUR.",
+            "es": "el-KAS-ba, AA-fak. JDEM el-kon-TER.",
+            "fr": "el-KAS-ba, AA-fak. KHDÈM el-kon-TEUR.",
+            "pt": "el-KAS-ba, AA-fak. KHDÉM el-kon-TÊR.",
+            "de": "el-KAS-ba, AA-fak. CHDEM el-kon-TÖR."
+          }
+        },
+        {
+          "who": "local",
+          "darija": "Wakha. Mnin nta?",
+          "arabic": "واخا. منين نتا؟",
+          "tr": {
+            "en": "OK. Where are you from?",
+            "es": "Vale. ¿De dónde es?",
+            "fr": "D'accord. Vous venez d'où ?",
+            "pt": "Está bem. De onde é?",
+            "de": "Okay. Woher kommen Sie?"
+          },
+          "pron": {
+            "en": "WAA-kha. m-NEEN N-ta?",
+            "es": "UA-ja. m-NIN N-ta?",
+            "fr": "OUA-kha. m-NINE N-ta ?",
+            "pt": "UA-kha. m-NÍN N-ta?",
+            "de": "WAA-cha. m-NIN N-ta?"
+          }
+        },
+        {
+          "who": "tourist",
+          "darija": "Mn Spanya. Hadi awwel merra f Tanja.",
+          "arabic": "من سبانيا. هادي أول مرة فطنجة.",
+          "tr": {
+            "en": "From Spain. It's my first time in Tangier.",
+            "es": "De España. Es mi primera vez en Tánger.",
+            "fr": "D'Espagne. C'est ma première fois à Tanger.",
+            "pt": "De Espanha. É a minha primeira vez em Tânger.",
+            "de": "Aus Spanien. Ich bin zum ersten Mal in Tanger."
+          },
+          "pron": {
+            "en": "men SPAN-ya. HAA-dee AW-wel MER-ra f-TAN-ja.",
+            "es": "men SPÁN-ia. JA-di AU-uel MÉR-ra f-TÁN-ya.",
+            "fr": "men SPA-nia. HA-di AO-ouel MÈR-ra f-TANE-ja.",
+            "pt": "men SPÁN-ia. HA-di ÁU-uel MÉR-ra f-TÁN-ja.",
+            "de": "men SPAN-ja. HAA-di AU-wel MER-ra f-TAN-dscha."
+          }
+        },
+        {
+          "who": "local",
+          "darija": "Merhba bik! … Ha hna l-Qasba.",
+          "arabic": "مرحبا بيك! … ها هنا القصبة.",
+          "tr": {
+            "en": "Welcome! … Here's the Kasbah.",
+            "es": "¡Bienvenido! … Aquí está la Kasbah.",
+            "fr": "Bienvenue ! … Voilà la Kasbah.",
+            "pt": "Bem-vindo! … Aqui está a Kasbah.",
+            "de": "Willkommen! … Hier ist die Kasbah."
+          },
+          "pron": {
+            "en": "mer-HBA beek! … HAA H-NA el-KAS-ba.",
+            "es": "mer-HBA bik! … JA J-NA el-KAS-ba.",
+            "fr": "mer-HBA bik ! … HA H-NA el-KAS-ba.",
+            "pt": "mer-HBA bik! … HA H-NA el-KAS-ba.",
+            "de": "mer-HBA bik! … HAA H-NA el-KAS-ba."
+          }
+        },
+        {
+          "who": "tourist",
+          "darija": "Bshhal, afak?",
+          "arabic": "بشحال، عافاك؟",
+          "tr": {
+            "en": "How much, please?",
+            "es": "¿Cuánto es, por favor?",
+            "fr": "C'est combien, s'il vous plaît ?",
+            "pt": "Quanto é, por favor?",
+            "de": "Wie viel, bitte?"
+          },
+          "pron": {
+            "en": "b-sh-HAAL, AA-fak?",
+            "es": "b-ch-HAL, AA-fak?",
+            "fr": "b-ch-HAL, AA-fak ?",
+            "pt": "b-x-HAL, AA-fak?",
+            "de": "b-sch-HAL, AA-fak?"
+          }
+        },
+        {
+          "who": "local",
+          "darija": "Tnash derham.",
+          "arabic": "تناش درهم.",
+          "tr": {
+            "en": "Twelve dirhams.",
+            "es": "Doce dírhams.",
+            "fr": "Douze dirhams.",
+            "pt": "Doze dirhams.",
+            "de": "Zwölf Dirham."
+          },
+          "pron": {
+            "en": "T-NAASH DER-ham.",
+            "es": "T-NACH DÉR-jam.",
+            "fr": "T-NACHE DÈR-ham.",
+            "pt": "T-NAX DÉR-ham.",
+            "de": "T-NASCH DER-ham."
+          },
+          "note": {
+            "en": "Example price only. Always ask for the meter.",
+            "es": "Precio solo de ejemplo. Pida siempre el taxímetro.",
+            "fr": "Prix donné à titre d'exemple. Demandez toujours le compteur.",
+            "pt": "Preço apenas de exemplo. Peça sempre o taxímetro.",
+            "de": "Nur ein Beispielpreis. Bitten Sie immer um das Taxameter."
+          }
+        }
+      ],
+      "voices": {
+        "tourist": "yassine",
+        "local": "jawad"
+      }
     },
     {
-     "who": "local",
-     "darija": "Ah, tfeddel. Fin ghadi?",
-     "arabic": "آه، تفضل. فين غادي؟",
-     "tr": {
-      "en": "Yes, get in. Where are you going?",
-      "es": "Sí, suba. ¿Adónde va?",
-      "fr": "Oui, montez. Vous allez où ?",
-      "pt": "Sim, entre. Para onde vai?",
-      "de": "Ja, steigen Sie ein. Wohin fahren Sie?"
-     },
-     "pron": {
-      "en": "aah, t-FED-del. FEEN GHAA-dee?",
-      "es": "a, t-FÉ-del. FIN RA-di?",
-      "fr": "a, t-FÈ-del. FINE RHA-di ?",
-      "pt": "a, t-FÉ-del. FÍN RA-di?",
-      "de": "aa, t-FED-del. FIN RHAA-di?"
-     }
+      "id": "dlg_port",
+      "topic": "getting_around",
+      "darija_reviewed": true,
+      "title": {
+        "en": "At the ferry port",
+        "es": "En el puerto del ferry",
+        "fr": "Au port du ferry",
+        "pt": "No porto do ferry",
+        "de": "Am Fährhafen"
+      },
+      "lines": [
+        {
+          "who": "tourist",
+          "darija": "Salam, fin kayn l-guichet dyal l-bato?",
+          "arabic": "سلام، فين كاين الگيشي ديال الباطو؟",
+          "tr": {
+            "en": "Hi, where is the ferry ticket office?",
+            "es": "Hola, ¿dónde está la taquilla del ferry?",
+            "fr": "Bonjour, où est le guichet du bateau ?",
+            "pt": "Olá, onde é a bilheteira do ferry?",
+            "de": "Hallo, wo ist der Fährschalter?"
+          },
+          "pron": {
+            "en": "sa-LAAM, FEEN KAYN el-gee-SHAY dyal el-ba-TOH?",
+            "es": "sa-LAM, FIN KÁIN el-gui-CHÉ diál el-ba-TÓ?",
+            "fr": "sa-LAM, FINE KAÏNE el-gui-CHÉ diyal el-ba-TO ?",
+            "pt": "sa-LAM, FÍN KÁIN el-gui-XÉ diál el-ba-TÔ?",
+            "de": "sa-LAAM, FIN KAIN el-gi-SCHEE djal el-ba-TOO?"
+          },
+          "note": {
+            "en": "Ferries to Tarifa leave from Tanger Ville port; ferries to Algeciras leave from Tanger Med. Check the port on your ticket.",
+            "es": "Los ferris a Tarifa salen del puerto de Tanger Ville; a Algeciras, de Tanger Med. Mire el puerto en su billete.",
+            "fr": "Les bateaux pour Tarifa partent du port de Tanger Ville ; pour Algeciras, de Tanger Med. Vérifiez le port sur votre billet.",
+            "pt": "Os ferries para Tarifa saem do porto de Tanger Ville; para Algeciras, de Tanger Med. Veja o porto no seu bilhete.",
+            "de": "Fähren nach Tarifa fahren ab Tanger Ville, nach Algeciras ab Tanger Med. Prüfen Sie den Hafen auf Ihrem Ticket."
+          }
+        },
+        {
+          "who": "local",
+          "darija": "Hdak l-bab l-kbir, 3la limen.",
+          "arabic": "هداك الباب الكبير، على ليمن.",
+          "tr": {
+            "en": "That big door, on the right.",
+            "es": "Esa puerta grande, a la derecha.",
+            "fr": "Cette grande porte, à droite.",
+            "pt": "Aquela porta grande, à direita.",
+            "de": "Die große Tür da, rechts."
+          },
+          "pron": {
+            "en": "h-DAAK el-BAAB el-k-BEER, a-la lee-YEE-men.",
+            "es": "j-DAK el-BAB el-k-BIR, a-la li-YI-men.",
+            "fr": "h-DAK el-BAB el-k-BIR, a-la li-YI-mène.",
+            "pt": "h-DAK el-BAB el-k-BÍR, a-la li-YI-men.",
+            "de": "h-DAAK el-BAAB el-k-BIR, a-la li-JI-men."
+          }
+        },
+        {
+          "who": "tourist",
+          "darija": "Bghit wahed l-billet l-Tarifa, afak.",
+          "arabic": "بغيت واحد البيي لطريفة، عافاك.",
+          "tr": {
+            "en": "I'd like one ticket to Tarifa, please.",
+            "es": "Quiero un billete para Tarifa, por favor.",
+            "fr": "Je voudrais un billet pour Tarifa, s'il vous plaît.",
+            "pt": "Queria um bilhete para Tarifa, por favor.",
+            "de": "Ich möchte ein Ticket nach Tarifa, bitte."
+          },
+          "pron": {
+            "en": "b-GHEET WAA-hed el-bee-YEH l-ta-REE-fa, AA-fak.",
+            "es": "b-RIT UA-jed el-bi-YÉ l-ta-RI-fa, AA-fak.",
+            "fr": "b-RHIT OUA-hed el-bi-YÉ l-ta-RI-fa, AA-fak.",
+            "pt": "b-RRÍT UA-hed el-bi-YÉ l-ta-RÍ-fa, AA-fak.",
+            "de": "b-RHIT WAA-hed el-bi-JEE l-ta-RI-fa, AA-fak."
+          }
+        },
+        {
+          "who": "local",
+          "darija": "L-yum wella ghedda?",
+          "arabic": "اليوم ولا غدا؟",
+          "tr": {
+            "en": "Today or tomorrow?",
+            "es": "¿Hoy o mañana?",
+            "fr": "Aujourd'hui ou demain ?",
+            "pt": "Hoje ou amanhã?",
+            "de": "Heute oder morgen?"
+          },
+          "pron": {
+            "en": "el-YOOM WEL-la GHED-da?",
+            "es": "el-YUM UÉL-la RÉD-da?",
+            "fr": "el-YOUM OUÈL-la RHÈD-da ?",
+            "pt": "el-YÚM UÉL-la RRÉD-da?",
+            "de": "el-JUUM WEL-la RHED-da?"
+          }
+        },
+        {
+          "who": "tourist",
+          "darija": "L-yum. Fuqash kaykhrej l-bato?",
+          "arabic": "اليوم. فوقاش كيخرج الباطو؟",
+          "tr": {
+            "en": "Today. What time does the ferry leave?",
+            "es": "Hoy. ¿A qué hora sale el ferry?",
+            "fr": "Aujourd'hui. Le bateau part à quelle heure ?",
+            "pt": "Hoje. A que horas sai o ferry?",
+            "de": "Heute. Wann fährt die Fähre ab?"
+          },
+          "pron": {
+            "en": "el-YOOM. foo-QAASH kay-KHREJ el-ba-TOH?",
+            "es": "el-YUM. fu-KACH kai-JREY el-ba-TÓ?",
+            "fr": "el-YOUM. fou-KACHE kaï-KHRÈJ el-ba-TO ?",
+            "pt": "el-YÚM. fu-KAX kai-KHRÉJ el-ba-TÔ?",
+            "de": "el-JUUM. fu-KAASCH kai-CHREDSCH el-ba-TOO?"
+          }
+        },
+        {
+          "who": "local",
+          "darija": "F l-wehda u ness. Jib l-paspor dyalek.",
+          "arabic": "فالوحدة ونص. جيب الپاسپور ديالك.",
+          "tr": {
+            "en": "At half past one. Give me your passport.",
+            "es": "A la una y media. Deme su pasaporte.",
+            "fr": "À une heure et demie. Donnez-moi votre passeport.",
+            "pt": "À uma e meia. Dê-me o seu passaporte.",
+            "de": "Um halb zwei. Geben Sie mir Ihren Pass."
+          },
+          "pron": {
+            "en": "fel-WEH-da oo NESS. JEEB el-pas-POR dya-LEK.",
+            "es": "fel-UÉJ-da u NES. YIB el-pas-POR dia-LEK.",
+            "fr": "fel-OUÈH-da ou NÈSS. JIB el-pas-POR dia-LÈK.",
+            "pt": "fel-UÉH-da u NÉS. JÍB el-pas-PÔR dia-LÉK.",
+            "de": "fel-WEH-da u NESS. DSCHIB el-pas-POR dja-LEK."
+          },
+          "note": {
+            "en": "Example time only.",
+            "es": "Hora solo de ejemplo.",
+            "fr": "Heure donnée à titre d'exemple.",
+            "pt": "Hora apenas de exemplo.",
+            "de": "Nur eine Beispielzeit."
+          }
+        },
+        {
+          "who": "tourist",
+          "darija": "Ha huwa. Fin ndir l-bagaj?",
+          "arabic": "ها هو. فين ندير الباگاج؟",
+          "tr": {
+            "en": "Here it is. Where do I put my luggage?",
+            "es": "Aquí está. ¿Dónde pongo el equipaje?",
+            "fr": "Le voici. Où je mets les bagages ?",
+            "pt": "Aqui está. Onde ponho a bagagem?",
+            "de": "Hier ist er. Wohin mit dem Gepäck?"
+          },
+          "pron": {
+            "en": "HAA HOO-wa. FEEN n-DEER el-ba-GAAJ?",
+            "es": "JA JÚ-ua. FIN n-DIR el-ba-GACH?",
+            "fr": "HA HOU-oua. FINE n-DIR el-ba-GAJ ?",
+            "pt": "HA HÚ-ua. FÍN n-DÍR el-ba-GÁJ?",
+            "de": "HAA HUU-wa. FIN n-DIR el-ba-GAASCH?"
+          }
+        },
+        {
+          "who": "local",
+          "darija": "Sir l-bab tlata. Triq slama!",
+          "arabic": "سير للباب تلاتة. طريق السلامة!",
+          "tr": {
+            "en": "Go to gate three. Have a safe trip!",
+            "es": "Vaya a la puerta tres. ¡Buen viaje!",
+            "fr": "Allez à la porte trois. Bon voyage !",
+            "pt": "Vá para a porta três. Boa viagem!",
+            "de": "Gehen Sie zu Tor drei. Gute Reise!"
+          },
+          "pron": {
+            "en": "SEER l-BAAB t-LAA-ta. t-REEK s-LAA-ma!",
+            "es": "SIR l-BAB t-LA-ta. t-RIK s-LA-ma!",
+            "fr": "SIR l-BAB t-LA-ta. t-RIK s-LA-ma !",
+            "pt": "SÍR l-BAB t-LA-ta. t-RÍK s-LA-ma!",
+            "de": "SIR l-BAAB t-LAA-ta. t-RIK s-LAA-ma!"
+          },
+          "note": {
+            "en": "Example gate only.",
+            "es": "Puerta solo de ejemplo.",
+            "fr": "Porte donnée à titre d'exemple.",
+            "pt": "Porta apenas de exemplo.",
+            "de": "Nur ein Beispieltor."
+          }
+        }
+      ],
+      "voices": {
+        "tourist": "yassine",
+        "local": "jawad"
+      }
     },
     {
-     "who": "tourist",
-     "darija": "L-Qasba, afak. Khdem l-conteur.",
-     "arabic": "القصبة، عافاك. خدم الكونتور.",
-     "tr": {
-      "en": "To the Kasbah, please. Turn on the meter.",
-      "es": "A la Kasbah, por favor. Ponga el taxímetro.",
-      "fr": "À la Kasbah, s'il vous plaît. Mettez le compteur.",
-      "pt": "Para a Kasbah, por favor. Ligue o taxímetro.",
-      "de": "Zur Kasbah, bitte. Schalten Sie das Taxameter ein."
-     },
-     "pron": {
-      "en": "el-KAS-ba, AA-fak. KHDEM el-kon-TEUR.",
-      "es": "el-KAS-ba, AA-fak. JDEM el-kon-TER.",
-      "fr": "el-KAS-ba, AA-fak. KHDÈM el-kon-TEUR.",
-      "pt": "el-KAS-ba, AA-fak. KHDÉM el-kon-TÊR.",
-      "de": "el-KAS-ba, AA-fak. CHDEM el-kon-TÖR."
-     }
+      "id": "dlg_cafe",
+      "topic": "cafe",
+      "darija_reviewed": true,
+      "title": {
+        "en": "At the café",
+        "es": "En el café",
+        "fr": "Au café",
+        "pt": "No café",
+        "de": "Im Café"
+      },
+      "lines": [
+        {
+          "who": "local",
+          "darija": "Merhba! Shnu bghiti?",
+          "arabic": "مرحبا! شنو بغيتي؟",
+          "tr": {
+            "en": "Welcome! What would you like?",
+            "es": "¡Bienvenido! ¿Qué desea?",
+            "fr": "Bienvenue ! Vous désirez ?",
+            "pt": "Bem-vindo! O que deseja?",
+            "de": "Willkommen! Was möchten Sie?"
+          },
+          "pron": {
+            "en": "mer-HBA! SHNOO b-GHEE-tee?",
+            "es": "mer-HBA! CHNU b-RI-ti?",
+            "fr": "mer-HBA ! CHNOU b-RHI-ti ?",
+            "pt": "mer-HBA! XNU b-RRÍ-ti?",
+            "de": "mer-HBA! SCHNU b-RHI-ti?"
+          }
+        },
+        {
+          "who": "tourist",
+          "darija": "Wahed atay b n3na3, afak.",
+          "arabic": "واحد أتاي بالنعناع، عافاك.",
+          "tr": {
+            "en": "One mint tea, please.",
+            "es": "Un té con hierbabuena, por favor.",
+            "fr": "Un thé à la menthe, s'il vous plaît.",
+            "pt": "Um chá de menta, por favor.",
+            "de": "Einen Minztee, bitte."
+          },
+          "pron": {
+            "en": "WAA-hed a-TAAY b-na-NAA, AA-fak.",
+            "es": "UA-jed a-TÁI b-na-NÁ, AA-fak.",
+            "fr": "OUA-hed a-TAÏ b-na-NA, AA-fak.",
+            "pt": "UA-hed a-TÁI b-na-NÁ, AA-fak.",
+            "de": "WAA-hed a-TAAI b-na-NAA, AA-fak."
+          }
+        },
+        {
+          "who": "local",
+          "darija": "Bghiti shi haja takulha?",
+          "arabic": "بغيتي شي حاجة تاكلها؟",
+          "tr": {
+            "en": "Would you like something to eat?",
+            "es": "¿Quiere algo de comer?",
+            "fr": "Vous voulez manger quelque chose ?",
+            "pt": "Quer alguma coisa para comer?",
+            "de": "Möchten Sie etwas essen?"
+          },
+          "pron": {
+            "en": "b-GHEE-tee shee HAA-ja TAA-kul-ha?",
+            "es": "b-RI-ti chi JA-ya TA-kul-ja?",
+            "fr": "b-RHI-ti chi HA-ja TA-koul-ha ?",
+            "pt": "b-RRÍ-ti xi HA-ja TA-kul-ha?",
+            "de": "b-RHI-ti schi HAA-dscha TAA-kul-ha?"
+          }
+        },
+        {
+          "who": "tourist",
+          "darija": "Ah. Shnu kayn l-yum?",
+          "arabic": "آه. شنو كاين اليوم؟",
+          "tr": {
+            "en": "Yes. What do you have today?",
+            "es": "Sí. ¿Qué hay hoy?",
+            "fr": "Oui. Qu'est-ce qu'il y a aujourd'hui ?",
+            "pt": "Sim. O que há hoje?",
+            "de": "Ja. Was gibt es heute?"
+          },
+          "pron": {
+            "en": "aah. SHNOO KAYN el-YOOM?",
+            "es": "a. CHNU KÁIN el-YUM?",
+            "fr": "a. CHNOU KAÏNE el-YOUM ?",
+            "pt": "a. XNU KÁIN el-YÚM?",
+            "de": "aa. SCHNU KAIN el-JUUM?"
+          }
+        },
+        {
+          "who": "local",
+          "darija": "Kayn tajine d d-djaj w l-hut.",
+          "arabic": "كاين طاجين د الدجاج والحوت.",
+          "tr": {
+            "en": "There's chicken tajine and fish.",
+            "es": "Hay tajín de pollo y pescado.",
+            "fr": "Il y a un tajine au poulet et du poisson.",
+            "pt": "Há tajine de frango e peixe.",
+            "de": "Es gibt Hähnchen-Tajine und Fisch."
+          },
+          "pron": {
+            "en": "KAYN ta-JEEN d-ed-JAAJ wel-HOOT.",
+            "es": "KÁIN ta-YÍN d-ed-YAY uel-JUT.",
+            "fr": "KAÏNE ta-JINE d-ed-JAJ ouel-HOUT.",
+            "pt": "KÁIN ta-JÍN d-ed-JÁJ uel-HÚT.",
+            "de": "KAIN ta-DSCHIN d-ed-DSCHAADSCH wel-HUUT."
+          }
+        },
+        {
+          "who": "tourist",
+          "darija": "Tajine d d-djaj, bla harr, afak.",
+          "arabic": "طاجين د الدجاج، بلا حار، عافاك.",
+          "tr": {
+            "en": "Chicken tajine, not spicy, please.",
+            "es": "Tajín de pollo, sin picante, por favor.",
+            "fr": "Le tajine au poulet, pas épicé, s'il vous plaît.",
+            "pt": "Tajine de frango, sem picante, por favor.",
+            "de": "Hähnchen-Tajine, nicht scharf, bitte."
+          },
+          "pron": {
+            "en": "ta-JEEN d-ed-JAAJ, b-LA HARR, AA-fak.",
+            "es": "ta-YÍN d-ed-YAY, b-LA JARR, AA-fak.",
+            "fr": "ta-JINE d-ed-JAJ, b-LA HARR, AA-fak.",
+            "pt": "ta-JÍN d-ed-JÁJ, b-LA HARR, AA-fak.",
+            "de": "ta-DSCHIN d-ed-DSCHAADSCH, b-LA HARR, AA-fak."
+          }
+        },
+        {
+          "who": "local",
+          "darija": "Wakha, daba yji.",
+          "arabic": "واخا، دابا يجي.",
+          "tr": {
+            "en": "OK, it's coming.",
+            "es": "Vale, ahora viene.",
+            "fr": "D'accord, ça arrive.",
+            "pt": "Está bem, já vem.",
+            "de": "Okay, kommt sofort."
+          },
+          "pron": {
+            "en": "WAA-kha, DAA-ba YJEE.",
+            "es": "UA-ja, DA-ba IYÍ.",
+            "fr": "OUA-kha, DA-ba YJI.",
+            "pt": "UA-kha, DA-ba IJÍ.",
+            "de": "WAA-cha, DAA-ba JDSCHI."
+          }
+        },
+        {
+          "who": "tourist",
+          "darija": "… L-hsab, afak.",
+          "arabic": "… الحساب، عافاك.",
+          "tr": {
+            "en": "… The bill, please.",
+            "es": "… La cuenta, por favor.",
+            "fr": "… L'addition, s'il vous plaît.",
+            "pt": "… A conta, por favor.",
+            "de": "… Die Rechnung, bitte."
+          },
+          "pron": {
+            "en": "… el-h-SAAB, AA-fak.",
+            "es": "… el-j-SAB, AA-fak.",
+            "fr": "… el-h-SAB, AA-fak.",
+            "pt": "… el-h-SÁB, AA-fak.",
+            "de": "… el-h-SAAB, AA-fak."
+          }
+        }
+      ],
+      "voices": {
+        "tourist": "loubna",
+        "local": "jawad"
+      }
     },
     {
-     "who": "local",
-     "darija": "Wakha. Mnin nta?",
-     "arabic": "واخا. منين نتا؟",
-     "tr": {
-      "en": "OK. Where are you from?",
-      "es": "Vale. ¿De dónde es?",
-      "fr": "D'accord. Vous venez d'où ?",
-      "pt": "Está bem. De onde é?",
-      "de": "Okay. Woher kommen Sie?"
-     },
-     "pron": {
-      "en": "WAA-kha. m-NEEN N-ta?",
-      "es": "UA-ja. m-NIN N-ta?",
-      "fr": "OUA-kha. m-NINE N-ta ?",
-      "pt": "UA-kha. m-NÍN N-ta?",
-      "de": "WAA-cha. m-NIN N-ta?"
-     }
+      "id": "dlg_souk",
+      "topic": "shopping",
+      "darija_reviewed": true,
+      "title": {
+        "en": "In the souk",
+        "es": "En el zoco",
+        "fr": "Dans le souk",
+        "pt": "No souk",
+        "de": "Im Souk"
+      },
+      "lines": [
+        {
+          "who": "tourist",
+          "darija": "Bshhal had l-belgha?",
+          "arabic": "بشحال هاد البلغة؟",
+          "tr": {
+            "en": "How much are these babouches?",
+            "es": "¿Cuánto cuestan estas babuchas?",
+            "fr": "Combien coûtent ces babouches ?",
+            "pt": "Quanto custam estas babuchas?",
+            "de": "Was kosten diese Babuschen?"
+          },
+          "pron": {
+            "en": "b-sh-HAAL HAAD el-BEL-gha?",
+            "es": "b-ch-HAL JAD el-BÉL-ra?",
+            "fr": "b-ch-HAL HAD el-BÈL-rha ?",
+            "pt": "b-x-HAL HAD el-BÉL-rra?",
+            "de": "b-sch-HAL HAAD el-BEL-rha?"
+          },
+          "note": {
+            "en": "Example prices only, to show how bargaining goes.",
+            "es": "Precios solo de ejemplo, para ver cómo se regatea.",
+            "fr": "Prix donnés à titre d'exemple, pour montrer le marchandage.",
+            "pt": "Preços apenas de exemplo, para mostrar como se regateia.",
+            "de": "Nur Beispielpreise, um das Handeln zu zeigen."
+          }
+        },
+        {
+          "who": "local",
+          "darija": "Tlatmya derham. Jild beldi!",
+          "arabic": "تلتمية درهم. جلد بلدي!",
+          "tr": {
+            "en": "300 dirhams. Real local leather!",
+            "es": "300 dírhams. ¡Cuero de aquí!",
+            "fr": "300 dirhams. Du vrai cuir local !",
+            "pt": "300 dirhams. Couro local verdadeiro!",
+            "de": "300 Dirham. Echtes Leder von hier!"
+          },
+          "pron": {
+            "en": "t-lat-MYA DER-ham. JILD BEL-dee!",
+            "es": "t-lat-MIA DÉR-jam. YILD BÉL-di!",
+            "fr": "t-lat-MIA DÈR-ham. JILD BÈL-di !",
+            "pt": "t-lat-MIA DÉR-ham. JÍLD BÉL-di!",
+            "de": "t-lat-MJA DER-ham. DSCHILD BEL-di!"
+          }
+        },
+        {
+          "who": "tourist",
+          "darija": "Ghalya bezzaf! Nkhelles mya.",
+          "arabic": "غالية بزاف! نخلص مية.",
+          "tr": {
+            "en": "Too expensive! I'll pay 100.",
+            "es": "¡Muy caro! Pago 100.",
+            "fr": "Trop cher ! Je paie 100.",
+            "pt": "Muito caro! Pago 100.",
+            "de": "Zu teuer! Ich zahle 100."
+          },
+          "pron": {
+            "en": "GHAAL-ya bez-ZAAF! n-KHEL-les MYA.",
+            "es": "RÁL-ia bez-ZAF! n-JÉL-les MIA.",
+            "fr": "RHAL-ia bez-ZAF ! n-KHÈL-lès MIA.",
+            "pt": "RRÁL-ia bez-ZAF! n-KHÉL-les MIA.",
+            "de": "RHAAL-ja bes-SAAF! n-CHEL-les MJA."
+          }
+        },
+        {
+          "who": "local",
+          "darija": "La, ma ymkench. Akhir taman: mitayn u khemsin.",
+          "arabic": "لا، ما يمكنش. آخر تمن: ميتين وخمسين.",
+          "tr": {
+            "en": "No, impossible. Final price: 250.",
+            "es": "No, imposible. Último precio: 250.",
+            "fr": "Non, impossible. Dernier prix : 250.",
+            "pt": "Não, impossível. Último preço: 250.",
+            "de": "Nein, unmöglich. Letzter Preis: 250."
+          },
+          "pron": {
+            "en": "LA, ma YM-kensh. AA-kheer ta-MAN: mee-TAYN oo khem-SEEN.",
+            "es": "LA, ma IM-kench. A-jir ta-MAN: mi-TÁIN u jem-SÍN.",
+            "fr": "LA, ma YM-kènch. A-khir ta-MANE : mi-TAÏNE ou khèm-SINE.",
+            "pt": "LA, ma IM-kenx. A-khir ta-MAN: mi-TÁIN u khem-SÍN.",
+            "de": "LA, ma JM-kensch. AA-chir ta-MAN: mi-TAIN u chem-SIN."
+          }
+        },
+        {
+          "who": "tourist",
+          "darija": "Mitayn, w nshri jouj.",
+          "arabic": "ميتين، ونشري جوج.",
+          "tr": {
+            "en": "200, and I'll buy two.",
+            "es": "200, y compro dos.",
+            "fr": "200, et j'en prends deux.",
+            "pt": "200, e compro dois.",
+            "de": "200, und ich kaufe zwei."
+          },
+          "pron": {
+            "en": "mee-TAYN, oo n-SHREE JOOJ.",
+            "es": "mi-TÁIN, u n-CHRI YUY.",
+            "fr": "mi-TAÏNE, ou n-CHRI JOUJ.",
+            "pt": "mi-TÁIN, u n-XRÍ JÚJ.",
+            "de": "mi-TAIN, u n-SCHRI DSCHUUDSCH."
+          }
+        },
+        {
+          "who": "local",
+          "darija": "Safi, rb3mya u khemsin l-jouj.",
+          "arabic": "صافي، ربعمية وخمسين للجوج.",
+          "tr": {
+            "en": "OK, 450 for both.",
+            "es": "Vale, 450 los dos.",
+            "fr": "D'accord, 450 les deux.",
+            "pt": "Está bem, 450 os dois.",
+            "de": "Okay, 450 für beide."
+          },
+          "pron": {
+            "en": "SAA-fee, rob-a-MYA oo khem-SEEN l-JOOJ.",
+            "es": "SA-fi, rob-a-MIA u jem-SÍN l-YUY.",
+            "fr": "SA-fi, rob-a-MIA ou khèm-SINE l-JOUJ.",
+            "pt": "SA-fi, rob-a-MIA u khem-SÍN l-JÚJ.",
+            "de": "SAA-fi, rob-a-MJA u chem-SIN l-DSCHUUDSCH."
+          }
+        },
+        {
+          "who": "tourist",
+          "darija": "Wakha! … Wash l-Qasba qriba mn hna?",
+          "arabic": "واخا! … واش القصبة قريبة من هنا؟",
+          "tr": {
+            "en": "Deal! … Is the Kasbah close to here?",
+            "es": "¡Trato hecho! … ¿La Kasbah está cerca de aquí?",
+            "fr": "Marché conclu ! … La Kasbah est près d'ici ?",
+            "pt": "Combinado! … A Kasbah fica perto daqui?",
+            "de": "Abgemacht! … Ist die Kasbah hier in der Nähe?"
+          },
+          "pron": {
+            "en": "WAA-kha! … wash el-KAS-ba q-REE-ba men H-NA?",
+            "es": "UA-ja! … uach el-KAS-ba k-RI-ba men J-NA?",
+            "fr": "OUA-kha ! … ouach el-KAS-ba k-RI-ba mène H-NA ?",
+            "pt": "UA-kha! … uax el-KAS-ba k-RÍ-ba men H-NA?",
+            "de": "WAA-cha! … wasch el-KAS-ba k-RI-ba men H-NA?"
+          }
+        },
+        {
+          "who": "local",
+          "darija": "Ah, tla3 nishan, u dor 3la limen.",
+          "arabic": "آه، طلع نيشان، ودور على ليمن.",
+          "tr": {
+            "en": "Yes, go straight up, then turn right.",
+            "es": "Sí, suba todo recto y gire a la derecha.",
+            "fr": "Oui, montez tout droit, puis tournez à droite.",
+            "pt": "Sim, suba sempre em frente e vire à direita.",
+            "de": "Ja, geradeaus hoch, dann rechts abbiegen."
+          },
+          "pron": {
+            "en": "aah, t-LA nee-SHAAN, oo DOOR a-la lee-YEE-men.",
+            "es": "a, t-LA ni-CHAN, u DUR a-la li-YI-men.",
+            "fr": "a, t-LA ni-CHANE, ou DOUR a-la li-YI-mène.",
+            "pt": "a, t-LA ni-XÁN, u DÚR a-la li-YI-men.",
+            "de": "aa, t-LA ni-SCHAAN, u DUUR a-la li-JI-men."
+          }
+        }
+      ],
+      "voices": {
+        "tourist": "yassine",
+        "local": "jawad"
+      }
     },
     {
-     "who": "tourist",
-     "darija": "Mn Spanya. Hadi awwel merra f Tanja.",
-     "arabic": "من سبانيا. هادي أول مرة فطنجة.",
-     "tr": {
-      "en": "From Spain. It's my first time in Tangier.",
-      "es": "De España. Es mi primera vez en Tánger.",
-      "fr": "D'Espagne. C'est ma première fois à Tanger.",
-      "pt": "De Espanha. É a minha primeira vez em Tânger.",
-      "de": "Aus Spanien. Ich bin zum ersten Mal in Tanger."
-     },
-     "pron": {
-      "en": "men SPAN-ya. HAA-dee AW-wel MER-ra f-TAN-ja.",
-      "es": "men SPÁN-ia. JA-di AU-uel MÉR-ra f-TÁN-ya.",
-      "fr": "men SPA-nia. HA-di AO-ouel MÈR-ra f-TANE-ja.",
-      "pt": "men SPÁN-ia. HA-di ÁU-uel MÉR-ra f-TÁN-ja.",
-      "de": "men SPAN-ja. HAA-di AU-wel MER-ra f-TAN-dscha."
-     }
-    },
-    {
-     "who": "local",
-     "darija": "Merhba bik! … Ha hna l-Qasba.",
-     "arabic": "مرحبا بيك! … ها هنا القصبة.",
-     "tr": {
-      "en": "Welcome! … Here's the Kasbah.",
-      "es": "¡Bienvenido! … Aquí está la Kasbah.",
-      "fr": "Bienvenue ! … Voilà la Kasbah.",
-      "pt": "Bem-vindo! … Aqui está a Kasbah.",
-      "de": "Willkommen! … Hier ist die Kasbah."
-     },
-     "pron": {
-      "en": "mer-HBA beek! … HAA H-NA el-KAS-ba.",
-      "es": "mer-HBA bik! … JA J-NA el-KAS-ba.",
-      "fr": "mer-HBA bik ! … HA H-NA el-KAS-ba.",
-      "pt": "mer-HBA bik! … HA H-NA el-KAS-ba.",
-      "de": "mer-HBA bik! … HAA H-NA el-KAS-ba."
-     }
-    },
-    {
-     "who": "tourist",
-     "darija": "Bshhal, afak?",
-     "arabic": "بشحال، عافاك؟",
-     "tr": {
-      "en": "How much, please?",
-      "es": "¿Cuánto es, por favor?",
-      "fr": "C'est combien, s'il vous plaît ?",
-      "pt": "Quanto é, por favor?",
-      "de": "Wie viel, bitte?"
-     },
-     "pron": {
-      "en": "b-sh-HAAL, AA-fak?",
-      "es": "b-ch-HAL, AA-fak?",
-      "fr": "b-ch-HAL, AA-fak ?",
-      "pt": "b-x-HAL, AA-fak?",
-      "de": "b-sch-HAL, AA-fak?"
-     }
-    },
-    {
-     "who": "local",
-     "darija": "Tnash derham.",
-     "arabic": "تناش درهم.",
-     "tr": {
-      "en": "Twelve dirhams.",
-      "es": "Doce dírhams.",
-      "fr": "Douze dirhams.",
-      "pt": "Doze dirhams.",
-      "de": "Zwölf Dirham."
-     },
-     "pron": {
-      "en": "T-NAASH DER-ham.",
-      "es": "T-NACH DÉR-jam.",
-      "fr": "T-NACHE DÈR-ham.",
-      "pt": "T-NAX DÉR-ham.",
-      "de": "T-NASCH DER-ham."
-     },
-     "note": {
-      "en": "Example price only. Always ask for the meter.",
-      "es": "Precio solo de ejemplo. Pida siempre el taxímetro.",
-      "fr": "Prix donné à titre d'exemple. Demandez toujours le compteur.",
-      "pt": "Preço apenas de exemplo. Peça sempre o taxímetro.",
-      "de": "Nur ein Beispielpreis. Bitten Sie immer um das Taxameter."
-     }
+      "id": "dlg_home",
+      "topic": "culture",
+      "darija_reviewed": true,
+      "title": {
+        "en": "Invited for Friday lunch",
+        "es": "Invitado a comer el viernes",
+        "fr": "Invité au déjeuner du vendredi",
+        "pt": "Convidado para o almoço de sexta",
+        "de": "Zum Freitagsessen eingeladen"
+      },
+      "lines": [
+        {
+          "who": "local",
+          "darija": "Tfeddel, dkhol! Merhba bik f darna.",
+          "arabic": "تفضل، دخل! مرحبا بيك فدارنا.",
+          "tr": {
+            "en": "Come in! Welcome to our home.",
+            "es": "¡Pase! Bienvenido a nuestra casa.",
+            "fr": "Entrez ! Bienvenue chez nous.",
+            "pt": "Entre! Bem-vindo à nossa casa.",
+            "de": "Kommen Sie herein! Willkommen bei uns."
+          },
+          "pron": {
+            "en": "t-FED-del, d-KHOL! mer-HBA beek f-DAR-na.",
+            "es": "t-FÉ-del, d-JOL! mer-HBA bik f-DÁR-na.",
+            "fr": "t-FÈ-del, d-KHOL ! mer-HBA bik f-DAR-na.",
+            "pt": "t-FÉ-del, d-KHÓL! mer-HBA bik f-DÁR-na.",
+            "de": "t-FED-del, d-CHOL! mer-HBA bik f-DAR-na."
+          }
+        },
+        {
+          "who": "tourist",
+          "darija": "Llah ykhellik. Dar zwina bezzaf!",
+          "arabic": "الله يخليك. دار زوينة بزاف!",
+          "tr": {
+            "en": "Thank you. What a beautiful house!",
+            "es": "Gracias. ¡Qué casa tan bonita!",
+            "fr": "Merci. Quelle belle maison !",
+            "pt": "Obrigado. Que casa tão bonita!",
+            "de": "Danke. Was für ein schönes Haus!"
+          },
+          "pron": {
+            "en": "L-LAAH y-KHEL-leek. DAAR z-WEE-na bez-ZAAF!",
+            "es": "L-LÁ i-JÉL-lik. DAR z-UÍ-na bez-ZAF!",
+            "fr": "L-LAH y-KHÈL-lik. DAR z-OUI-na bez-ZAF !",
+            "pt": "L-LÁ i-KHÉL-lik. DAR z-UÍ-na bez-ZAF!",
+            "de": "L-LAAH j-CHEL-lik. DAAR s-WI-na bes-SAAF!"
+          }
+        },
+        {
+          "who": "local",
+          "darija": "Gles, gles. L-yum l-jem3a, kayn l-kesksu.",
+          "arabic": "گلس، گلس. اليوم الجمعة، كاين الكسكسو.",
+          "tr": {
+            "en": "Sit, sit. It's Friday, there's couscous.",
+            "es": "Siéntese, siéntese. Hoy es viernes, hay cuscús.",
+            "fr": "Asseyez-vous. Aujourd'hui c'est vendredi, il y a du couscous.",
+            "pt": "Sente-se, sente-se. Hoje é sexta, há cuscuz.",
+            "de": "Setzen Sie sich. Heute ist Freitag, es gibt Couscous."
+          },
+          "pron": {
+            "en": "G-LES, G-LES. el-YOOM el-JEM-a, KAYN el-KES-koo.",
+            "es": "G-LES, G-LES. el-YUM el-YÉM-a, KÁIN el-KÉS-ku.",
+            "fr": "G-LÈS, G-LÈS. el-YOUM el-JÈM-a, KAÏNE el-KÈS-kou.",
+            "pt": "G-LÉS, G-LÉS. el-YÚM el-JÉM-a, KÁIN el-KÉS-ku.",
+            "de": "G-LES, G-LES. el-JUUM el-DSCHEM-a, KAIN el-KES-ku."
+          },
+          "note": {
+            "en": "Couscous on Friday is a tradition in many Moroccan homes.",
+            "es": "El cuscús del viernes es tradición en muchas casas marroquíes.",
+            "fr": "Le couscous du vendredi est une tradition dans beaucoup de foyers marocains.",
+            "pt": "O cuscuz de sexta é tradição em muitas casas marroquinas.",
+            "de": "Couscous am Freitag ist in vielen marokkanischen Familien Tradition."
+          }
+        },
+        {
+          "who": "tourist",
+          "darija": "Bismillah. … Bnin bezzaf!",
+          "arabic": "بسم الله. … بنين بزاف!",
+          "tr": {
+            "en": "Bismillah. … It's delicious!",
+            "es": "Bismillah. … ¡Está buenísimo!",
+            "fr": "Bismillah. … C'est délicieux !",
+            "pt": "Bismillah. … Está delicioso!",
+            "de": "Bismillah. … Sehr lecker!"
+          },
+          "pron": {
+            "en": "bis-MIL-lah. … b-NEEN bez-ZAAF!",
+            "es": "bis-MÍL-la. … b-NIN bez-ZAF!",
+            "fr": "bis-MIL-lah. … b-NINE bez-ZAF !",
+            "pt": "bis-MÍL-la. … b-NÍN bez-ZAF!",
+            "de": "bis-MIL-lah. … b-NIN bes-SAAF!"
+          },
+          "note": {
+            "en": "People say “Bismillah” (in the name of God) before eating. Guests are not expected to, but it is always appreciated.",
+            "es": "Se dice “Bismillah” (en el nombre de Dios) antes de comer. No se espera del invitado, pero se agradece.",
+            "fr": "On dit « Bismillah » (au nom de Dieu) avant de manger. Ce n'est pas obligatoire pour un invité, mais c'est apprécié.",
+            "pt": "Diz-se “Bismillah” (em nome de Deus) antes de comer. Não se espera do convidado, mas é apreciado.",
+            "de": "Vor dem Essen sagt man „Bismillah“ (im Namen Gottes). Von Gästen wird es nicht erwartet, aber gern gesehen."
+          }
+        },
+        {
+          "who": "local",
+          "darija": "Bssaha! Zid kul, ma t7shemsh.",
+          "arabic": "بالصحة! زيد كول، ما تحشمش.",
+          "tr": {
+            "en": "Enjoy! Eat more, don't be shy.",
+            "es": "¡Que aproveche! Coma más, no se corte.",
+            "fr": "Bon appétit ! Reprenez-en, ne soyez pas timide.",
+            "pt": "Bom proveito! Coma mais, não tenha vergonha.",
+            "de": "Guten Appetit! Nehmen Sie noch, keine Scheu."
+          },
+          "pron": {
+            "en": "b-SAH-ha! ZEED KOOL, ma t-HSHEMSH.",
+            "es": "b-SÁJ-ja! ZID KUL, ma t-JCHEMCH.",
+            "fr": "b-SAH-ha ! ZID KOUL, ma t-HCHÈMCH.",
+            "pt": "b-SÁH-ha! ZÍD KÚL, ma t-HXÉMX.",
+            "de": "b-SAH-ha! SID KUL, ma t-HSCHEMSCH."
+          },
+          "note": {
+            "en": "Hosts often insist that you eat more. Saying “Shbe3t, l-hamdu lillah” is a polite way to stop.",
+            "es": "El anfitrión suele insistir. Decir “Shbe3t, l-hamdu lillah” es una forma educada de parar.",
+            "fr": "L'hôte insiste souvent. Dire « Shbe3t, l-hamdu lillah » est une façon polie de s'arrêter.",
+            "pt": "O anfitrião costuma insistir. Dizer “Shbe3t, l-hamdu lillah” é uma forma educada de parar.",
+            "de": "Gastgeber bestehen oft darauf, dass man mehr isst. „Shbe3t, l-hamdu lillah“ ist eine höfliche Art aufzuhören."
+          }
+        },
+        {
+          "who": "tourist",
+          "darija": "Shbe3t, l-hamdu lillah.",
+          "arabic": "شبعت، الحمد لله.",
+          "tr": {
+            "en": "I'm full, thank God.",
+            "es": "Estoy lleno, gracias a Dios.",
+            "fr": "J'ai bien mangé, Dieu merci.",
+            "pt": "Estou cheio, graças a Deus.",
+            "de": "Ich bin satt, Gott sei Dank."
+          },
+          "pron": {
+            "en": "SHBE-at, el-HAM-doo lil-LAAH.",
+            "es": "CHBÉ-at, el-JAM-du lil-LÁ.",
+            "fr": "CHBÈ-at, el-HAM-dou lil-LAH.",
+            "pt": "XBÉ-at, el-HAM-du lil-LÁ.",
+            "de": "SCHBE-at, el-HAM-du lil-LAAH."
+          }
+        },
+        {
+          "who": "local",
+          "darija": "Ila jiti f Rmdan, ftar m3ana!",
+          "arabic": "إلا جيتي فرمضان، فطر معانا!",
+          "tr": {
+            "en": "If you come in Ramadan, break the fast with us!",
+            "es": "¡Si viene en Ramadán, rompa el ayuno con nosotros!",
+            "fr": "Si vous venez pendant le Ramadan, venez rompre le jeûne avec nous !",
+            "pt": "Se vier no Ramadão, quebre o jejum connosco!",
+            "de": "Wenn Sie im Ramadan kommen, brechen Sie das Fasten mit uns!"
+          },
+          "pron": {
+            "en": "EE-la JEE-tee f-rem-DAAN, f-TAR m-AA-na!",
+            "es": "Í-la YÍ-ti f-rem-DÁN, f-TAR m-Á-na!",
+            "fr": "I-la JI-ti f-rèm-DANE, f-TAR m-A-na !",
+            "pt": "Í-la JÍ-ti f-rem-DÁN, f-TÁR m-Á-na!",
+            "de": "I-la DSCHI-ti f-rem-DAAN, f-TAR m-AA-na!"
+          }
+        },
+        {
+          "who": "tourist",
+          "darija": "In sha Allah! Shukran 3la kolshi.",
+          "arabic": "إن شاء الله! شكرا على كلشي.",
+          "tr": {
+            "en": "God willing! Thank you for everything.",
+            "es": "¡Si Dios quiere! Gracias por todo.",
+            "fr": "Inch'Allah ! Merci pour tout.",
+            "pt": "Se Deus quiser! Obrigado por tudo.",
+            "de": "So Gott will! Danke für alles."
+          },
+          "pron": {
+            "en": "in-sha-AL-lah! SHOOK-ran a-la KOL-shee.",
+            "es": "in-cha-AL-la! CHUK-ran a-la KÓL-chi.",
+            "fr": "inn-cha-AL-lah ! CHOUK-rane a-la KOL-chi.",
+            "pt": "in-xa-AL-la! XÚK-ran a-la KÓL-xi.",
+            "de": "in-scha-AL-lah! SCHUK-ran a-la KOL-schi."
+          }
+        }
+      ],
+      "voices": {
+        "tourist": "loubna",
+        "local": "jawad"
+      }
     }
-   ]
-  },
-  {
-   "id": "dlg_port",
-   "topic": "getting_around",
-   "darija_reviewed": true,
-   "title": {
-    "en": "At the ferry port",
-    "es": "En el puerto del ferry",
-    "fr": "Au port du ferry",
-    "pt": "No porto do ferry",
-    "de": "Am Fährhafen"
-   },
-   "lines": [
-    {
-     "who": "tourist",
-     "darija": "Salam, fin kayn l-guichet dyal l-bato?",
-     "arabic": "سلام، فين كاين الگيشي ديال الباطو؟",
-     "tr": {
-      "en": "Hi, where is the ferry ticket office?",
-      "es": "Hola, ¿dónde está la taquilla del ferry?",
-      "fr": "Bonjour, où est le guichet du bateau ?",
-      "pt": "Olá, onde é a bilheteira do ferry?",
-      "de": "Hallo, wo ist der Fährschalter?"
-     },
-     "pron": {
-      "en": "sa-LAAM, FEEN KAYN el-gee-SHAY dyal el-ba-TOH?",
-      "es": "sa-LAM, FIN KÁIN el-gui-CHÉ diál el-ba-TÓ?",
-      "fr": "sa-LAM, FINE KAÏNE el-gui-CHÉ diyal el-ba-TO ?",
-      "pt": "sa-LAM, FÍN KÁIN el-gui-XÉ diál el-ba-TÔ?",
-      "de": "sa-LAAM, FIN KAIN el-gi-SCHEE djal el-ba-TOO?"
-     },
-     "note": {
-      "en": "Ferries to Tarifa leave from Tanger Ville port; ferries to Algeciras leave from Tanger Med. Check the port on your ticket.",
-      "es": "Los ferris a Tarifa salen del puerto de Tanger Ville; a Algeciras, de Tanger Med. Mire el puerto en su billete.",
-      "fr": "Les bateaux pour Tarifa partent du port de Tanger Ville ; pour Algeciras, de Tanger Med. Vérifiez le port sur votre billet.",
-      "pt": "Os ferries para Tarifa saem do porto de Tanger Ville; para Algeciras, de Tanger Med. Veja o porto no seu bilhete.",
-      "de": "Fähren nach Tarifa fahren ab Tanger Ville, nach Algeciras ab Tanger Med. Prüfen Sie den Hafen auf Ihrem Ticket."
-     }
-    },
-    {
-     "who": "local",
-     "darija": "Hdak l-bab l-kbir, 3la limen.",
-     "arabic": "هداك الباب الكبير، على ليمن.",
-     "tr": {
-      "en": "That big door, on the right.",
-      "es": "Esa puerta grande, a la derecha.",
-      "fr": "Cette grande porte, à droite.",
-      "pt": "Aquela porta grande, à direita.",
-      "de": "Die große Tür da, rechts."
-     },
-     "pron": {
-      "en": "h-DAAK el-BAAB el-k-BEER, a-la lee-YEE-men.",
-      "es": "j-DAK el-BAB el-k-BIR, a-la li-YI-men.",
-      "fr": "h-DAK el-BAB el-k-BIR, a-la li-YI-mène.",
-      "pt": "h-DAK el-BAB el-k-BÍR, a-la li-YI-men.",
-      "de": "h-DAAK el-BAAB el-k-BIR, a-la li-JI-men."
-     }
-    },
-    {
-     "who": "tourist",
-     "darija": "Bghit wahed l-billet l-Tarifa, afak.",
-     "arabic": "بغيت واحد البيي لطريفة، عافاك.",
-     "tr": {
-      "en": "I'd like one ticket to Tarifa, please.",
-      "es": "Quiero un billete para Tarifa, por favor.",
-      "fr": "Je voudrais un billet pour Tarifa, s'il vous plaît.",
-      "pt": "Queria um bilhete para Tarifa, por favor.",
-      "de": "Ich möchte ein Ticket nach Tarifa, bitte."
-     },
-     "pron": {
-      "en": "b-GHEET WAA-hed el-bee-YEH l-ta-REE-fa, AA-fak.",
-      "es": "b-RIT UA-jed el-bi-YÉ l-ta-RI-fa, AA-fak.",
-      "fr": "b-RHIT OUA-hed el-bi-YÉ l-ta-RI-fa, AA-fak.",
-      "pt": "b-RRÍT UA-hed el-bi-YÉ l-ta-RÍ-fa, AA-fak.",
-      "de": "b-RHIT WAA-hed el-bi-JEE l-ta-RI-fa, AA-fak."
-     }
-    },
-    {
-     "who": "local",
-     "darija": "L-yum wella ghedda?",
-     "arabic": "اليوم ولا غدا؟",
-     "tr": {
-      "en": "Today or tomorrow?",
-      "es": "¿Hoy o mañana?",
-      "fr": "Aujourd'hui ou demain ?",
-      "pt": "Hoje ou amanhã?",
-      "de": "Heute oder morgen?"
-     },
-     "pron": {
-      "en": "el-YOOM WEL-la GHED-da?",
-      "es": "el-YUM UÉL-la RÉD-da?",
-      "fr": "el-YOUM OUÈL-la RHÈD-da ?",
-      "pt": "el-YÚM UÉL-la RRÉD-da?",
-      "de": "el-JUUM WEL-la RHED-da?"
-     }
-    },
-    {
-     "who": "tourist",
-     "darija": "L-yum. Fuqash kaykhrej l-bato?",
-     "arabic": "اليوم. فوقاش كيخرج الباطو؟",
-     "tr": {
-      "en": "Today. What time does the ferry leave?",
-      "es": "Hoy. ¿A qué hora sale el ferry?",
-      "fr": "Aujourd'hui. Le bateau part à quelle heure ?",
-      "pt": "Hoje. A que horas sai o ferry?",
-      "de": "Heute. Wann fährt die Fähre ab?"
-     },
-     "pron": {
-      "en": "el-YOOM. foo-QAASH kay-KHREJ el-ba-TOH?",
-      "es": "el-YUM. fu-KACH kai-JREY el-ba-TÓ?",
-      "fr": "el-YOUM. fou-KACHE kaï-KHRÈJ el-ba-TO ?",
-      "pt": "el-YÚM. fu-KAX kai-KHRÉJ el-ba-TÔ?",
-      "de": "el-JUUM. fu-KAASCH kai-CHREDSCH el-ba-TOO?"
-     }
-    },
-    {
-     "who": "local",
-     "darija": "F l-wehda u ness. Jib l-paspor dyalek.",
-     "arabic": "فالوحدة ونص. جيب الپاسپور ديالك.",
-     "tr": {
-      "en": "At half past one. Give me your passport.",
-      "es": "A la una y media. Deme su pasaporte.",
-      "fr": "À une heure et demie. Donnez-moi votre passeport.",
-      "pt": "À uma e meia. Dê-me o seu passaporte.",
-      "de": "Um halb zwei. Geben Sie mir Ihren Pass."
-     },
-     "pron": {
-      "en": "fel-WEH-da oo NESS. JEEB el-pas-POR dya-LEK.",
-      "es": "fel-UÉJ-da u NES. YIB el-pas-POR dia-LEK.",
-      "fr": "fel-OUÈH-da ou NÈSS. JIB el-pas-POR dia-LÈK.",
-      "pt": "fel-UÉH-da u NÉS. JÍB el-pas-PÔR dia-LÉK.",
-      "de": "fel-WEH-da u NESS. DSCHIB el-pas-POR dja-LEK."
-     },
-     "note": {
-      "en": "Example time only.",
-      "es": "Hora solo de ejemplo.",
-      "fr": "Heure donnée à titre d'exemple.",
-      "pt": "Hora apenas de exemplo.",
-      "de": "Nur eine Beispielzeit."
-     }
-    },
-    {
-     "who": "tourist",
-     "darija": "Ha huwa. Fin ndir l-bagaj?",
-     "arabic": "ها هو. فين ندير الباگاج؟",
-     "tr": {
-      "en": "Here it is. Where do I put my luggage?",
-      "es": "Aquí está. ¿Dónde pongo el equipaje?",
-      "fr": "Le voici. Où je mets les bagages ?",
-      "pt": "Aqui está. Onde ponho a bagagem?",
-      "de": "Hier ist er. Wohin mit dem Gepäck?"
-     },
-     "pron": {
-      "en": "HAA HOO-wa. FEEN n-DEER el-ba-GAAJ?",
-      "es": "JA JÚ-ua. FIN n-DIR el-ba-GACH?",
-      "fr": "HA HOU-oua. FINE n-DIR el-ba-GAJ ?",
-      "pt": "HA HÚ-ua. FÍN n-DÍR el-ba-GÁJ?",
-      "de": "HAA HUU-wa. FIN n-DIR el-ba-GAASCH?"
-     }
-    },
-    {
-     "who": "local",
-     "darija": "Sir l-bab tlata. Triq slama!",
-     "arabic": "سير للباب تلاتة. طريق السلامة!",
-     "tr": {
-      "en": "Go to gate three. Have a safe trip!",
-      "es": "Vaya a la puerta tres. ¡Buen viaje!",
-      "fr": "Allez à la porte trois. Bon voyage !",
-      "pt": "Vá para a porta três. Boa viagem!",
-      "de": "Gehen Sie zu Tor drei. Gute Reise!"
-     },
-     "pron": {
-      "en": "SEER l-BAAB t-LAA-ta. t-REEK s-LAA-ma!",
-      "es": "SIR l-BAB t-LA-ta. t-RIK s-LA-ma!",
-      "fr": "SIR l-BAB t-LA-ta. t-RIK s-LA-ma !",
-      "pt": "SÍR l-BAB t-LA-ta. t-RÍK s-LA-ma!",
-      "de": "SIR l-BAAB t-LAA-ta. t-RIK s-LAA-ma!"
-     },
-     "note": {
-      "en": "Example gate only.",
-      "es": "Puerta solo de ejemplo.",
-      "fr": "Porte donnée à titre d'exemple.",
-      "pt": "Porta apenas de exemplo.",
-      "de": "Nur ein Beispieltor."
-     }
-    }
-   ]
-  },
-  {
-   "id": "dlg_cafe",
-   "topic": "cafe",
-   "darija_reviewed": true,
-   "title": {
-    "en": "At the café",
-    "es": "En el café",
-    "fr": "Au café",
-    "pt": "No café",
-    "de": "Im Café"
-   },
-   "lines": [
-    {
-     "who": "local",
-     "darija": "Merhba! Shnu bghiti?",
-     "arabic": "مرحبا! شنو بغيتي؟",
-     "tr": {
-      "en": "Welcome! What would you like?",
-      "es": "¡Bienvenido! ¿Qué desea?",
-      "fr": "Bienvenue ! Vous désirez ?",
-      "pt": "Bem-vindo! O que deseja?",
-      "de": "Willkommen! Was möchten Sie?"
-     },
-     "pron": {
-      "en": "mer-HBA! SHNOO b-GHEE-tee?",
-      "es": "mer-HBA! CHNU b-RI-ti?",
-      "fr": "mer-HBA ! CHNOU b-RHI-ti ?",
-      "pt": "mer-HBA! XNU b-RRÍ-ti?",
-      "de": "mer-HBA! SCHNU b-RHI-ti?"
-     }
-    },
-    {
-     "who": "tourist",
-     "darija": "Wahed atay b n3na3, afak.",
-     "arabic": "واحد أتاي بالنعناع، عافاك.",
-     "tr": {
-      "en": "One mint tea, please.",
-      "es": "Un té con hierbabuena, por favor.",
-      "fr": "Un thé à la menthe, s'il vous plaît.",
-      "pt": "Um chá de menta, por favor.",
-      "de": "Einen Minztee, bitte."
-     },
-     "pron": {
-      "en": "WAA-hed a-TAAY b-na-NAA, AA-fak.",
-      "es": "UA-jed a-TÁI b-na-NÁ, AA-fak.",
-      "fr": "OUA-hed a-TAÏ b-na-NA, AA-fak.",
-      "pt": "UA-hed a-TÁI b-na-NÁ, AA-fak.",
-      "de": "WAA-hed a-TAAI b-na-NAA, AA-fak."
-     }
-    },
-    {
-     "who": "local",
-     "darija": "Bghiti shi haja takulha?",
-     "arabic": "بغيتي شي حاجة تاكلها؟",
-     "tr": {
-      "en": "Would you like something to eat?",
-      "es": "¿Quiere algo de comer?",
-      "fr": "Vous voulez manger quelque chose ?",
-      "pt": "Quer alguma coisa para comer?",
-      "de": "Möchten Sie etwas essen?"
-     },
-     "pron": {
-      "en": "b-GHEE-tee shee HAA-ja TAA-kul-ha?",
-      "es": "b-RI-ti chi JA-ya TA-kul-ja?",
-      "fr": "b-RHI-ti chi HA-ja TA-koul-ha ?",
-      "pt": "b-RRÍ-ti xi HA-ja TA-kul-ha?",
-      "de": "b-RHI-ti schi HAA-dscha TAA-kul-ha?"
-     }
-    },
-    {
-     "who": "tourist",
-     "darija": "Ah. Shnu kayn l-yum?",
-     "arabic": "آه. شنو كاين اليوم؟",
-     "tr": {
-      "en": "Yes. What do you have today?",
-      "es": "Sí. ¿Qué hay hoy?",
-      "fr": "Oui. Qu'est-ce qu'il y a aujourd'hui ?",
-      "pt": "Sim. O que há hoje?",
-      "de": "Ja. Was gibt es heute?"
-     },
-     "pron": {
-      "en": "aah. SHNOO KAYN el-YOOM?",
-      "es": "a. CHNU KÁIN el-YUM?",
-      "fr": "a. CHNOU KAÏNE el-YOUM ?",
-      "pt": "a. XNU KÁIN el-YÚM?",
-      "de": "aa. SCHNU KAIN el-JUUM?"
-     }
-    },
-    {
-     "who": "local",
-     "darija": "Kayn tajine d d-djaj w l-hut.",
-     "arabic": "كاين طاجين د الدجاج والحوت.",
-     "tr": {
-      "en": "There's chicken tajine and fish.",
-      "es": "Hay tajín de pollo y pescado.",
-      "fr": "Il y a un tajine au poulet et du poisson.",
-      "pt": "Há tajine de frango e peixe.",
-      "de": "Es gibt Hähnchen-Tajine und Fisch."
-     },
-     "pron": {
-      "en": "KAYN ta-JEEN d-ed-JAAJ wel-HOOT.",
-      "es": "KÁIN ta-YÍN d-ed-YAY uel-JUT.",
-      "fr": "KAÏNE ta-JINE d-ed-JAJ ouel-HOUT.",
-      "pt": "KÁIN ta-JÍN d-ed-JÁJ uel-HÚT.",
-      "de": "KAIN ta-DSCHIN d-ed-DSCHAADSCH wel-HUUT."
-     }
-    },
-    {
-     "who": "tourist",
-     "darija": "Tajine d d-djaj, bla harr, afak.",
-     "arabic": "طاجين د الدجاج، بلا حار، عافاك.",
-     "tr": {
-      "en": "Chicken tajine, not spicy, please.",
-      "es": "Tajín de pollo, sin picante, por favor.",
-      "fr": "Le tajine au poulet, pas épicé, s'il vous plaît.",
-      "pt": "Tajine de frango, sem picante, por favor.",
-      "de": "Hähnchen-Tajine, nicht scharf, bitte."
-     },
-     "pron": {
-      "en": "ta-JEEN d-ed-JAAJ, b-LA HARR, AA-fak.",
-      "es": "ta-YÍN d-ed-YAY, b-LA JARR, AA-fak.",
-      "fr": "ta-JINE d-ed-JAJ, b-LA HARR, AA-fak.",
-      "pt": "ta-JÍN d-ed-JÁJ, b-LA HARR, AA-fak.",
-      "de": "ta-DSCHIN d-ed-DSCHAADSCH, b-LA HARR, AA-fak."
-     }
-    },
-    {
-     "who": "local",
-     "darija": "Wakha, daba yji.",
-     "arabic": "واخا، دابا يجي.",
-     "tr": {
-      "en": "OK, it's coming.",
-      "es": "Vale, ahora viene.",
-      "fr": "D'accord, ça arrive.",
-      "pt": "Está bem, já vem.",
-      "de": "Okay, kommt sofort."
-     },
-     "pron": {
-      "en": "WAA-kha, DAA-ba YJEE.",
-      "es": "UA-ja, DA-ba IYÍ.",
-      "fr": "OUA-kha, DA-ba YJI.",
-      "pt": "UA-kha, DA-ba IJÍ.",
-      "de": "WAA-cha, DAA-ba JDSCHI."
-     }
-    },
-    {
-     "who": "tourist",
-     "darija": "… L-hsab, afak.",
-     "arabic": "… الحساب، عافاك.",
-     "tr": {
-      "en": "… The bill, please.",
-      "es": "… La cuenta, por favor.",
-      "fr": "… L'addition, s'il vous plaît.",
-      "pt": "… A conta, por favor.",
-      "de": "… Die Rechnung, bitte."
-     },
-     "pron": {
-      "en": "… el-h-SAAB, AA-fak.",
-      "es": "… el-j-SAB, AA-fak.",
-      "fr": "… el-h-SAB, AA-fak.",
-      "pt": "… el-h-SÁB, AA-fak.",
-      "de": "… el-h-SAAB, AA-fak."
-     }
-    }
-   ]
-  },
-  {
-   "id": "dlg_souk",
-   "topic": "shopping",
-   "darija_reviewed": true,
-   "title": {
-    "en": "In the souk",
-    "es": "En el zoco",
-    "fr": "Dans le souk",
-    "pt": "No souk",
-    "de": "Im Souk"
-   },
-   "lines": [
-    {
-     "who": "tourist",
-     "darija": "Bshhal had l-belgha?",
-     "arabic": "بشحال هاد البلغة؟",
-     "tr": {
-      "en": "How much are these babouches?",
-      "es": "¿Cuánto cuestan estas babuchas?",
-      "fr": "Combien coûtent ces babouches ?",
-      "pt": "Quanto custam estas babuchas?",
-      "de": "Was kosten diese Babuschen?"
-     },
-     "pron": {
-      "en": "b-sh-HAAL HAAD el-BEL-gha?",
-      "es": "b-ch-HAL JAD el-BÉL-ra?",
-      "fr": "b-ch-HAL HAD el-BÈL-rha ?",
-      "pt": "b-x-HAL HAD el-BÉL-rra?",
-      "de": "b-sch-HAL HAAD el-BEL-rha?"
-     },
-     "note": {
-      "en": "Example prices only, to show how bargaining goes.",
-      "es": "Precios solo de ejemplo, para ver cómo se regatea.",
-      "fr": "Prix donnés à titre d'exemple, pour montrer le marchandage.",
-      "pt": "Preços apenas de exemplo, para mostrar como se regateia.",
-      "de": "Nur Beispielpreise, um das Handeln zu zeigen."
-     }
-    },
-    {
-     "who": "local",
-     "darija": "Tlatmya derham. Jild beldi!",
-     "arabic": "تلتمية درهم. جلد بلدي!",
-     "tr": {
-      "en": "300 dirhams. Real local leather!",
-      "es": "300 dírhams. ¡Cuero de aquí!",
-      "fr": "300 dirhams. Du vrai cuir local !",
-      "pt": "300 dirhams. Couro local verdadeiro!",
-      "de": "300 Dirham. Echtes Leder von hier!"
-     },
-     "pron": {
-      "en": "t-lat-MYA DER-ham. JILD BEL-dee!",
-      "es": "t-lat-MIA DÉR-jam. YILD BÉL-di!",
-      "fr": "t-lat-MIA DÈR-ham. JILD BÈL-di !",
-      "pt": "t-lat-MIA DÉR-ham. JÍLD BÉL-di!",
-      "de": "t-lat-MJA DER-ham. DSCHILD BEL-di!"
-     }
-    },
-    {
-     "who": "tourist",
-     "darija": "Ghalya bezzaf! Nkhelles mya.",
-     "arabic": "غالية بزاف! نخلص مية.",
-     "tr": {
-      "en": "Too expensive! I'll pay 100.",
-      "es": "¡Muy caro! Pago 100.",
-      "fr": "Trop cher ! Je paie 100.",
-      "pt": "Muito caro! Pago 100.",
-      "de": "Zu teuer! Ich zahle 100."
-     },
-     "pron": {
-      "en": "GHAAL-ya bez-ZAAF! n-KHEL-les MYA.",
-      "es": "RÁL-ia bez-ZAF! n-JÉL-les MIA.",
-      "fr": "RHAL-ia bez-ZAF ! n-KHÈL-lès MIA.",
-      "pt": "RRÁL-ia bez-ZAF! n-KHÉL-les MIA.",
-      "de": "RHAAL-ja bes-SAAF! n-CHEL-les MJA."
-     }
-    },
-    {
-     "who": "local",
-     "darija": "La, ma ymkench. Akhir taman: mitayn u khemsin.",
-     "arabic": "لا، ما يمكنش. آخر تمن: ميتين وخمسين.",
-     "tr": {
-      "en": "No, impossible. Final price: 250.",
-      "es": "No, imposible. Último precio: 250.",
-      "fr": "Non, impossible. Dernier prix : 250.",
-      "pt": "Não, impossível. Último preço: 250.",
-      "de": "Nein, unmöglich. Letzter Preis: 250."
-     },
-     "pron": {
-      "en": "LA, ma YM-kensh. AA-kheer ta-MAN: mee-TAYN oo khem-SEEN.",
-      "es": "LA, ma IM-kench. A-jir ta-MAN: mi-TÁIN u jem-SÍN.",
-      "fr": "LA, ma YM-kènch. A-khir ta-MANE : mi-TAÏNE ou khèm-SINE.",
-      "pt": "LA, ma IM-kenx. A-khir ta-MAN: mi-TÁIN u khem-SÍN.",
-      "de": "LA, ma JM-kensch. AA-chir ta-MAN: mi-TAIN u chem-SIN."
-     }
-    },
-    {
-     "who": "tourist",
-     "darija": "Mitayn, w nshri jouj.",
-     "arabic": "ميتين، ونشري جوج.",
-     "tr": {
-      "en": "200, and I'll buy two.",
-      "es": "200, y compro dos.",
-      "fr": "200, et j'en prends deux.",
-      "pt": "200, e compro dois.",
-      "de": "200, und ich kaufe zwei."
-     },
-     "pron": {
-      "en": "mee-TAYN, oo n-SHREE JOOJ.",
-      "es": "mi-TÁIN, u n-CHRI YUY.",
-      "fr": "mi-TAÏNE, ou n-CHRI JOUJ.",
-      "pt": "mi-TÁIN, u n-XRÍ JÚJ.",
-      "de": "mi-TAIN, u n-SCHRI DSCHUUDSCH."
-     }
-    },
-    {
-     "who": "local",
-     "darija": "Safi, rb3mya u khemsin l-jouj.",
-     "arabic": "صافي، ربعمية وخمسين للجوج.",
-     "tr": {
-      "en": "OK, 450 for both.",
-      "es": "Vale, 450 los dos.",
-      "fr": "D'accord, 450 les deux.",
-      "pt": "Está bem, 450 os dois.",
-      "de": "Okay, 450 für beide."
-     },
-     "pron": {
-      "en": "SAA-fee, rob-a-MYA oo khem-SEEN l-JOOJ.",
-      "es": "SA-fi, rob-a-MIA u jem-SÍN l-YUY.",
-      "fr": "SA-fi, rob-a-MIA ou khèm-SINE l-JOUJ.",
-      "pt": "SA-fi, rob-a-MIA u khem-SÍN l-JÚJ.",
-      "de": "SAA-fi, rob-a-MJA u chem-SIN l-DSCHUUDSCH."
-     }
-    },
-    {
-     "who": "tourist",
-     "darija": "Wakha! … Wash l-Qasba qriba mn hna?",
-     "arabic": "واخا! … واش القصبة قريبة من هنا؟",
-     "tr": {
-      "en": "Deal! … Is the Kasbah close to here?",
-      "es": "¡Trato hecho! … ¿La Kasbah está cerca de aquí?",
-      "fr": "Marché conclu ! … La Kasbah est près d'ici ?",
-      "pt": "Combinado! … A Kasbah fica perto daqui?",
-      "de": "Abgemacht! … Ist die Kasbah hier in der Nähe?"
-     },
-     "pron": {
-      "en": "WAA-kha! … wash el-KAS-ba q-REE-ba men H-NA?",
-      "es": "UA-ja! … uach el-KAS-ba k-RI-ba men J-NA?",
-      "fr": "OUA-kha ! … ouach el-KAS-ba k-RI-ba mène H-NA ?",
-      "pt": "UA-kha! … uax el-KAS-ba k-RÍ-ba men H-NA?",
-      "de": "WAA-cha! … wasch el-KAS-ba k-RI-ba men H-NA?"
-     }
-    },
-    {
-     "who": "local",
-     "darija": "Ah, tla3 nishan, u dor 3la limen.",
-     "arabic": "آه، طلع نيشان، ودور على ليمن.",
-     "tr": {
-      "en": "Yes, go straight up, then turn right.",
-      "es": "Sí, suba todo recto y gire a la derecha.",
-      "fr": "Oui, montez tout droit, puis tournez à droite.",
-      "pt": "Sim, suba sempre em frente e vire à direita.",
-      "de": "Ja, geradeaus hoch, dann rechts abbiegen."
-     },
-     "pron": {
-      "en": "aah, t-LA nee-SHAAN, oo DOOR a-la lee-YEE-men.",
-      "es": "a, t-LA ni-CHAN, u DUR a-la li-YI-men.",
-      "fr": "a, t-LA ni-CHANE, ou DOUR a-la li-YI-mène.",
-      "pt": "a, t-LA ni-XÁN, u DÚR a-la li-YI-men.",
-      "de": "aa, t-LA ni-SCHAAN, u DUUR a-la li-JI-men."
-     }
-    }
-   ]
-  },
-  {
-   "id": "dlg_home",
-   "topic": "culture",
-   "darija_reviewed": true,
-   "title": {
-    "en": "Invited for Friday lunch",
-    "es": "Invitado a comer el viernes",
-    "fr": "Invité au déjeuner du vendredi",
-    "pt": "Convidado para o almoço de sexta",
-    "de": "Zum Freitagsessen eingeladen"
-   },
-   "lines": [
-    {
-     "who": "local",
-     "darija": "Tfeddel, dkhol! Merhba bik f darna.",
-     "arabic": "تفضل، دخل! مرحبا بيك فدارنا.",
-     "tr": {
-      "en": "Come in! Welcome to our home.",
-      "es": "¡Pase! Bienvenido a nuestra casa.",
-      "fr": "Entrez ! Bienvenue chez nous.",
-      "pt": "Entre! Bem-vindo à nossa casa.",
-      "de": "Kommen Sie herein! Willkommen bei uns."
-     },
-     "pron": {
-      "en": "t-FED-del, d-KHOL! mer-HBA beek f-DAR-na.",
-      "es": "t-FÉ-del, d-JOL! mer-HBA bik f-DÁR-na.",
-      "fr": "t-FÈ-del, d-KHOL ! mer-HBA bik f-DAR-na.",
-      "pt": "t-FÉ-del, d-KHÓL! mer-HBA bik f-DÁR-na.",
-      "de": "t-FED-del, d-CHOL! mer-HBA bik f-DAR-na."
-     }
-    },
-    {
-     "who": "tourist",
-     "darija": "Llah ykhellik. Dar zwina bezzaf!",
-     "arabic": "الله يخليك. دار زوينة بزاف!",
-     "tr": {
-      "en": "Thank you. What a beautiful house!",
-      "es": "Gracias. ¡Qué casa tan bonita!",
-      "fr": "Merci. Quelle belle maison !",
-      "pt": "Obrigado. Que casa tão bonita!",
-      "de": "Danke. Was für ein schönes Haus!"
-     },
-     "pron": {
-      "en": "L-LAAH y-KHEL-leek. DAAR z-WEE-na bez-ZAAF!",
-      "es": "L-LÁ i-JÉL-lik. DAR z-UÍ-na bez-ZAF!",
-      "fr": "L-LAH y-KHÈL-lik. DAR z-OUI-na bez-ZAF !",
-      "pt": "L-LÁ i-KHÉL-lik. DAR z-UÍ-na bez-ZAF!",
-      "de": "L-LAAH j-CHEL-lik. DAAR s-WI-na bes-SAAF!"
-     }
-    },
-    {
-     "who": "local",
-     "darija": "Gles, gles. L-yum l-jem3a, kayn l-kesksu.",
-     "arabic": "گلس، گلس. اليوم الجمعة، كاين الكسكسو.",
-     "tr": {
-      "en": "Sit, sit. It's Friday, there's couscous.",
-      "es": "Siéntese, siéntese. Hoy es viernes, hay cuscús.",
-      "fr": "Asseyez-vous. Aujourd'hui c'est vendredi, il y a du couscous.",
-      "pt": "Sente-se, sente-se. Hoje é sexta, há cuscuz.",
-      "de": "Setzen Sie sich. Heute ist Freitag, es gibt Couscous."
-     },
-     "pron": {
-      "en": "G-LES, G-LES. el-YOOM el-JEM-a, KAYN el-KES-koo.",
-      "es": "G-LES, G-LES. el-YUM el-YÉM-a, KÁIN el-KÉS-ku.",
-      "fr": "G-LÈS, G-LÈS. el-YOUM el-JÈM-a, KAÏNE el-KÈS-kou.",
-      "pt": "G-LÉS, G-LÉS. el-YÚM el-JÉM-a, KÁIN el-KÉS-ku.",
-      "de": "G-LES, G-LES. el-JUUM el-DSCHEM-a, KAIN el-KES-ku."
-     },
-     "note": {
-      "en": "Couscous on Friday is a tradition in many Moroccan homes.",
-      "es": "El cuscús del viernes es tradición en muchas casas marroquíes.",
-      "fr": "Le couscous du vendredi est une tradition dans beaucoup de foyers marocains.",
-      "pt": "O cuscuz de sexta é tradição em muitas casas marroquinas.",
-      "de": "Couscous am Freitag ist in vielen marokkanischen Familien Tradition."
-     }
-    },
-    {
-     "who": "tourist",
-     "darija": "Bismillah. … Bnin bezzaf!",
-     "arabic": "بسم الله. … بنين بزاف!",
-     "tr": {
-      "en": "Bismillah. … It's delicious!",
-      "es": "Bismillah. … ¡Está buenísimo!",
-      "fr": "Bismillah. … C'est délicieux !",
-      "pt": "Bismillah. … Está delicioso!",
-      "de": "Bismillah. … Sehr lecker!"
-     },
-     "pron": {
-      "en": "bis-MIL-lah. … b-NEEN bez-ZAAF!",
-      "es": "bis-MÍL-la. … b-NIN bez-ZAF!",
-      "fr": "bis-MIL-lah. … b-NINE bez-ZAF !",
-      "pt": "bis-MÍL-la. … b-NÍN bez-ZAF!",
-      "de": "bis-MIL-lah. … b-NIN bes-SAAF!"
-     },
-     "note": {
-      "en": "People say “Bismillah” (in the name of God) before eating. Guests are not expected to, but it is always appreciated.",
-      "es": "Se dice “Bismillah” (en el nombre de Dios) antes de comer. No se espera del invitado, pero se agradece.",
-      "fr": "On dit « Bismillah » (au nom de Dieu) avant de manger. Ce n'est pas obligatoire pour un invité, mais c'est apprécié.",
-      "pt": "Diz-se “Bismillah” (em nome de Deus) antes de comer. Não se espera do convidado, mas é apreciado.",
-      "de": "Vor dem Essen sagt man „Bismillah“ (im Namen Gottes). Von Gästen wird es nicht erwartet, aber gern gesehen."
-     }
-    },
-    {
-     "who": "local",
-     "darija": "Bssaha! Zid kul, ma t7shemsh.",
-     "arabic": "بالصحة! زيد كول، ما تحشمش.",
-     "tr": {
-      "en": "Enjoy! Eat more, don't be shy.",
-      "es": "¡Que aproveche! Coma más, no se corte.",
-      "fr": "Bon appétit ! Reprenez-en, ne soyez pas timide.",
-      "pt": "Bom proveito! Coma mais, não tenha vergonha.",
-      "de": "Guten Appetit! Nehmen Sie noch, keine Scheu."
-     },
-     "pron": {
-      "en": "b-SAH-ha! ZEED KOOL, ma t-HSHEMSH.",
-      "es": "b-SÁJ-ja! ZID KUL, ma t-JCHEMCH.",
-      "fr": "b-SAH-ha ! ZID KOUL, ma t-HCHÈMCH.",
-      "pt": "b-SÁH-ha! ZÍD KÚL, ma t-HXÉMX.",
-      "de": "b-SAH-ha! SID KUL, ma t-HSCHEMSCH."
-     },
-     "note": {
-      "en": "Hosts often insist that you eat more. Saying “Shbe3t, l-hamdu lillah” is a polite way to stop.",
-      "es": "El anfitrión suele insistir. Decir “Shbe3t, l-hamdu lillah” es una forma educada de parar.",
-      "fr": "L'hôte insiste souvent. Dire « Shbe3t, l-hamdu lillah » est une façon polie de s'arrêter.",
-      "pt": "O anfitrião costuma insistir. Dizer “Shbe3t, l-hamdu lillah” é uma forma educada de parar.",
-      "de": "Gastgeber bestehen oft darauf, dass man mehr isst. „Shbe3t, l-hamdu lillah“ ist eine höfliche Art aufzuhören."
-     }
-    },
-    {
-     "who": "tourist",
-     "darija": "Shbe3t, l-hamdu lillah.",
-     "arabic": "شبعت، الحمد لله.",
-     "tr": {
-      "en": "I'm full, thank God.",
-      "es": "Estoy lleno, gracias a Dios.",
-      "fr": "J'ai bien mangé, Dieu merci.",
-      "pt": "Estou cheio, graças a Deus.",
-      "de": "Ich bin satt, Gott sei Dank."
-     },
-     "pron": {
-      "en": "SHBE-at, el-HAM-doo lil-LAAH.",
-      "es": "CHBÉ-at, el-JAM-du lil-LÁ.",
-      "fr": "CHBÈ-at, el-HAM-dou lil-LAH.",
-      "pt": "XBÉ-at, el-HAM-du lil-LÁ.",
-      "de": "SCHBE-at, el-HAM-du lil-LAAH."
-     }
-    },
-    {
-     "who": "local",
-     "darija": "Ila jiti f Rmdan, ftar m3ana!",
-     "arabic": "إلا جيتي فرمضان، فطر معانا!",
-     "tr": {
-      "en": "If you come in Ramadan, break the fast with us!",
-      "es": "¡Si viene en Ramadán, rompa el ayuno con nosotros!",
-      "fr": "Si vous venez pendant le Ramadan, venez rompre le jeûne avec nous !",
-      "pt": "Se vier no Ramadão, quebre o jejum connosco!",
-      "de": "Wenn Sie im Ramadan kommen, brechen Sie das Fasten mit uns!"
-     },
-     "pron": {
-      "en": "EE-la JEE-tee f-rem-DAAN, f-TAR m-AA-na!",
-      "es": "Í-la YÍ-ti f-rem-DÁN, f-TAR m-Á-na!",
-      "fr": "I-la JI-ti f-rèm-DANE, f-TAR m-A-na !",
-      "pt": "Í-la JÍ-ti f-rem-DÁN, f-TÁR m-Á-na!",
-      "de": "I-la DSCHI-ti f-rem-DAAN, f-TAR m-AA-na!"
-     }
-    },
-    {
-     "who": "tourist",
-     "darija": "In sha Allah! Shukran 3la kolshi.",
-     "arabic": "إن شاء الله! شكرا على كلشي.",
-     "tr": {
-      "en": "God willing! Thank you for everything.",
-      "es": "¡Si Dios quiere! Gracias por todo.",
-      "fr": "Inch'Allah ! Merci pour tout.",
-      "pt": "Se Deus quiser! Obrigado por tudo.",
-      "de": "So Gott will! Danke für alles."
-     },
-     "pron": {
-      "en": "in-sha-AL-lah! SHOOK-ran a-la KOL-shee.",
-      "es": "in-cha-AL-la! CHUK-ran a-la KÓL-chi.",
-      "fr": "inn-cha-AL-lah ! CHOUK-rane a-la KOL-chi.",
-      "pt": "in-xa-AL-la! XÚK-ran a-la KÓL-xi.",
-      "de": "in-scha-AL-lah! SCHUK-ran a-la KOL-schi."
-     }
-    }
-   ]
-  }
- ]
+  ]
 }
