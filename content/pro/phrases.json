@@ -951,6 +951,545 @@
    "reviewed": true,
    "source": "youssef",
    "pro": true
+  },
+  {
+   "id": "pro_shop_close",
+   "topic": "shopping",
+   "darija": "Fuqash katsdo?",
+   "arabic": "فوقاش كتسدو؟",
+   "arabic_reviewed": true,
+   "tr": {
+    "en": "What time do you close?",
+    "es": "¿A qué hora cierran?",
+    "fr": "Vous fermez à quelle heure ?",
+    "pt": "A que horas fecham?",
+    "de": "Wann schließen Sie?"
+   },
+   "pron": {
+    "en": "foo-QAASH kat-SED-doo?",
+    "es": "fu-KACH kat-SÉD-du?",
+    "fr": "fou-KACHE kat-SÈD-dou ?",
+    "pt": "fu-KAX kat-SÉD-du?",
+    "de": "fu-KAASCH kat-SED-du?"
+   },
+   "reviewed": true,
+   "source": "youssef",
+   "pro": true
+  },
+  {
+   "id": "pro_shop_bigger",
+   "topic": "shopping",
+   "darija": "Wash 3endek shi qiyas kbir?",
+   "arabic": "واش عندك شي قياس كبير؟",
+   "arabic_reviewed": true,
+   "tr": {
+    "en": "Do you have a bigger size?",
+    "es": "¿Tiene una talla más grande?",
+    "fr": "Vous avez une taille plus grande ?",
+    "pt": "Tem um tamanho maior?",
+    "de": "Haben Sie eine größere Größe?"
+   },
+   "pron": {
+    "en": "wash AN-dek shee qee-YAAS k-BEER?",
+    "es": "uach ÁN-dek chi ki-YÁS k-BIR?",
+    "fr": "ouach ANE-dèk chi ki-YASS k-BIR ?",
+    "pt": "uax ÁN-dek xi ki-IÁS k-BÍR?",
+    "de": "wasch AN-dek schi ki-JAAS k-BIR?"
+   },
+   "reviewed": true,
+   "source": "youssef",
+   "pro": true
+  },
+  {
+   "id": "pro_shop_color",
+   "topic": "shopping",
+   "darija": "Wash kayn shi lon akhor?",
+   "arabic": "واش كاين شي لون آخر؟",
+   "arabic_reviewed": true,
+   "tr": {
+    "en": "Is there another color?",
+    "es": "¿Hay otro color?",
+    "fr": "Il y a une autre couleur ?",
+    "pt": "Há outra cor?",
+    "de": "Gibt es eine andere Farbe?"
+   },
+   "pron": {
+    "en": "wash KAYN shee LOON AA-khor?",
+    "es": "uach KÁIN chi LUN A-jor?",
+    "fr": "ouach KAÏNE chi LOUNE A-khor ?",
+    "pt": "uax KÁIN xi LÚN Á-khor?",
+    "de": "wasch KAIN schi LUN AA-chor?"
+   },
+   "reviewed": true,
+   "source": "youssef",
+   "pro": true
+  },
+  {
+   "id": "pro_shop_tryon",
+   "topic": "shopping",
+   "darija": "Bghit nqiyes hadi.",
+   "arabic": "بغيت نقيس هادي.",
+   "arabic_reviewed": true,
+   "tr": {
+    "en": "I'd like to try this on.",
+    "es": "Quiero probarme esto.",
+    "fr": "Je voudrais essayer ça.",
+    "pt": "Queria experimentar isto.",
+    "de": "Ich möchte das anprobieren."
+   },
+   "pron": {
+    "en": "b-GHEET n-QEE-yes HAA-dee.",
+    "es": "b-RIT n-KÍ-ies JA-di.",
+    "fr": "b-RHIT n-KI-yès HA-di.",
+    "pt": "b-RRÍT n-KÍ-ies HA-di.",
+    "de": "b-RHIT n-KI-jes HAA-di."
+   },
+   "reviewed": true,
+   "source": "youssef",
+   "pro": true
+  },
+  {
+   "id": "pro_shop_local",
+   "topic": "shopping",
+   "darija": "Wash had s-sel3a beldiya?",
+   "arabic": "واش هاد السلعة بلدية؟",
+   "arabic_reviewed": true,
+   "tr": {
+    "en": "Is this made locally?",
+    "es": "¿Esto es de aquí, artesanal?",
+    "fr": "C'est fait ici, artisanal ?",
+    "pt": "Isto é feito aqui, artesanal?",
+    "de": "Ist das hier gemacht, handgemacht?"
+   },
+   "pron": {
+    "en": "wash HAAD es-SEL-a bel-DEE-ya?",
+    "es": "uach JAD es-SÉL-a bel-DÍ-ia?",
+    "fr": "ouach HAD es-SÈL-a bèl-DI-ya ?",
+    "pt": "uax HAD es-SÉL-a bel-DÍ-ia?",
+    "de": "wasch HAAD es-SEL-a bel-DI-ja?"
+   },
+   "reviewed": true,
+   "source": "youssef",
+   "pro": true
+  },
+  {
+   "id": "pro_shop_comeback",
+   "topic": "shopping",
+   "darija": "Ghir shwiya, ghadi nrje3.",
+   "arabic": "غير شوية، غادي نرجع.",
+   "arabic_reviewed": true,
+   "tr": {
+    "en": "I'll be back in a bit.",
+    "es": "Vuelvo en un rato.",
+    "fr": "Je reviens tout à l'heure.",
+    "pt": "Volto daqui a pouco.",
+    "de": "Ich komme gleich wieder."
+   },
+   "pron": {
+    "en": "gheer SHWEE-ya, GHAA-dee n-RJE.",
+    "es": "rir CHUÍ-ia, RA-di n-RYÉ.",
+    "fr": "rhir CHOUI-ya, RHA-di n-RJÈ.",
+    "pt": "rrír XUÍ-ia, RRA-di n-RJÉ.",
+    "de": "rhir SCHWI-ja, RHAA-di n-RDSCHE."
+   },
+   "reviewed": true,
+   "source": "youssef",
+   "pro": true
+  },
+  {
+   "id": "pro_shop_nomoney",
+   "topic": "prices",
+   "darija": "Ma 3endish bezzaf d l-flus.",
+   "arabic": "ما عنديش بزاف د الفلوس.",
+   "arabic_reviewed": true,
+   "tr": {
+    "en": "I don't have much money.",
+    "es": "No tengo mucho dinero.",
+    "fr": "Je n'ai pas beaucoup d'argent.",
+    "pt": "Não tenho muito dinheiro.",
+    "de": "Ich habe nicht viel Geld."
+   },
+   "pron": {
+    "en": "ma AN-deesh bez-ZAAF d-el-FLOOS.",
+    "es": "ma ÁN-dich bez-ZAF d-el-FLUS.",
+    "fr": "ma ANE-dich bez-ZAF d-el-FLOUSS.",
+    "pt": "ma ÁN-dix bez-ZAF d-el-FLÚS.",
+    "de": "ma AN-disch bes-SAAF d-el-FLUS."
+   },
+   "reviewed": true,
+   "source": "youssef",
+   "pro": true
+  },
+  {
+   "id": "pro_shop_wrap",
+   "topic": "shopping",
+   "darija": "Jme3ha liya, afak.",
+   "arabic": "جمعها ليا، عافاك.",
+   "arabic_reviewed": true,
+   "tr": {
+    "en": "Wrap it up for me, please.",
+    "es": "Envuélvamelo, por favor.",
+    "fr": "Emballez-le-moi, s'il vous plaît.",
+    "pt": "Embrulhe-mo, por favor.",
+    "de": "Packen Sie es mir bitte ein."
+   },
+   "pron": {
+    "en": "j-MA-ha LEE-ya, AA-fak.",
+    "es": "y-MÁ-ja LÍ-ia, AA-fak.",
+    "fr": "j-MA-ha LI-ya, AA-fak.",
+    "pt": "j-MÁ-ha LÍ-ia, AA-fak.",
+    "de": "dsch-MA-ha LI-ja, AA-fak."
+   },
+   "reviewed": true,
+   "source": "youssef",
+   "pro": true
+  },
+  {
+   "id": "pro_shop_receipt",
+   "topic": "shopping",
+   "darija": "Bghit l-wasl.",
+   "arabic": "بغيت الوصل.",
+   "arabic_reviewed": true,
+   "tr": {
+    "en": "I'd like a receipt.",
+    "es": "Quiero el recibo.",
+    "fr": "Je voudrais un reçu.",
+    "pt": "Queria o recibo.",
+    "de": "Ich hätte gern eine Quittung."
+   },
+   "pron": {
+    "en": "b-GHEET el-WASL.",
+    "es": "b-RIT el-UASL.",
+    "fr": "b-RHIT el-OUASL.",
+    "pt": "b-RRÍT el-UÁSL.",
+    "de": "b-RHIT el-WASL."
+   },
+   "reviewed": true,
+   "source": "youssef",
+   "pro": true
+  },
+  {
+   "id": "pro_atm",
+   "topic": "prices",
+   "darija": "Fin kayn l-guichet?",
+   "arabic": "فين كاين الگيشي؟",
+   "arabic_reviewed": true,
+   "tr": {
+    "en": "Where is an ATM?",
+    "es": "¿Dónde hay un cajero?",
+    "fr": "Où est le distributeur ?",
+    "pt": "Onde há uma caixa multibanco?",
+    "de": "Wo ist ein Geldautomat?"
+   },
+   "pron": {
+    "en": "FEEN KAYN el-gee-SHAY?",
+    "es": "FIN KÁIN el-gui-CHÉ?",
+    "fr": "FINE KAÏNE el-gui-CHÉ ?",
+    "pt": "FÍN KÁIN el-gui-XÉ?",
+    "de": "FIN KAIN el-gi-SCHEE?"
+   },
+   "reviewed": true,
+   "source": "youssef",
+   "pro": true,
+   "note": {
+    "en": "Moroccans call an ATM “guichet”.",
+    "es": "En Marruecos al cajero se le llama “guichet”.",
+    "fr": "Au Maroc, on dit « guichet » pour le distributeur.",
+    "pt": "Em Marrocos, a caixa multibanco chama-se “guichet”.",
+    "de": "In Marokko sagt man „Guichet“ zum Geldautomaten."
+   }
+  },
+  {
+   "id": "pro_exchange",
+   "topic": "prices",
+   "darija": "Fin nqder nserref l-flus?",
+   "arabic": "فين نقدر نصرف الفلوس؟",
+   "arabic_reviewed": true,
+   "tr": {
+    "en": "Where can I change money?",
+    "es": "¿Dónde puedo cambiar dinero?",
+    "fr": "Où est-ce que je peux changer de l'argent ?",
+    "pt": "Onde posso trocar dinheiro?",
+    "de": "Wo kann ich Geld wechseln?"
+   },
+   "pron": {
+    "en": "FEEN n-QDER n-SER-ref el-FLOOS?",
+    "es": "FIN n-KDER n-SÉR-ref el-FLUS?",
+    "fr": "FINE n-KDÈR n-SÈR-rèf el-FLOUSS ?",
+    "pt": "FÍN n-KDÉR n-SÉR-ref el-FLÚS?",
+    "de": "FIN n-KDER n-SER-ref el-FLUS?"
+   },
+   "reviewed": true,
+   "source": "youssef",
+   "pro": true
+  },
+  {
+   "id": "pro_shop_near",
+   "topic": "shopping",
+   "darija": "Wash kayn shi hanut qrib?",
+   "arabic": "واش كاين شي حانوت قريب؟",
+   "arabic_reviewed": true,
+   "tr": {
+    "en": "Is there a shop nearby?",
+    "es": "¿Hay alguna tienda cerca?",
+    "fr": "Il y a une épicerie près d'ici ?",
+    "pt": "Há alguma loja perto?",
+    "de": "Gibt es hier einen Laden in der Nähe?"
+   },
+   "pron": {
+    "en": "wash KAYN shee haa-NOOT q-REEB?",
+    "es": "uach KÁIN chi ja-NUT k-RIB?",
+    "fr": "ouach KAÏNE chi ha-NOUT k-RIB ?",
+    "pt": "uax KÁIN xi ha-NÚT k-RÍB?",
+    "de": "wasch KAIN schi ha-NUT k-RIB?"
+   },
+   "reviewed": true,
+   "source": "youssef",
+   "pro": true
+  },
+  {
+   "id": "pro_map",
+   "topic": "directions",
+   "darija": "Wash t9der tbeyyen liya f l-kharita?",
+   "arabic": "واش تقدر تبين ليا فالخريطة؟",
+   "arabic_reviewed": true,
+   "tr": {
+    "en": "Can you show me on the map?",
+    "es": "¿Me lo puede enseñar en el mapa?",
+    "fr": "Vous pouvez me montrer sur la carte ?",
+    "pt": "Pode mostrar-me no mapa?",
+    "de": "Können Sie es mir auf der Karte zeigen?"
+   },
+   "pron": {
+    "en": "wash t-QDER t-BEY-yen LEE-ya fel-kha-REE-ta?",
+    "es": "uach t-KDER t-BÉI-ien LÍ-ia fel-ja-RÍ-ta?",
+    "fr": "ouach t-KDÈR t-BÈY-yène LI-ya fel-kha-RI-ta ?",
+    "pt": "uax t-KDÉR t-BÉI-ien LÍ-ia fel-kha-RÍ-ta?",
+    "de": "wasch t-KDER t-BEJ-jen LI-ja fel-cha-RI-ta?"
+   },
+   "reviewed": true,
+   "source": "youssef",
+   "pro": true
+  },
+  {
+   "id": "pro_photo_here",
+   "topic": "culture",
+   "darija": "Wash ymken nsewwer hna?",
+   "arabic": "واش يمكن نصور هنا؟",
+   "arabic_reviewed": true,
+   "tr": {
+    "en": "Can I take photos here?",
+    "es": "¿Se pueden hacer fotos aquí?",
+    "fr": "Je peux prendre des photos ici ?",
+    "pt": "Posso tirar fotografias aqui?",
+    "de": "Darf ich hier fotografieren?"
+   },
+   "pron": {
+    "en": "wash YM-ken n-SEW-wer H-NA?",
+    "es": "uach ÍM-ken n-SÉU-uer J-NA?",
+    "fr": "ouach YM-kène n-SÈOU-ouèr H-NA ?",
+    "pt": "uax ÍM-ken n-SÉU-uer H-NA?",
+    "de": "wasch JM-ken n-SEW-wer H-NA?"
+   },
+   "reviewed": true,
+   "source": "youssef",
+   "pro": true,
+   "note": {
+    "en": "Always ask before taking photos of people.",
+    "es": "Pida siempre permiso antes de fotografiar a alguien.",
+    "fr": "Demandez toujours avant de photographier quelqu'un.",
+    "pt": "Peça sempre autorização antes de fotografar alguém.",
+    "de": "Fragen Sie immer, bevor Sie Menschen fotografieren."
+   }
+  },
+  {
+   "id": "pro_photo_you",
+   "topic": "culture",
+   "darija": "Wash ymken nsewwrek?",
+   "arabic": "واش يمكن نصورك؟",
+   "arabic_reviewed": true,
+   "tr": {
+    "en": "May I take your photo?",
+    "es": "¿Puedo hacerle una foto?",
+    "fr": "Je peux vous prendre en photo ?",
+    "pt": "Posso tirar-lhe uma fotografia?",
+    "de": "Darf ich Sie fotografieren?"
+   },
+   "pron": {
+    "en": "wash YM-ken n-SEW-w-rek?",
+    "es": "uach ÍM-ken n-SÉU-u-rek?",
+    "fr": "ouach YM-kène n-SÈOU-ou-rèk ?",
+    "pt": "uax ÍM-ken n-SÉU-u-rek?",
+    "de": "wasch JM-ken n-SEW-w-rek?"
+   },
+   "reviewed": true,
+   "source": "youssef",
+   "pro": true,
+   "note": {
+    "en": "Always ask before taking photos of people.",
+    "es": "Pida siempre permiso antes de fotografiar a alguien.",
+    "fr": "Demandez toujours avant de photographier quelqu'un.",
+    "pt": "Peça sempre autorização antes de fotografar alguém.",
+    "de": "Fragen Sie immer, bevor Sie Menschen fotografieren."
+   }
+  },
+  {
+   "id": "pro_strolling",
+   "topic": "culture",
+   "darija": "Ana ghir kantsara.",
+   "arabic": "أنا غير كنتسارا.",
+   "arabic_reviewed": true,
+   "tr": {
+    "en": "I'm just walking around.",
+    "es": "Solo estoy paseando.",
+    "fr": "Je me promène, c'est tout.",
+    "pt": "Estou só a passear.",
+    "de": "Ich gehe nur spazieren."
+   },
+   "pron": {
+    "en": "A-na gheer kan-t-SAA-ra.",
+    "es": "A-na rir kan-t-SÁ-ra.",
+    "fr": "A-na rhir kane-t-SA-ra.",
+    "pt": "A-na rrír kan-t-SÁ-ra.",
+    "de": "A-na rhir kan-t-SAA-ra."
+   },
+   "reviewed": true,
+   "source": "youssef",
+   "pro": true
+  },
+  {
+   "id": "pro_have_guide",
+   "topic": "culture",
+   "darija": "La, shukran, 3endi guide.",
+   "arabic": "لا، شكرا، عندي ݣيد.",
+   "arabic_reviewed": true,
+   "tr": {
+    "en": "No thanks, I have a guide.",
+    "es": "No, gracias, ya tengo guía.",
+    "fr": "Non merci, j'ai un guide.",
+    "pt": "Não, obrigado, já tenho guia.",
+    "de": "Nein danke, ich habe einen Führer."
+   },
+   "pron": {
+    "en": "LA, SHOOK-ran, AN-dee GEED.",
+    "es": "LA, CHÚK-ran, ÁN-di GUID.",
+    "fr": "LA, CHOUK-rane, ANE-di GUIDE.",
+    "pt": "LA, XÚK-ran, ÁN-di GUID.",
+    "de": "LA, SCHUK-ran, AN-di GIID."
+   },
+   "reviewed": true,
+   "source": "youssef",
+   "pro": true,
+   "note": {
+    "en": "Say it calmly and keep walking. Official guides carry a badge.",
+    "es": "Dígalo con calma y siga caminando. Los guías oficiales llevan una acreditación.",
+    "fr": "Dites-le calmement et continuez à marcher. Les guides officiels ont un badge.",
+    "pt": "Diga com calma e continue a andar. Os guias oficiais têm um crachá.",
+    "de": "Sagen Sie es ruhig und gehen Sie weiter. Offizielle Führer tragen einen Ausweis."
+   }
+  },
+  {
+   "id": "pro_leave_me",
+   "topic": "culture",
+   "darija": "Khellini, afak.",
+   "arabic": "خليني، عافاك.",
+   "arabic_reviewed": true,
+   "tr": {
+    "en": "Leave me alone, please.",
+    "es": "Déjeme, por favor.",
+    "fr": "Laissez-moi, s'il vous plaît.",
+    "pt": "Deixe-me, por favor.",
+    "de": "Lassen Sie mich bitte in Ruhe."
+   },
+   "pron": {
+    "en": "KHEL-lee-nee, AA-fak.",
+    "es": "JÉL-li-ni, AA-fak.",
+    "fr": "KHÈL-li-ni, AA-fak.",
+    "pt": "KHÉL-li-ni, AA-fak.",
+    "de": "CHEL-li-ni, AA-fak."
+   },
+   "reviewed": true,
+   "source": "youssef",
+   "pro": true
+  },
+  {
+   "id": "pro_beach",
+   "topic": "directions",
+   "darija": "Fin kayna l-plaj?",
+   "arabic": "فين كاينة البلاج؟",
+   "arabic_reviewed": true,
+   "tr": {
+    "en": "Where is the beach?",
+    "es": "¿Dónde está la playa?",
+    "fr": "Où est la plage ?",
+    "pt": "Onde é a praia?",
+    "de": "Wo ist der Strand?"
+   },
+   "pron": {
+    "en": "FEEN KAY-na el-PLAAJ?",
+    "es": "FIN KÁI-na el-PLACH?",
+    "fr": "FINE KAÏ-na el-PLAJ ?",
+    "pt": "FÍN KÁI-na el-PLÁJ?",
+    "de": "FIN KAI-na el-PLAASCH?"
+   },
+   "reviewed": true,
+   "source": "youssef",
+   "pro": true
+  },
+  {
+   "id": "pro_safe_night",
+   "topic": "emergency",
+   "darija": "Wash hna amn f l-lil?",
+   "arabic": "واش هنا أمان فالليل؟",
+   "arabic_reviewed": true,
+   "tr": {
+    "en": "Is it safe here at night?",
+    "es": "¿Es seguro aquí de noche?",
+    "fr": "C'est sûr ici la nuit ?",
+    "pt": "É seguro aqui à noite?",
+    "de": "Ist es hier nachts sicher?"
+   },
+   "pron": {
+    "en": "wash H-NA a-MAAN fel-LEEL?",
+    "es": "uach J-NA a-MÁN fel-LIL?",
+    "fr": "ouach H-NA a-MANE fel-LIL ?",
+    "pt": "uax H-NA a-MÁN fel-LÍL?",
+    "de": "wasch H-NA a-MAAN fel-LIL?"
+   },
+   "reviewed": true,
+   "source": "youssef",
+   "pro": true
+  },
+  {
+   "id": "pro_photo_with",
+   "topic": "culture",
+   "darija": "Bghit nakhod tswira m3ak.",
+   "arabic": "بغيت ناخد تصويرة معاك.",
+   "arabic_reviewed": true,
+   "tr": {
+    "en": "I'd like a photo with you.",
+    "es": "Quiero una foto con usted.",
+    "fr": "J'aimerais une photo avec vous.",
+    "pt": "Queria uma fotografia consigo.",
+    "de": "Ich hätte gern ein Foto mit Ihnen."
+   },
+   "pron": {
+    "en": "b-GHEET NAA-khod t-SWEE-ra m-AAK.",
+    "es": "b-RIT NA-jod t-SUÍ-ra m-ÁK.",
+    "fr": "b-RHIT NA-khod t-SOUI-ra m-AK.",
+    "pt": "b-RRÍT NA-khod t-SUÍ-ra m-ÁK.",
+    "de": "b-RHIT NAA-chod t-SWI-ra m-AAK."
+   },
+   "reviewed": true,
+   "source": "youssef",
+   "pro": true,
+   "note": {
+    "en": "Always ask before taking photos of people.",
+    "es": "Pida siempre permiso antes de fotografiar a alguien.",
+    "fr": "Demandez toujours avant de photographier quelqu'un.",
+    "pt": "Peça sempre autorização antes de fotografar alguém.",
+    "de": "Fragen Sie immer, bevor Sie Menschen fotografieren."
+   }
   }
  ]
 }
