@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "note": "Pocket Darija Pro (plan B: topics unlocked with an opt-in rewarded ad). Darija + Arabic reviewed by Youssef (Tangier). Translations and 'say it like' drafted by Claude, audio not generated yet.",
+  "dialogues": [
+    {
+      "id": "dlg_taxi",
+      "topic": "taxi",
+      "darija_reviewed": true,
+      "title": {"en": "In the taxi", "es": "En el taxi", "fr": "Dans le taxi", "pt": "No táxi", "de": "Im Taxi"},
+      "lines": [
+        {"who": "tourist", "darija": "Salam! Wash nta khawi?", "arabic": "سلام! واش نتا خاوي؟",
+         "tr": {"en": "Hi! Are you free?", "es": "¡Hola! ¿Está libre?", "fr": "Bonjour ! Vous êtes libre ?", "pt": "Olá! Está livre?", "de": "Hallo! Sind Sie frei?"},
+         "pron": {"en": "sa-LAAM! wash N-ta KHAA-wee?", "es": "sa-LAM! uach N-ta JA-ui?", "fr": "sa-LAM ! ouach N-ta KHA-oui ?", "pt": "sa-LAM! uax N-ta KHA-ui?", "de": "sa-LAAM! wasch N-ta CHAA-wi?"}},
+        {"who": "local", "darija": "Ah, tfeddel. Fin ghadi?", "arabic": "آه، تفضل. فين غادي؟",
+         "tr": {"en": "Yes, get in. Where are you going?", "es": "Sí, suba. ¿Adónde va?", "fr": "Oui, montez. Vous allez où ?", "pt": "Sim, entre. Para onde vai?", "de": "Ja, steigen Sie ein. Wohin fahren Sie?"},
+         "pron": {"en": "aah, t-FED-del. FEEN GHAA-dee?", "es": "a, t-FÉ-del. FIN RA-di?", "fr": "a, t-FÈ-del. FINE RHA-di ?", "pt": "a, t-FÉ-del. FÍN RA-di?", "de": "aa, t-FED-del. FIN RHAA-di?"}},
+        {"who": "tourist", "darija": "L-Qasba, afak. Khdem l-conteur.", "arabic": "القصبة، عافاك. خدم الكونتور.",
+         "tr": {"en": "To the Kasbah, please. Turn on the meter.", "es": "A la Kasbah, por favor. Ponga el taxímetro.", "fr": "À la Kasbah, s'il vous plaît. Mettez le compteur.", "pt": "Para a Kasbah, por favor. Ligue o taxímetro.", "de": "Zur Kasbah, bitte. Schalten Sie das Taxameter ein."},
+         "pron": {"en": "el-KAS-ba, AA-fak. KHDEM el-kon-TEUR.", "es": "el-KAS-ba, AA-fak. JDEM el-kon-TER.", "fr": "el-KAS-ba, AA-fak. KHDÈM el-kon-TEUR.", "pt": "el-KAS-ba, AA-fak. KHDÉM el-kon-TÊR.", "de": "el-KAS-ba, AA-fak. CHDEM el-kon-TÖR."}},
+        {"who": "local", "darija": "Wakha. Mnin nta?", "arabic": "واخا. منين نتا؟",
+         "tr": {"en": "OK. Where are you from?", "es": "Vale. ¿De dónde es?", "fr": "D'accord. Vous venez d'où ?", "pt": "Está bem. De onde é?", "de": "Okay. Woher kommen Sie?"},
+         "pron": {"en": "WAA-kha. m-NEEN N-ta?", "es": "UA-ja. m-NIN N-ta?", "fr": "OUA-kha. m-NINE N-ta ?", "pt": "UA-kha. m-NÍN N-ta?", "de": "WAA-cha. m-NIN N-ta?"}},
+        {"who": "tourist", "darija": "Mn Spanya. Hadi awwel merra f Tanja.", "arabic": "من سبانيا. هادي أول مرة فطنجة.",
+         "tr": {"en": "From Spain. It's my first time in Tangier.", "es": "De España. Es mi primera vez en Tánger.", "fr": "D'Espagne. C'est ma première fois à Tanger.", "pt": "De Espanha. É a minha primeira vez em Tânger.", "de": "Aus Spanien. Ich bin zum ersten Mal in Tanger."},
+         "pron": {"en": "men SPAN-ya. HAA-dee AW-wel MER-ra f-TAN-ja.", "es": "men SPÁN-ia. JA-di AU-uel MÉR-ra f-TÁN-ya.", "fr": "men SPA-nia. HA-di AO-ouel MÈR-ra f-TANE-ja.", "pt": "men SPÁN-ia. HA-di ÁU-uel MÉR-ra f-TÁN-ja.", "de": "men SPAN-ja. HAA-di AU-wel MER-ra f-TAN-dscha."}},
+        {"who": "local", "darija": "Merhba bik! … Ha hna l-Qasba.", "arabic": "مرحبا بيك! … ها هنا القصبة.",
+         "tr": {"en": "Welcome! … Here's the Kasbah.", "es": "¡Bienvenido! … Aquí está la Kasbah.", "fr": "Bienvenue ! … Voilà la Kasbah.", "pt": "Bem-vindo! … Aqui está a Kasbah.", "de": "Willkommen! … Hier ist die Kasbah."},
+         "pron": {"en": "mer-HBA beek! … HAA H-NA el-KAS-ba.", "es": "mer-HBA bik! … JA J-NA el-KAS-ba.", "fr": "mer-HBA bik ! … HA H-NA el-KAS-ba.", "pt": "mer-HBA bik! … HA H-NA el-KAS-ba.", "de": "mer-HBA bik! … HAA H-NA el-KAS-ba."}},
+        {"who": "tourist", "darija": "Bshhal, afak?", "arabic": "بشحال، عافاك؟",
+         "tr": {"en": "How much, please?", "es": "¿Cuánto es, por favor?", "fr": "C'est combien, s'il vous plaît ?", "pt": "Quanto é, por favor?", "de": "Wie viel, bitte?"},
+         "pron": {"en": "b-sh-HAAL, AA-fak?", "es": "b-ch-HAL, AA-fak?", "fr": "b-ch-HAL, AA-fak ?", "pt": "b-x-HAL, AA-fak?", "de": "b-sch-HAL, AA-fak?"}},
+        {"who": "local", "darija": "Tnash derham.", "arabic": "تناش درهم.",
+         "tr": {"en": "Twelve dirhams.", "es": "Doce dírhams.", "fr": "Douze dirhams.", "pt": "Doze dirhams.", "de": "Zwölf Dirham."},
+         "pron": {"en": "T-NAASH DER-ham.", "es": "T-NACH DÉR-jam.", "fr": "T-NACHE DÈR-ham.", "pt": "T-NAX DÉR-ham.", "de": "T-NASCH DER-ham."},
+         "note": {"en": "Example price only. Always ask for the meter.", "es": "Precio solo de ejemplo. Pida siempre el taxímetro.", "fr": "Prix donné à titre d'exemple. Demandez toujours le compteur.", "pt": "Preço apenas de exemplo. Peça sempre o taxímetro.", "de": "Nur ein Beispielpreis. Bitten Sie immer um das Taxameter."}}
+      ]
+    }
+  ]
+}
