@@ -422,8 +422,8 @@
         },
         {
           "who": "local",
-          "darija": "Bghiti shi haja takulha?",
-          "arabic": "بغيتي شي حاجة تاكلها؟",
+          "darija": "Bghiti shi haja takliha?",
+          "arabic": "بغيتي شي حاجة تاكليها؟",
           "tr": {
             "en": "Would you like something to eat?",
             "es": "¿Quiere algo de comer?",
@@ -432,11 +432,11 @@
             "de": "Möchten Sie etwas essen?"
           },
           "pron": {
-            "en": "b-GHEE-tee shee HAA-ja TAA-kul-ha?",
-            "es": "b-RI-ti chi JA-ya TA-kul-ja?",
-            "fr": "b-RHI-ti chi HA-ja TA-koul-ha ?",
-            "pt": "b-RRÍ-ti xi HA-ja TA-kul-ha?",
-            "de": "b-RHI-ti schi HAA-dscha TAA-kul-ha?"
+            "en": "b-GHEE-tee shee HAA-ja TAAK-lee-ha?",
+            "es": "b-RI-ti chi JA-ya TÁK-li-ja?",
+            "fr": "b-RHI-ti chi HA-ja TAK-li-ha ?",
+            "pt": "b-RRÍ-ti xi HA-ja TÁK-li-ha?",
+            "de": "b-RHI-ti schi HAA-dscha TAAK-li-ha?"
           }
         },
         {
@@ -731,21 +731,21 @@
       "lines": [
         {
           "who": "local",
-          "darija": "Tfeddel, dkhol! Merhba bik f darna.",
-          "arabic": "تفضل، دخل! مرحبا بيك فدارنا.",
+          "darija": "Tfeddli, dkhli! Merhba bik f darna.",
+          "arabic": "تفضلي، دخلي! مرحبا بيك فدارنا.",
           "tr": {
             "en": "Come in! Welcome to our home.",
-            "es": "¡Pase! Bienvenido a nuestra casa.",
+            "es": "¡Pase! Bienvenida a nuestra casa.",
             "fr": "Entrez ! Bienvenue chez nous.",
-            "pt": "Entre! Bem-vindo à nossa casa.",
+            "pt": "Entre! Bem-vinda à nossa casa.",
             "de": "Kommen Sie herein! Willkommen bei uns."
           },
           "pron": {
-            "en": "t-FED-del, d-KHOL! mer-HBA beek f-DAR-na.",
-            "es": "t-FÉ-del, d-JOL! mer-HBA bik f-DÁR-na.",
-            "fr": "t-FÈ-del, d-KHOL ! mer-HBA bik f-DAR-na.",
-            "pt": "t-FÉ-del, d-KHÓL! mer-HBA bik f-DÁR-na.",
-            "de": "t-FED-del, d-CHOL! mer-HBA bik f-DAR-na."
+            "en": "t-FED-dlee, d-KHLEE! mer-HBA beek f-DAR-na.",
+            "es": "t-FÉD-li, d-JLI! mer-HBA bik f-DÁR-na.",
+            "fr": "t-FÈD-li, d-KHLI ! mer-HBA bik f-DAR-na.",
+            "pt": "t-FÉD-li, d-KHLÍ! mer-HBA bik f-DÁR-na.",
+            "de": "t-FED-li, d-CHLI! mer-HBA bik f-DAR-na."
           }
         },
         {
@@ -769,8 +769,8 @@
         },
         {
           "who": "local",
-          "darija": "Gles, gles. L-yum l-jem3a, kayn l-kesksu.",
-          "arabic": "گلس، گلس. اليوم الجمعة، كاين الكسكسو.",
+          "darija": "Gelsi, gelsi. L-yum l-jem3a, kayn l-kesksu.",
+          "arabic": "گلسي، گلسي. اليوم الجمعة، كاين الكسكسو.",
           "tr": {
             "en": "Sit, sit. It's Friday, there's couscous.",
             "es": "Siéntese, siéntese. Hoy es viernes, hay cuscús.",
@@ -779,11 +779,11 @@
             "de": "Setzen Sie sich. Heute ist Freitag, es gibt Couscous."
           },
           "pron": {
-            "en": "G-LES, G-LES. el-YOOM el-JEM-a, KAYN el-KES-koo.",
-            "es": "G-LES, G-LES. el-YUM el-YÉM-a, KÁIN el-KÉS-ku.",
-            "fr": "G-LÈS, G-LÈS. el-YOUM el-JÈM-a, KAÏNE el-KÈS-kou.",
-            "pt": "G-LÉS, G-LÉS. el-YÚM el-JÉM-a, KÁIN el-KÉS-ku.",
-            "de": "G-LES, G-LES. el-JUUM el-DSCHEM-a, KAIN el-KES-ku."
+            "en": "GEL-see, GEL-see. el-YOOM el-JEM-a, KAYN el-KES-koo.",
+            "es": "GUÉL-si, GUÉL-si. el-YUM el-YÉM-a, KÁIN el-KÉS-ku.",
+            "fr": "GUÈL-si, GUÈL-si. el-YOUM el-JÈM-a, KAÏNE el-KÈS-kou.",
+            "pt": "GUÉL-si, GUÉL-si. el-YÚM el-JÉM-a, KÁIN el-KÉS-ku.",
+            "de": "GEL-si, GEL-si. el-JUUM el-DSCHEM-a, KAIN el-KES-ku."
           },
           "note": {
             "en": "Couscous on Friday is a tradition in many Moroccan homes.",
@@ -821,8 +821,8 @@
         },
         {
           "who": "local",
-          "darija": "Bssaha! Zid kul, ma t7shemsh.",
-          "arabic": "بالصحة! زيد كول، ما تحشمش.",
+          "darija": "Bssaha! Zidi kuli, ma t7shmish.",
+          "arabic": "بالصحة! زيدي كولي، ما تحشميش.",
           "tr": {
             "en": "Enjoy! Eat more, don't be shy.",
             "es": "¡Que aproveche! Coma más, no se corte.",
@@ -831,11 +831,11 @@
             "de": "Guten Appetit! Nehmen Sie noch, keine Scheu."
           },
           "pron": {
-            "en": "b-SAH-ha! ZEED KOOL, ma t-HSHEMSH.",
-            "es": "b-SÁJ-ja! ZID KUL, ma t-JCHEMCH.",
-            "fr": "b-SAH-ha ! ZID KOUL, ma t-HCHÈMCH.",
-            "pt": "b-SÁH-ha! ZÍD KÚL, ma t-HXÉMX.",
-            "de": "b-SAH-ha! SID KUL, ma t-HSCHEMSCH."
+            "en": "b-SAH-ha! ZEE-dee KOO-lee, ma t-hesh-MEESH.",
+            "es": "b-SÁJ-ja! ZI-di KU-li, ma t-jech-MICH.",
+            "fr": "b-SAH-ha ! ZI-di KOU-li, ma t-hèch-MICH.",
+            "pt": "b-SÁH-ha! ZÍ-di KÚ-li, ma t-hex-MÍX.",
+            "de": "b-SAH-ha! SI-di KU-li, ma t-hesch-MISCH."
           },
           "note": {
             "en": "Hosts often insist that you eat more. Saying “Shbe3t, l-hamdu lillah” is a polite way to stop.",
@@ -866,8 +866,8 @@
         },
         {
           "who": "local",
-          "darija": "Ila jiti f Rmdan, ftar m3ana!",
-          "arabic": "إلا جيتي فرمضان، فطر معانا!",
+          "darija": "Ila jiti f Rmdan, fetri m3ana!",
+          "arabic": "إلا جيتي فرمضان، فطري معانا!",
           "tr": {
             "en": "If you come in Ramadan, break the fast with us!",
             "es": "¡Si viene en Ramadán, rompa el ayuno con nosotros!",
@@ -876,11 +876,11 @@
             "de": "Wenn Sie im Ramadan kommen, brechen Sie das Fasten mit uns!"
           },
           "pron": {
-            "en": "EE-la JEE-tee f-rem-DAAN, f-TAR m-AA-na!",
-            "es": "Í-la YÍ-ti f-rem-DÁN, f-TAR m-Á-na!",
-            "fr": "I-la JI-ti f-rèm-DANE, f-TAR m-A-na !",
-            "pt": "Í-la JÍ-ti f-rem-DÁN, f-TÁR m-Á-na!",
-            "de": "I-la DSCHI-ti f-rem-DAAN, f-TAR m-AA-na!"
+            "en": "EE-la JEE-tee f-rem-DAAN, FET-ree m-AA-na!",
+            "es": "Í-la YÍ-ti f-rem-DÁN, FÉT-ri m-Á-na!",
+            "fr": "I-la JI-ti f-rèm-DANE, FÈT-ri m-A-na !",
+            "pt": "Í-la JÍ-ti f-rem-DÁN, FÉT-ri m-Á-na!",
+            "de": "I-la DSCHI-ti f-rem-DAAN, FET-ri m-AA-na!"
           }
         },
         {
