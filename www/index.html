@@ -75,6 +75,17 @@ input{font-family:inherit;font-size:1rem}
 :root[data-theme=dark] .opt2.ok{background:#123b28;color:#8ff0bf}:root[data-theme=dark] .opt2.bad{background:#3d1a17;color:#ffb3ab}
 .tools{display:flex;gap:10px;margin-bottom:10px}
 .conv-line{margin-top:14px}.conv-line .dar{font-size:1.6rem}
+.pro{background:var(--card);border:1px dashed var(--gold);border-radius:18px;padding:12px;margin-top:8px}
+.pro .note,.note{color:var(--muted);line-height:1.5}
+.lockrow{opacity:.55;filter:blur(.6px);pointer-events:none}
+.bub{display:block;width:88%;text-align:start;border-radius:18px;padding:10px 14px;margin:0 0 10px;border:2px solid transparent}
+.bub.you{margin-left:auto;background:var(--chip)}
+.bub.loc{margin-right:auto;background:var(--sand)}
+.bub.on{border-color:var(--green)}
+.bub .who{font-size:.75rem;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.bub .d{font-weight:700;font-size:1.15rem;color:var(--blue2);margin-top:2px}
+.bub .pr{font-size:.9rem;margin-top:3px}
+.bub .m{color:var(--muted);font-size:.95rem;margin-top:3px}
 .empty{color:var(--muted);text-align:center;padding:30px 10px;line-height:1.6}
 </style>
 </head>
@@ -87,6 +98,7 @@ input{font-family:inherit;font-size:1rem}
     <div id="homeMain">
       <div class="row2" style="margin-top:12px"><button class="pill" id="hFav"></button><button class="pill" id="hConv"></button></div>
       <div class="row2" style="margin-top:10px"><button class="pill" id="hFlashAll"></button><button class="pill" id="hSet"></button></div>
+      <div class="row2" style="margin-top:10px"><button class="pill" id="hDlg"></button></div>
       <div class="sec" id="hTopics"></div>
       <div class="grid" id="topics"></div>
     </div>
@@ -118,6 +130,10 @@ input{font-family:inherit;font-size:1rem}
       <div id="vOut"></div></div>
     <div class="tip" id="vTip1"></div><div class="tip" id="vTip2"></div>
   </div>
+</section>
+<section id="dlg" class="scr">
+  <div class="top"><button class="ib" id="dBack">◀</button><h2 id="dTitle"></h2></div>
+  <div class="scroll" id="dBody"></div>
 </section>
 <section id="settings" class="scr">
   <div class="top"><button class="ib" id="sBack">◀</button><h2 id="sTitle"></h2></div>

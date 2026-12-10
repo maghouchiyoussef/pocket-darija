@@ -6,7 +6,7 @@ const C = window.CONTENT;
 const KEY = 'pd_save_v1';
 
 // ---------- save ----------
-let S = { lang:null, theme:'auto', fs:1, sfx:'on', fav:[], known:[], quiz:{} };
+let S = { lang:null, theme:'auto', fs:1, sfx:'on', fav:[], known:[], quiz:{}, unlocked:[] };
 try{ const r = localStorage.getItem(KEY); if(r) S = Object.assign(S, JSON.parse(r)); }catch(e){}
 const save = () => { try{ localStorage.setItem(KEY, JSON.stringify(S)); }catch(e){} };
 
@@ -77,6 +77,19 @@ const T = {
   convSay:['In Darija','En darija','En darija','Em darija','Auf Darija'],
   convFrank:['In frank (how many sellers count)','En frank (como cuentan muchos vendedores)','En frank (comme comptent beaucoup de vendeurs)','Em frank (como contam muitos vendedores)','In Frank (so rechnen viele Händler)'],
   convNA:['(Darija for this number is coming soon)','(el darija de este número llegará pronto)','(la darija de ce nombre arrive bientôt)','(o darija deste número chega em breve)','(Darija für diese Zahl kommt bald)'],
+  dialogs:['💬 Dialogues','💬 Diálogos','💬 Dialogues','💬 Diálogos','💬 Dialoge'],
+  proMore:['more phrases (Pro)','frases más (Pro)','phrases en plus (Pro)','frases a mais (Pro)','weitere Sätze (Pro)'],
+  unlock:['🎬 Unlock for free (short video)','🎬 Desbloquear gratis (vídeo corto)','🎬 Débloquer gratuitement (courte vidéo)','🎬 Desbloquear grátis (vídeo curto)','🎬 Kostenlos freischalten (kurzes Video)'],
+  unlockWhy:['Watch one short video and these phrases stay unlocked on this phone.','Mira un vídeo corto y estas frases quedan desbloqueadas en este teléfono.','Regarde une courte vidéo et ces phrases restent débloquées sur ce téléphone.','Vê um vídeo curto e estas frases ficam desbloqueadas neste telemóvel.','Sieh dir ein kurzes Video an, dann bleiben diese Sätze auf diesem Handy freigeschaltet.'],
+  unlockDlg:['Watch one short video to unlock this dialogue for good.','Mira un vídeo corto para desbloquear este diálogo para siempre.','Regarde une courte vidéo pour débloquer ce dialogue pour toujours.','Vê um vídeo curto para desbloquear este diálogo para sempre.','Sieh dir ein kurzes Video an, um diesen Dialog dauerhaft freizuschalten.'],
+  unlocked:['Unlocked! ✓','¡Desbloqueado! ✓','Débloqué ! ✓','Desbloqueado! ✓','Freigeschaltet! ✓'],
+  noVideo:['No video available right now. Check your internet and try again.','No hay vídeo disponible ahora. Revisa tu internet e inténtalo de nuevo.','Pas de vidéo disponible pour le moment. Vérifie ta connexion et réessaie.','Nenhum vídeo disponível agora. Verifica a internet e tenta de novo.','Gerade kein Video verfügbar. Prüfe dein Internet und versuche es erneut.'],
+  playAll:['▶ Play the whole dialogue','▶ Escuchar todo el diálogo','▶ Écouter tout le dialogue','▶ Ouvir o diálogo todo','▶ Ganzen Dialog anhören'],
+  stop:['■ Stop','■ Parar','■ Arrêter','■ Parar','■ Stopp'],
+  you:['You','Tú','Toi','Tu','Du'],
+  local:['Local','Local','Local','Local','Einheimische/r'],
+  tapLine:['Tap a line to hear it.','Toca una línea para escucharla.','Touche une ligne pour l\'écouter.','Toque numa linha para a ouvir.','Tippe auf eine Zeile, um sie zu hören.'],
+  lines:['lines','líneas','répliques','falas','Zeilen'],
   testBuild:['Test build: draft phrases are visible.','Versión de prueba: se ven las frases borrador.','Version de test : les phrases brouillon sont visibles.','Versão de teste: as frases rascunho estão visíveis.','Testversion: Entwürfe sind sichtbar.'],
 };
 const TOPICS = {
@@ -116,7 +129,24 @@ let cur = 'home';
 function show(id){ document.querySelectorAll('.scr').forEach(s => s.classList.remove('show')); $('#'+id).classList.add('show'); cur = id; }
 const isFav = (id) => S.fav.includes(id);
 function toggleFav(id){ if(isFav(id)) S.fav = S.fav.filter(x => x !== id); else S.fav.push(id); save(); }
-const byTopic = (tp) => C.phrases.filter(p => p.topic === tp);
+const isOpen = (key) => S.unlocked.includes(key);
+const avail = (p) => !p.pro || isOpen('t_' + p.topic);
+const allByTopic = (tp) => C.phrases.filter(p => p.topic === tp);
+const byTopic = (tp) => allByTopic(tp).filter(avail);
+const lockedIn = (tp) => allByTopic(tp).filter(p => !avail(p));
+const DLG = C.dialogues || [];
+// opt-in rewarded ad: the user taps the button, watches, and the content stays unlocked (saved on the phone)
+let unlocking = false;
+async function unlock(key, done){
+  if(unlocking) return;
+  let ok = false;
+  if(Ads.rewardedAvailable()){ unlocking = true; try{ ok = await Ads.showRewarded(); } finally { unlocking = false; } }
+  else if(isTest && !Ads.isNative) ok = true; // browser preview of the test build: no ads, unlock directly
+  else { toast(t('noVideo')); return; }
+  if(!ok) return;
+  if(!isOpen(key)){ S.unlocked.push(key); save(); }
+  sfx('win'); toast(t('unlocked')); done();
+}
 
 // ---------- home ----------
 function renderHome(){
@@ -128,13 +158,17 @@ function renderHome(){
   $('#hConv').textContent = t('conv');
   $('#hFlashAll').textContent = t('flashAll');
   $('#hTopics').textContent = t('topics');
-  $('#topics').innerHTML = C.topics.map(tp => `<button class="tile" data-t="${tp.id}"><span class="ic">${tp.icon}</span><b>${esc(topicName(tp.id))}</b><small>${byTopic(tp.id).length} ${t('phrases')}</small></button>`).join('');
+  $('#hDlg').textContent = t('dialogs');
+  $('#hDlg').style.display = DLG.length ? '' : 'none';
+  $('#topics').innerHTML = C.topics.map(tp => { const lk = lockedIn(tp.id).length;
+    return `<button class="tile" data-t="${tp.id}"><span class="ic">${tp.icon}</span><b>${esc(topicName(tp.id))}</b><small>${byTopic(tp.id).length} ${t('phrases')}${lk ? ` · 🔒 +${lk}` : ''}</small></button>`; }).join('');
   document.querySelectorAll('.tile').forEach(b => b.onclick = () => openList('topic', b.dataset.t));
 }
 $('#hFav').onclick = () => openList('fav');
 $('#hSet').onclick = openSettings;
 $('#hConv').onclick = openConv;
-$('#hFlashAll').onclick = () => openFlash(C.phrases.map(p => p.id), t('flashAll'), 'home');
+$('#hFlashAll').onclick = () => openFlash(C.phrases.filter(avail).map(p => p.id), t('flashAll'), 'home');
+$('#hDlg').onclick = openDlgList;
 
 // search in the user's language + Darija
 const norm = (s) => String(s).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9؀-ۿ ]/g, ' ');
@@ -143,7 +177,7 @@ $('#q').oninput = () => {
   const box = $('#results');
   $('#homeMain').style.display = q ? 'none' : '';
   if(!q){ box.innerHTML = ''; return; }
-  const hits = C.phrases.filter(p => norm(p.tr[S.lang] + ' ' + p.darija + ' ' + p.tr.en).includes(q));
+  const hits = C.phrases.filter(avail).filter(p => norm(p.tr[S.lang] + ' ' + p.darija + ' ' + p.tr.en).includes(q));
   box.innerHTML = hits.length ? hits.map(rowHTML).join('') : `<div class="empty">${t('noRes')}</div>`;
   bindRows(box, hits);
 };
@@ -162,15 +196,20 @@ let listMode = null, listTopic = null;
 const listKey = () => listMode === 'fav' ? 'fav' : listTopic;
 function openList(mode, topic){
   listMode = mode; listTopic = topic;
-  const arr = mode === 'fav' ? C.phrases.filter(p => isFav(p.id)) : byTopic(topic);
+  const arr = mode === 'fav' ? C.phrases.filter(p => isFav(p.id) && avail(p)) : byTopic(topic);
+  const locked = mode === 'fav' ? [] : lockedIn(topic);
   listTitle = mode === 'fav' ? t('fav') : topicName(topic);
   $('#lTitle').textContent = listTitle;
   const tips = mode === 'fav' ? [] : (C.tips || []).filter(x => x.topic === topic);
   const body = $('#lBody');
   const tools = arr.length ? `<div class="tools"><button class="btn ghost" id="lFlash">${t('flash')}</button>${arr.length >= 4 ? `<button class="btn" id="lQuiz">${t('quiz')}${S.quiz[listKey()] != null ? ' · ' + t('best') + ' ' + S.quiz[listKey()] + '/' + Math.min(arr.length, 8) : ''}</button>` : ''}</div>` : '';
   body.innerHTML = tools + tips.map(x => `<div class="tip">💡 ${esc(x.text[S.lang])}${x.reviewed ? '' : ` <span class="badge">⚠️ ${t('draft')}</span>`}</div>`).join('')
-    + (arr.length ? arr.map(rowHTML).join('') : `<div class="empty">${t('noFav')}</div>`);
+    + (arr.length ? arr.map(rowHTML).join('') : `<div class="empty">${t('noFav')}</div>`)
+    + (locked.length ? `<div class="pro"><div class="sec" style="margin-top:4px">🔒 ${locked.length} ${t('proMore')}</div>`
+        + locked.slice(0, 3).map(p => `<div class="ph lockrow"><div class="t"><div class="m">${esc(p.tr[S.lang])}</div></div><span>🔒</span></div>`).join('')
+        + `<p class="note">${t('unlockWhy')}</p><button class="btn green" id="lUnlock" style="width:100%">${t('unlock')}</button></div>` : '');
   bindRows(body, arr);
+  const ub = $('#lUnlock'); if(ub) ub.onclick = () => unlock('t_' + topic, () => openList(mode, topic));
   const fb = $('#lFlash'); if(fb) fb.onclick = () => openFlash(arr.map(p => p.id), listTitle, 'list');
   const qb = $('#lQuiz'); if(qb) qb.onclick = () => startQuiz(arr);
   show('list');
@@ -271,8 +310,8 @@ let qs = [], qi = 0, qScore = 0, qLock = false, qPool = [];
 function startQuiz(arr){
   qPool = arr;
   qs = shuffle(arr).slice(0, 8).map(p => {
-    const others = shuffle(C.phrases.filter(x => x.id !== p.id && x.darija !== p.darija && x.topic === p.topic)).slice(0, 3);
-    const more = others.length < 3 ? shuffle(C.phrases.filter(x => x.id !== p.id && !others.includes(x))).slice(0, 3 - others.length) : [];
+    const others = shuffle(C.phrases.filter(avail).filter(x => x.id !== p.id && x.darija !== p.darija && x.topic === p.topic)).slice(0, 3);
+    const more = others.length < 3 ? shuffle(C.phrases.filter(avail).filter(x => x.id !== p.id && !others.includes(x))).slice(0, 3 - others.length) : [];
     const opts = shuffle([p, ...others, ...more]);
     return { p, opts, c: opts.indexOf(p) };
   });
@@ -380,6 +419,45 @@ function openSettings(){
 }
 $('#sBack').onclick = () => { renderHome(); show('home'); };
 
+// ---------- dialogues (Pro) ----------
+let dCur = null, dPlaying = false;
+const lineAudio = (d, i) => C.audio && C.audio[d.id + '_' + String(i + 1).padStart(2, '0')];
+function stopDlg(){ dPlaying = false; const a = $('#player'); a.onended = null; try{ a.pause(); }catch(e){} document.querySelectorAll('.bub.on').forEach(x => x.classList.remove('on')); const b = $('#dAll'); if(b) b.textContent = t('playAll'); }
+function playLine(i, chain){
+  const d = dCur, f = lineAudio(d, i), a = $('#player');
+  document.querySelectorAll('.bub').forEach((x, k) => x.classList.toggle('on', k === i));
+  const nextOrStop = () => { if(chain && dPlaying && i + 1 < d.lines.length) playLine(i + 1, true); else stopDlg(); };
+  if(!f){ nextOrStop(); return; }
+  a.onended = () => setTimeout(nextOrStop, 350);
+  a.src = 'audio/' + f; a.play().catch(stopDlg);
+  const el = document.querySelectorAll('.bub')[i]; if(el && el.scrollIntoView) el.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+}
+function openDlgList(){
+  stopDlg(); dCur = null;
+  $('#dTitle').textContent = t('dialogs').replace(/^\S+\s/, '');
+  $('#dBody').innerHTML = DLG.map(d => `<button class="ph" data-d="${d.id}"><div class="t"><div class="d">${esc(d.title[S.lang])}</div><div class="m">${d.lines.length} ${t('lines')}</div></div><span>${isOpen(d.id) ? '▶' : '🔒'}</span></button>`).join('');
+  document.querySelectorAll('#dBody .ph').forEach(b => b.onclick = () => openDlg(DLG.find(d => d.id === b.dataset.d)));
+  show('dlg');
+}
+function openDlg(d){
+  stopDlg(); dCur = d;
+  $('#dTitle').textContent = d.title[S.lang];
+  if(!isOpen(d.id)){
+    $('#dBody').innerHTML = `<div class="card" style="text-align:center"><div style="font-size:2.5rem">💬🔒</div>`
+      + `<div class="mn">${esc(d.title[S.lang])}</div><div class="bub you" style="text-align:start;filter:blur(3px)"><div class="m">${esc(d.lines[0].tr[S.lang])}</div></div>`
+      + `<p class="note">${t('unlockDlg')}</p><button class="btn green" id="dUnlock">${t('unlock')}</button></div>`;
+    $('#dUnlock').onclick = () => unlock(d.id, () => openDlg(d));
+    show('dlg'); return;
+  }
+  const names = { tourist: t('you'), local: t('local') };
+  $('#dBody').innerHTML = `<button class="btn green" id="dAll" style="width:100%;margin-bottom:6px">${t('playAll')}</button><p class="note" style="margin:4px 2px 10px">${t('tapLine')}</p>`
+    + d.lines.map((l, i) => `<button class="bub ${l.who === 'tourist' ? 'you' : 'loc'}" data-i="${i}"><div class="who">${names[l.who] || l.who}${lineAudio(d, i) ? ' 🔊' : ''}</div><div class="d">${esc(l.darija)}</div><div class="pr">🗣️ ${esc(l.pron[S.lang])}</div><div class="m">${esc(l.tr[S.lang])}</div></button>`).join('');
+  document.querySelectorAll('#dBody .bub').forEach(b => b.onclick = () => { dPlaying = false; playLine(+b.dataset.i, false); });
+  $('#dAll').onclick = () => { if(dPlaying){ stopDlg(); return; } dPlaying = true; $('#dAll').textContent = t('stop'); playLine(0, true); };
+  show('dlg');
+}
+$('#dBack').onclick = () => { if(dCur) openDlgList(); else { stopDlg(); renderHome(); show('home'); } };
+
 // ---------- show to driver ----------
 function openDriver(p){
   $('#drvAr').textContent = p.arabic; $('#drvLat').textContent = p.darija; $('#drvHint').textContent = t('tapClose');
@@ -397,6 +475,7 @@ try{
       else if(cur === 'flash') $('#fBack').click();
       else if(cur === 'quiz') $('#qBack').click();
       else if(cur === 'conv') $('#vBack').click();
+      else if(cur === 'dlg') $('#dBack').click();
       else if(cur === 'list') $('#lBack').click();
       else if(cur === 'settings') $('#sBack').click();
       else if($('#q').value){ $('#q').value = ''; $('#q').oninput(); }

@@ -5,7 +5,13 @@ import fs from 'node:fs';
 const prod = process.argv.includes('--prod');
 const src = JSON.parse(fs.readFileSync(new URL('../content/darija.json', import.meta.url)));
 const keep = (x) => !prod || x.reviewed === true;
-const out = { ...src, phrases: src.phrases.filter(keep), tips: (src.tips || []).filter(keep) };
+// Pro content (plan B: each topic's Pro phrases and each dialogue unlock with an opt-in rewarded ad)
+const readOpt = (f) => { const u = new URL('../content/pro/' + f, import.meta.url); return fs.existsSync(u) ? JSON.parse(fs.readFileSync(u)) : null; };
+const proP = readOpt('phrases.json'), proD = readOpt('dialogues.json');
+const allPhrases = src.phrases.concat(proP ? proP.phrases.map(p => ({ ...p, pro: true })) : []);
+const out = { ...src, phrases: allPhrases.filter(keep), tips: (src.tips || []).filter(keep) };
+delete out.audio_reviewed;
+out.dialogues = proD ? proD.dialogues.filter(d => !prod || d.darija_reviewed === true) : [];
 // number words: keep all, the app hides unreviewed ones in release builds
 out.numbers = src.numbers;
 const used = new Set(out.phrases.map(p => p.topic));
