@@ -527,6 +527,179 @@
      }
     }
    ]
+  },
+  {
+   "id": "dlg_souk",
+   "topic": "shopping",
+   "darija_reviewed": true,
+   "title": {
+    "en": "In the souk",
+    "es": "En el zoco",
+    "fr": "Dans le souk",
+    "pt": "No souk",
+    "de": "Im Souk"
+   },
+   "lines": [
+    {
+     "who": "tourist",
+     "darija": "Bshhal had l-belgha?",
+     "arabic": "بشحال هاد البلغة؟",
+     "tr": {
+      "en": "How much are these babouches?",
+      "es": "¿Cuánto cuestan estas babuchas?",
+      "fr": "Combien coûtent ces babouches ?",
+      "pt": "Quanto custam estas babuchas?",
+      "de": "Was kosten diese Babuschen?"
+     },
+     "pron": {
+      "en": "b-sh-HAAL HAAD el-BEL-gha?",
+      "es": "b-ch-HAL JAD el-BÉL-ra?",
+      "fr": "b-ch-HAL HAD el-BÈL-rha ?",
+      "pt": "b-x-HAL HAD el-BÉL-rra?",
+      "de": "b-sch-HAL HAAD el-BEL-rha?"
+     },
+     "note": {
+      "en": "Example prices only, to show how bargaining goes.",
+      "es": "Precios solo de ejemplo, para ver cómo se regatea.",
+      "fr": "Prix donnés à titre d'exemple, pour montrer le marchandage.",
+      "pt": "Preços apenas de exemplo, para mostrar como se regateia.",
+      "de": "Nur Beispielpreise, um das Handeln zu zeigen."
+     }
+    },
+    {
+     "who": "local",
+     "darija": "Tlatmya derham. Jild beldi!",
+     "arabic": "تلتمية درهم. جلد بلدي!",
+     "tr": {
+      "en": "300 dirhams. Real local leather!",
+      "es": "300 dírhams. ¡Cuero de aquí!",
+      "fr": "300 dirhams. Du vrai cuir local !",
+      "pt": "300 dirhams. Couro local verdadeiro!",
+      "de": "300 Dirham. Echtes Leder von hier!"
+     },
+     "pron": {
+      "en": "t-lat-MYA DER-ham. JILD BEL-dee!",
+      "es": "t-lat-MIA DÉR-jam. YILD BÉL-di!",
+      "fr": "t-lat-MIA DÈR-ham. JILD BÈL-di !",
+      "pt": "t-lat-MIA DÉR-ham. JÍLD BÉL-di!",
+      "de": "t-lat-MJA DER-ham. DSCHILD BEL-di!"
+     }
+    },
+    {
+     "who": "tourist",
+     "darija": "Ghalya bezzaf! Nkhelles mya.",
+     "arabic": "غالية بزاف! نخلص مية.",
+     "tr": {
+      "en": "Too expensive! I'll pay 100.",
+      "es": "¡Muy caro! Pago 100.",
+      "fr": "Trop cher ! Je paie 100.",
+      "pt": "Muito caro! Pago 100.",
+      "de": "Zu teuer! Ich zahle 100."
+     },
+     "pron": {
+      "en": "GHAAL-ya bez-ZAAF! n-KHEL-les MYA.",
+      "es": "RÁL-ia bez-ZAF! n-JÉL-les MIA.",
+      "fr": "RHAL-ia bez-ZAF ! n-KHÈL-lès MIA.",
+      "pt": "RRÁL-ia bez-ZAF! n-KHÉL-les MIA.",
+      "de": "RHAAL-ja bes-SAAF! n-CHEL-les MJA."
+     }
+    },
+    {
+     "who": "local",
+     "darija": "La, ma ymkench. Akhir taman: mitayn u khemsin.",
+     "arabic": "لا، ما يمكنش. آخر تمن: ميتين وخمسين.",
+     "tr": {
+      "en": "No, impossible. Final price: 250.",
+      "es": "No, imposible. Último precio: 250.",
+      "fr": "Non, impossible. Dernier prix : 250.",
+      "pt": "Não, impossível. Último preço: 250.",
+      "de": "Nein, unmöglich. Letzter Preis: 250."
+     },
+     "pron": {
+      "en": "LA, ma YM-kensh. AA-kheer ta-MAN: mee-TAYN oo khem-SEEN.",
+      "es": "LA, ma IM-kench. A-jir ta-MAN: mi-TÁIN u jem-SÍN.",
+      "fr": "LA, ma YM-kènch. A-khir ta-MANE : mi-TAÏNE ou khèm-SINE.",
+      "pt": "LA, ma IM-kenx. A-khir ta-MAN: mi-TÁIN u khem-SÍN.",
+      "de": "LA, ma JM-kensch. AA-chir ta-MAN: mi-TAIN u chem-SIN."
+     }
+    },
+    {
+     "who": "tourist",
+     "darija": "Mitayn, w nshri jouj.",
+     "arabic": "ميتين، ونشري جوج.",
+     "tr": {
+      "en": "200, and I'll buy two.",
+      "es": "200, y compro dos.",
+      "fr": "200, et j'en prends deux.",
+      "pt": "200, e compro dois.",
+      "de": "200, und ich kaufe zwei."
+     },
+     "pron": {
+      "en": "mee-TAYN, oo n-SHREE JOOJ.",
+      "es": "mi-TÁIN, u n-CHRI YUY.",
+      "fr": "mi-TAÏNE, ou n-CHRI JOUJ.",
+      "pt": "mi-TÁIN, u n-XRÍ JÚJ.",
+      "de": "mi-TAIN, u n-SCHRI DSCHUUDSCH."
+     }
+    },
+    {
+     "who": "local",
+     "darija": "Safi, rb3mya u khemsin l-jouj.",
+     "arabic": "صافي، ربعمية وخمسين للجوج.",
+     "tr": {
+      "en": "OK, 450 for both.",
+      "es": "Vale, 450 los dos.",
+      "fr": "D'accord, 450 les deux.",
+      "pt": "Está bem, 450 os dois.",
+      "de": "Okay, 450 für beide."
+     },
+     "pron": {
+      "en": "SAA-fee, rob-a-MYA oo khem-SEEN l-JOOJ.",
+      "es": "SA-fi, rob-a-MIA u jem-SÍN l-YUY.",
+      "fr": "SA-fi, rob-a-MIA ou khèm-SINE l-JOUJ.",
+      "pt": "SA-fi, rob-a-MIA u khem-SÍN l-JÚJ.",
+      "de": "SAA-fi, rob-a-MJA u chem-SIN l-DSCHUUDSCH."
+     }
+    },
+    {
+     "who": "tourist",
+     "darija": "Wakha! … Wash l-Qasba qriba mn hna?",
+     "arabic": "واخا! … واش القصبة قريبة من هنا؟",
+     "tr": {
+      "en": "Deal! … Is the Kasbah close to here?",
+      "es": "¡Trato hecho! … ¿La Kasbah está cerca de aquí?",
+      "fr": "Marché conclu ! … La Kasbah est près d'ici ?",
+      "pt": "Combinado! … A Kasbah fica perto daqui?",
+      "de": "Abgemacht! … Ist die Kasbah hier in der Nähe?"
+     },
+     "pron": {
+      "en": "WAA-kha! … wash el-KAS-ba q-REE-ba men H-NA?",
+      "es": "UA-ja! … uach el-KAS-ba k-RI-ba men J-NA?",
+      "fr": "OUA-kha ! … ouach el-KAS-ba k-RI-ba mène H-NA ?",
+      "pt": "UA-kha! … uax el-KAS-ba k-RÍ-ba men H-NA?",
+      "de": "WAA-cha! … wasch el-KAS-ba k-RI-ba men H-NA?"
+     }
+    },
+    {
+     "who": "local",
+     "darija": "Ah, tla3 nishan, u dor 3la limen.",
+     "arabic": "آه، طلع نيشان، ودور على ليمن.",
+     "tr": {
+      "en": "Yes, go straight up, then turn right.",
+      "es": "Sí, suba todo recto y gire a la derecha.",
+      "fr": "Oui, montez tout droit, puis tournez à droite.",
+      "pt": "Sim, suba sempre em frente e vire à direita.",
+      "de": "Ja, geradeaus hoch, dann rechts abbiegen."
+     },
+     "pron": {
+      "en": "aah, t-LA nee-SHAAN, oo DOOR a-la lee-YEE-men.",
+      "es": "a, t-LA ni-CHAN, u DUR a-la li-YI-men.",
+      "fr": "a, t-LA ni-CHANE, ou DOUR a-la li-YI-mène.",
+      "pt": "a, t-LA ni-XÁN, u DÚR a-la li-YI-men.",
+      "de": "aa, t-LA ni-SCHAAN, u DUUR a-la li-JI-men."
+     }
+    }
+   ]
   }
  ]
 }
