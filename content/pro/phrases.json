@@ -1,0 +1,493 @@
+{
+ "version": 1,
+ "note": "Pocket Darija Pro: 100 new phrases. Darija + Arabic reviewed by Youssef. Translations and pron drafted by Claude.",
+ "phrases": [
+  {
+   "id": "pro_taxi_near",
+   "topic": "taxi",
+   "darija": "Wash kayn shi taxi qrib?",
+   "arabic": "واش كاين شي طاكسي قريب؟",
+   "arabic_reviewed": true,
+   "tr": {
+    "en": "Is there a taxi nearby?",
+    "es": "¿Hay algún taxi cerca?",
+    "fr": "Il y a un taxi près d'ici ?",
+    "pt": "Há algum táxi perto?",
+    "de": "Gibt es hier ein Taxi in der Nähe?"
+   },
+   "pron": {
+    "en": "wash KAYN shee TAK-see q-REEB?",
+    "es": "uach KÁIN chi TÁK-si k-RIB?",
+    "fr": "ouach KAÏNE chi TAK-si k-RIB ?",
+    "pt": "uax KÁIN xi TÁK-si k-RÍB?",
+    "de": "wasch KAIN schi TAK-si k-RIB?"
+   },
+   "reviewed": true,
+   "source": "youssef",
+   "pro": true
+  },
+  {
+   "id": "pro_go_airport",
+   "topic": "getting_around",
+   "darija": "Bghit nmshi l-l-aeroport.",
+   "arabic": "بغيت نمشي للايروبور.",
+   "arabic_reviewed": true,
+   "tr": {
+    "en": "I want to go to the airport.",
+    "es": "Quiero ir al aeropuerto.",
+    "fr": "Je veux aller à l'aéroport.",
+    "pt": "Quero ir ao aeroporto.",
+    "de": "Ich möchte zum Flughafen."
+   },
+   "pron": {
+    "en": "b-GHEET n-MSHEE l-la-eh-ro-POR.",
+    "es": "b-RIT n-MCHI l-la-e-ro-POR.",
+    "fr": "b-RHIT n-MCHI l-la-é-ro-POR.",
+    "pt": "b-RRÍT n-MXI l-la-e-ro-PÔR.",
+    "de": "b-RHIT n-MSCHI l-la-e-ro-POR."
+   },
+   "reviewed": true,
+   "source": "youssef",
+   "pro": true
+  },
+  {
+   "id": "pro_go_station",
+   "topic": "getting_around",
+   "darija": "Bghit nmshi l-l-gare.",
+   "arabic": "بغيت نمشي للگار.",
+   "arabic_reviewed": true,
+   "tr": {
+    "en": "I want to go to the train station.",
+    "es": "Quiero ir a la estación de tren.",
+    "fr": "Je veux aller à la gare.",
+    "pt": "Quero ir à estação de comboios.",
+    "de": "Ich möchte zum Bahnhof."
+   },
+   "pron": {
+    "en": "b-GHEET n-MSHEE l-la-GAAR.",
+    "es": "b-RIT n-MCHI l-la-GAR.",
+    "fr": "b-RHIT n-MCHI l-la-GAR.",
+    "pt": "b-RRÍT n-MXI l-la-GÁR.",
+    "de": "b-RHIT n-MSCHI l-la-GAAR."
+   },
+   "reviewed": true,
+   "source": "youssef",
+   "pro": true
+  },
+  {
+   "id": "pro_far_long",
+   "topic": "directions",
+   "darija": "Wash t-triq twila?",
+   "arabic": "واش الطريق طويلة؟",
+   "arabic_reviewed": true,
+   "tr": {
+    "en": "Is it a long way?",
+    "es": "¿Está lejos?",
+    "fr": "C'est loin ?",
+    "pt": "É longe?",
+    "de": "Ist es weit?"
+   },
+   "pron": {
+    "en": "wash et-TREEQ t-WEE-la?",
+    "es": "uach et-TRIK t-UÍ-la?",
+    "fr": "ouach et-TRIK t-OUI-la ?",
+    "pt": "uax et-TRÍK t-UÍ-la?",
+    "de": "wasch et-TRIK t-WI-la?"
+   },
+   "reviewed": true,
+   "source": "youssef",
+   "pro": true
+  },
+  {
+   "id": "pro_how_long",
+   "topic": "getting_around",
+   "darija": "Shhal d l-weqt kayakhod?",
+   "arabic": "شحال د الوقت كياخد؟",
+   "arabic_reviewed": true,
+   "tr": {
+    "en": "How long does it take?",
+    "es": "¿Cuánto tiempo se tarda?",
+    "fr": "Ça prend combien de temps ?",
+    "pt": "Quanto tempo demora?",
+    "de": "Wie lange dauert es?"
+   },
+   "pron": {
+    "en": "sh-HAAL d-el-WEQT kay-AA-khod?",
+    "es": "ch-HAL d-el-UÉKT kai-Á-jod?",
+    "fr": "ch-HAL d-el-OUÈKT kaï-A-khod ?",
+    "pt": "x-HAL d-el-UÉKT kai-Á-khod?",
+    "de": "sch-HAL d-el-WEKT kai-AA-chod?"
+   },
+   "reviewed": true,
+   "source": "youssef",
+   "pro": true
+  },
+  {
+   "id": "pro_taxi_open_window",
+   "topic": "taxi",
+   "darija": "Hel s-sarjem, afak.",
+   "arabic": "حل السرجم، عافاك.",
+   "arabic_reviewed": true,
+   "tr": {
+    "en": "Open the window, please.",
+    "es": "Abra la ventanilla, por favor.",
+    "fr": "Ouvrez la fenêtre, s'il vous plaît.",
+    "pt": "Abra a janela, por favor.",
+    "de": "Öffnen Sie bitte das Fenster."
+   },
+   "pron": {
+    "en": "HELL es-SAR-jem, AA-fak.",
+    "es": "JEL es-SÁR-yem, AA-fak.",
+    "fr": "HÈL es-SAR-jèm, AA-fak.",
+    "pt": "HÉL es-SÁR-jem, AA-fak.",
+    "de": "HELL es-SAR-dschem, AA-fak."
+   },
+   "reviewed": true,
+   "source": "youssef",
+   "pro": true
+  },
+  {
+   "id": "pro_taxi_close_window",
+   "topic": "taxi",
+   "darija": "Sedd s-sarjem, afak.",
+   "arabic": "سد السرجم، عافاك.",
+   "arabic_reviewed": true,
+   "tr": {
+    "en": "Close the window, please.",
+    "es": "Cierre la ventanilla, por favor.",
+    "fr": "Fermez la fenêtre, s'il vous plaît.",
+    "pt": "Feche a janela, por favor.",
+    "de": "Schließen Sie bitte das Fenster."
+   },
+   "pron": {
+    "en": "SEDD es-SAR-jem, AA-fak.",
+    "es": "SED es-SÁR-yem, AA-fak.",
+    "fr": "SÈDD es-SAR-jèm, AA-fak.",
+    "pt": "SÉD es-SÁR-jem, AA-fak.",
+    "de": "SEDD es-SAR-dschem, AA-fak."
+   },
+   "reviewed": true,
+   "source": "youssef",
+   "pro": true
+  },
+  {
+   "id": "pro_taxi_ac",
+   "topic": "taxi",
+   "darija": "Shel l-klima, afak.",
+   "arabic": "شعل الكليما، عافاك.",
+   "arabic_reviewed": true,
+   "tr": {
+    "en": "Turn on the AC, please.",
+    "es": "Ponga el aire, por favor.",
+    "fr": "Mettez la clim, s'il vous plaît.",
+    "pt": "Ligue o ar condicionado, por favor.",
+    "de": "Machen Sie bitte die Klimaanlage an."
+   },
+   "pron": {
+    "en": "SHEL el-klee-MA, AA-fak.",
+    "es": "CHEL el-kli-MA, AA-fak.",
+    "fr": "CHÈL el-kli-MA, AA-fak.",
+    "pt": "XÉL el-kli-MA, AA-fak.",
+    "de": "SCHEL el-kli-MA, AA-fak."
+   },
+   "reviewed": true,
+   "source": "youssef",
+   "pro": true
+  },
+  {
+   "id": "pro_no_change",
+   "topic": "prices",
+   "darija": "Ma 3endish s-sarf.",
+   "arabic": "ما عنديش الصرف.",
+   "arabic_reviewed": true,
+   "tr": {
+    "en": "I don't have change.",
+    "es": "No tengo cambio.",
+    "fr": "Je n'ai pas de monnaie.",
+    "pt": "Não tenho troco.",
+    "de": "Ich habe kein Kleingeld."
+   },
+   "pron": {
+    "en": "ma AN-deesh es-SARF.",
+    "es": "ma ÁN-dich es-SARF.",
+    "fr": "ma ANE-dich es-SARF.",
+    "pt": "ma ÁN-dix es-SÁRF.",
+    "de": "ma AN-disch es-SARF."
+   },
+   "reviewed": true,
+   "source": "youssef",
+   "pro": true
+  },
+  {
+   "id": "pro_change_100",
+   "topic": "prices",
+   "darija": "3endek s-sarf dyal mya?",
+   "arabic": "عندك الصرف ديال مية؟",
+   "arabic_reviewed": true,
+   "tr": {
+    "en": "Do you have change for 100?",
+    "es": "¿Tiene cambio de 100?",
+    "fr": "Vous avez la monnaie sur 100 ?",
+    "pt": "Tem troco para 100?",
+    "de": "Können Sie 100 wechseln?"
+   },
+   "pron": {
+    "en": "AN-dek es-SARF dyal MYA?",
+    "es": "ÁN-dek es-SARF diál MIA?",
+    "fr": "ANE-dèk es-SARF diyal MIA ?",
+    "pt": "ÁN-dek es-SÁRF diál MIA?",
+    "de": "AN-dek es-SARF djal MJA?"
+   },
+   "reviewed": true,
+   "source": "youssef",
+   "pro": true
+  },
+  {
+   "id": "pro_keep_change",
+   "topic": "prices",
+   "darija": "Khelli s-sarf.",
+   "arabic": "خلي الصرف.",
+   "arabic_reviewed": true,
+   "tr": {
+    "en": "Keep the change.",
+    "es": "Quédese con el cambio.",
+    "fr": "Gardez la monnaie.",
+    "pt": "Fique com o troco.",
+    "de": "Stimmt so."
+   },
+   "pron": {
+    "en": "KHEL-lee es-SARF.",
+    "es": "JÉL-li es-SARF.",
+    "fr": "KHÈL-li es-SARF.",
+    "pt": "KHÉL-li es-SÁRF.",
+    "de": "CHEL-li es-SARF."
+   },
+   "reviewed": true,
+   "source": "youssef",
+   "pro": true
+  },
+  {
+   "id": "pro_hurry",
+   "topic": "getting_around",
+   "darija": "Ana mzrub.",
+   "arabic": "أنا مزروب.",
+   "arabic_reviewed": true,
+   "tr": {
+    "en": "I'm in a hurry.",
+    "es": "Tengo prisa.",
+    "fr": "Je suis pressé.",
+    "pt": "Estou com pressa.",
+    "de": "Ich habe es eilig."
+   },
+   "pron": {
+    "en": "A-na m-ZROOB.",
+    "es": "A-na m-ZRUB.",
+    "fr": "A-na m-ZROUB.",
+    "pt": "A-na m-ZRÚB.",
+    "de": "A-na m-SRUB."
+   },
+   "reviewed": true,
+   "source": "youssef",
+   "pro": true
+  },
+  {
+   "id": "pro_bus_stop",
+   "topic": "getting_around",
+   "darija": "Fin kayna l-mahatta dyal t-tobis?",
+   "arabic": "فين كاينة المحطة ديال الطوبيس؟",
+   "arabic_reviewed": true,
+   "tr": {
+    "en": "Where is the bus stop?",
+    "es": "¿Dónde está la parada del autobús?",
+    "fr": "Où est l'arrêt de bus ?",
+    "pt": "Onde é a paragem do autocarro?",
+    "de": "Wo ist die Bushaltestelle?"
+   },
+   "pron": {
+    "en": "FEEN KAY-na el-ma-HAT-ta dyal et-to-BEES?",
+    "es": "FIN KÁI-na el-ma-JÁT-ta diál et-to-BÍS?",
+    "fr": "FINE KAÏ-na el-ma-HAT-ta diyal et-to-BIS ?",
+    "pt": "FÍN KÁI-na el-ma-HÁT-ta diál et-to-BÍS?",
+    "de": "FIN KAI-na el-ma-HAT-ta djal et-to-BIS?"
+   },
+   "reviewed": true,
+   "source": "youssef",
+   "pro": true
+  },
+  {
+   "id": "pro_train_time",
+   "topic": "getting_around",
+   "darija": "Fuqash kaykhrej t-tran?",
+   "arabic": "فوقاش كيخرج التران؟",
+   "arabic_reviewed": true,
+   "tr": {
+    "en": "What time does the train leave?",
+    "es": "¿A qué hora sale el tren?",
+    "fr": "Le train part à quelle heure ?",
+    "pt": "A que horas sai o comboio?",
+    "de": "Wann fährt der Zug ab?"
+   },
+   "pron": {
+    "en": "foo-QAASH kay-KHREJ et-TRAN?",
+    "es": "fu-KACH kai-JREY et-TRAN?",
+    "fr": "fou-KACHE kaï-KHRÈJ et-TRANE ?",
+    "pt": "fu-KAX kai-KHRÉJ et-TRÁN?",
+    "de": "fu-KAASCH kai-CHREDSCH et-TRAN?"
+   },
+   "reviewed": true,
+   "source": "youssef",
+   "pro": true
+  },
+  {
+   "id": "pro_ticket_rabat",
+   "topic": "getting_around",
+   "darija": "Wahed l-billet l-Rbat, afak.",
+   "arabic": "واحد البيي للرباط، عافاك.",
+   "arabic_reviewed": true,
+   "tr": {
+    "en": "One ticket to Rabat, please.",
+    "es": "Un billete para Rabat, por favor.",
+    "fr": "Un billet pour Rabat, s'il vous plaît.",
+    "pt": "Um bilhete para Rabat, por favor.",
+    "de": "Ein Ticket nach Rabat, bitte."
+   },
+   "pron": {
+    "en": "WAA-hed el-bee-YEH l-er-BAAT, AA-fak.",
+    "es": "UA-jed el-bi-YÉ l-er-BAT, AA-fak.",
+    "fr": "OUA-hed el-bi-YÉ l-èr-BAT, AA-fak.",
+    "pt": "UA-hed el-bi-YÉ l-er-BÁT, AA-fak.",
+    "de": "WAA-hed el-bi-JEE l-er-BAAT, AA-fak."
+   },
+   "reviewed": true,
+   "source": "youssef",
+   "pro": true
+  },
+  {
+   "id": "pro_return_ticket",
+   "topic": "getting_around",
+   "darija": "Aller-retour.",
+   "arabic": "ألي ريتور.",
+   "arabic_reviewed": true,
+   "tr": {
+    "en": "Return ticket (round trip).",
+    "es": "Ida y vuelta.",
+    "fr": "Aller-retour.",
+    "pt": "Ida e volta.",
+    "de": "Hin und zurück."
+   },
+   "pron": {
+    "en": "a-LAY re-TOOR.",
+    "es": "a-LÉ re-TUR.",
+    "fr": "a-LÉ re-TOUR.",
+    "pt": "a-LÊ re-TÚR.",
+    "de": "a-LEE re-TUUR."
+   },
+   "reviewed": true,
+   "source": "youssef",
+   "pro": true,
+   "note": {
+    "en": "Moroccans use the French words for this.",
+    "es": "Se usa la expresión francesa.",
+    "fr": "On utilise l'expression française.",
+    "pt": "Usa-se a expressão francesa.",
+    "de": "Man benutzt den französischen Ausdruck."
+   }
+  },
+  {
+   "id": "pro_boat_tarifa",
+   "topic": "getting_around",
+   "darija": "Wash had l-bato kaymshi l-Tarifa?",
+   "arabic": "واش هاد الباطو كيمشي لطريفة؟",
+   "arabic_reviewed": true,
+   "tr": {
+    "en": "Does this boat go to Tarifa?",
+    "es": "¿Este barco va a Tarifa?",
+    "fr": "Ce bateau va à Tarifa ?",
+    "pt": "Este barco vai para Tarifa?",
+    "de": "Fährt dieses Schiff nach Tarifa?"
+   },
+   "pron": {
+    "en": "wash HAAD el-ba-TOH kay-MSHEE l-ta-REE-fa?",
+    "es": "uach JAD el-ba-TÓ kai-MCHI l-ta-RI-fa?",
+    "fr": "ouach HAD el-ba-TO kaï-MCHI l-ta-RI-fa ?",
+    "pt": "uax HAD el-ba-TÔ kai-MXI l-ta-RÍ-fa?",
+    "de": "wasch HAAD el-ba-TOO kai-MSCHI l-ta-RI-fa?"
+   },
+   "reviewed": true,
+   "source": "youssef",
+   "pro": true
+  },
+  {
+   "id": "pro_customs",
+   "topic": "getting_around",
+   "darija": "Fin kayna d-diwana?",
+   "arabic": "فين كاينة الديوانة؟",
+   "arabic_reviewed": true,
+   "tr": {
+    "en": "Where is customs?",
+    "es": "¿Dónde está la aduana?",
+    "fr": "Où est la douane ?",
+    "pt": "Onde é a alfândega?",
+    "de": "Wo ist der Zoll?"
+   },
+   "pron": {
+    "en": "FEEN KAY-na ed-dee-WAA-na?",
+    "es": "FIN KÁI-na ed-di-UÁ-na?",
+    "fr": "FINE KAÏ-na ed-di-OUA-na ?",
+    "pt": "FÍN KÁI-na ed-di-UÁ-na?",
+    "de": "FIN KAI-na ed-di-WAA-na?"
+   },
+   "reviewed": true,
+   "source": "youssef",
+   "pro": true
+  },
+  {
+   "id": "pro_lost_luggage",
+   "topic": "getting_around",
+   "darija": "L-bagaj dyali ma jash.",
+   "arabic": "الباگاج ديالي ما جاش.",
+   "arabic_reviewed": true,
+   "tr": {
+    "en": "My luggage didn't arrive.",
+    "es": "Mi equipaje no ha llegado.",
+    "fr": "Mes bagages ne sont pas arrivés.",
+    "pt": "A minha bagagem não chegou.",
+    "de": "Mein Gepäck ist nicht angekommen."
+   },
+   "pron": {
+    "en": "el-ba-GAAJ dya-LEE ma JAASH.",
+    "es": "el-ba-GACH dia-LI ma YACH.",
+    "fr": "el-ba-GAJ dia-LI ma JACHE.",
+    "pt": "el-ba-GÁJ dia-LÍ ma JÁX.",
+    "de": "el-ba-GAASCH dja-LI ma DSCHAASCH."
+   },
+   "reviewed": true,
+   "source": "youssef",
+   "pro": true
+  },
+  {
+   "id": "pro_rent_car",
+   "topic": "getting_around",
+   "darija": "Bghit nkri tomobil.",
+   "arabic": "بغيت نكري طوموبيل.",
+   "arabic_reviewed": true,
+   "tr": {
+    "en": "I want to rent a car.",
+    "es": "Quiero alquilar un coche.",
+    "fr": "Je veux louer une voiture.",
+    "pt": "Quero alugar um carro.",
+    "de": "Ich möchte ein Auto mieten."
+   },
+   "pron": {
+    "en": "b-GHEET n-KREE to-mo-BEEL.",
+    "es": "b-RIT n-KRI to-mo-BIL.",
+    "fr": "b-RHIT n-KRI to-mo-BIL.",
+    "pt": "b-RRÍT n-KRÍ to-mo-BÍL.",
+    "de": "b-RHIT n-KRI to-mo-BIL."
+   },
+   "reviewed": true,
+   "source": "youssef",
+   "pro": true
+  }
+ ]
+}
