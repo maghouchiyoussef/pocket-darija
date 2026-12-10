@@ -1984,6 +1984,493 @@
    "reviewed": true,
    "source": "youssef",
    "pro": true
+  },
+  {
+   "id": "pro_hotel_free",
+   "topic": "hotel",
+   "darija": "Wash kayn shi bit khawi?",
+   "arabic": "واش كاين شي بيت خاوي؟",
+   "arabic_reviewed": true,
+   "tr": {
+    "en": "Do you have a free room?",
+    "es": "¿Tiene una habitación libre?",
+    "fr": "Vous avez une chambre libre ?",
+    "pt": "Tem um quarto livre?",
+    "de": "Haben Sie ein freies Zimmer?"
+   },
+   "pron": {
+    "en": "wash KAYN shee BEET KHAA-wee?",
+    "es": "uach KÁIN chi BIT JA-ui?",
+    "fr": "ouach KAÏNE chi BIT KHA-oui ?",
+    "pt": "uax KÁIN xi BÍT KHA-ui?",
+    "de": "wasch KAIN schi BIT CHAA-wi?"
+   },
+   "reviewed": true,
+   "source": "youssef",
+   "pro": true
+  },
+  {
+   "id": "pro_hotel_2nights",
+   "topic": "hotel",
+   "darija": "Bghit nbqa jouj lyali.",
+   "arabic": "بغيت نبقى جوج ليالي.",
+   "arabic_reviewed": true,
+   "tr": {
+    "en": "I want to stay two nights.",
+    "es": "Quiero quedarme dos noches.",
+    "fr": "Je veux rester deux nuits.",
+    "pt": "Quero ficar duas noites.",
+    "de": "Ich möchte zwei Nächte bleiben."
+   },
+   "pron": {
+    "en": "b-GHEET n-BQA JOOJ l-YAA-lee.",
+    "es": "b-RIT n-BKA YUY l-IA-li.",
+    "fr": "b-RHIT n-BKA JOUJ l-YA-li.",
+    "pt": "b-RRÍT n-BKA JÚJ l-IA-li.",
+    "de": "b-RHIT n-BKA DSCHUUDSCH l-JAA-li."
+   },
+   "reviewed": true,
+   "source": "youssef",
+   "pro": true
+  },
+  {
+   "id": "pro_hotel_noisy",
+   "topic": "hotel",
+   "darija": "L-bit fiha l-hess bezzaf.",
+   "arabic": "البيت فيها الحس بزاف.",
+   "arabic_reviewed": true,
+   "tr": {
+    "en": "The room is very noisy.",
+    "es": "La habitación es muy ruidosa.",
+    "fr": "La chambre est très bruyante.",
+    "pt": "O quarto tem muito barulho.",
+    "de": "Das Zimmer ist sehr laut."
+   },
+   "pron": {
+    "en": "el-BEET FEE-ha el-HESS bez-ZAAF.",
+    "es": "el-BIT FÍ-ja el-JES bez-ZAF.",
+    "fr": "el-BIT FI-ha el-HÈSS bez-ZAF.",
+    "pt": "el-BÍT FÍ-ha el-HÉS bez-ZAF.",
+    "de": "el-BIT FI-ha el-HESS bes-SAAF."
+   },
+   "reviewed": true,
+   "source": "youssef",
+   "pro": true,
+   "note": {
+    "en": "You can also say “s-sda3” for noise.",
+    "es": "También se dice “s-sda3” (ruido).",
+    "fr": "On dit aussi « s-sda3 » pour le bruit.",
+    "pt": "Também se diz “s-sda3” (barulho).",
+    "de": "Für Lärm sagt man auch „s-sda3“."
+   }
+  },
+  {
+   "id": "pro_hotel_change",
+   "topic": "hotel",
+   "darija": "Bghit nbeddel l-bit.",
+   "arabic": "بغيت نبدل البيت.",
+   "arabic_reviewed": true,
+   "tr": {
+    "en": "I'd like to change rooms.",
+    "es": "Quiero cambiar de habitación.",
+    "fr": "Je voudrais changer de chambre.",
+    "pt": "Queria mudar de quarto.",
+    "de": "Ich möchte das Zimmer wechseln."
+   },
+   "pron": {
+    "en": "b-GHEET n-BED-del el-BEET.",
+    "es": "b-RIT n-BÉD-del el-BIT.",
+    "fr": "b-RHIT n-BÈD-dèl el-BIT.",
+    "pt": "b-RRÍT n-BÉD-del el-BÍT.",
+    "de": "b-RHIT n-BED-del el-BIT."
+   },
+   "reviewed": true,
+   "source": "youssef",
+   "pro": true
+  },
+  {
+   "id": "pro_hotel_checkout",
+   "topic": "hotel",
+   "darija": "Fuqash khassni nkhwi l-bit?",
+   "arabic": "فوقاش خاصني نخوي البيت؟",
+   "arabic_reviewed": true,
+   "tr": {
+    "en": "What time is check-out?",
+    "es": "¿A qué hora hay que dejar la habitación?",
+    "fr": "Je dois libérer la chambre à quelle heure ?",
+    "pt": "A que horas tenho de deixar o quarto?",
+    "de": "Wann muss ich das Zimmer räumen?"
+   },
+   "pron": {
+    "en": "foo-QAASH KHAS-nee n-KHWEE el-BEET?",
+    "es": "fu-KACH JÁS-ni n-JUÍ el-BIT?",
+    "fr": "fou-KACHE KHASS-ni n-KHOUI el-BIT ?",
+    "pt": "fu-KAX KHÁS-ni n-KHUÍ el-BÍT?",
+    "de": "fu-KAASCH CHAS-ni n-CHWI el-BIT?"
+   },
+   "reviewed": true,
+   "source": "youssef",
+   "pro": true
+  },
+  {
+   "id": "pro_hotel_leavebags",
+   "topic": "hotel",
+   "darija": "Wash ymken nkhelli l-bagaj hna?",
+   "arabic": "واش يمكن نخلي الباگاج هنا؟",
+   "arabic_reviewed": true,
+   "tr": {
+    "en": "Can I leave my luggage here?",
+    "es": "¿Puedo dejar el equipaje aquí?",
+    "fr": "Je peux laisser mes bagages ici ?",
+    "pt": "Posso deixar a bagagem aqui?",
+    "de": "Kann ich mein Gepäck hier lassen?"
+   },
+   "pron": {
+    "en": "wash YM-ken n-KHEL-lee el-ba-GAAJ H-NA?",
+    "es": "uach ÍM-ken n-JÉL-li el-ba-GACH J-NA?",
+    "fr": "ouach YM-kène n-KHÈL-li el-ba-GAJ H-NA ?",
+    "pt": "uax ÍM-ken n-KHÉL-li el-ba-GÁJ H-NA?",
+    "de": "wasch JM-ken n-CHEL-li el-ba-GAASCH H-NA?"
+   },
+   "reviewed": true,
+   "source": "youssef",
+   "pro": true
+  },
+  {
+   "id": "pro_hotel_ac",
+   "topic": "hotel",
+   "darija": "L-klima ma khddamash.",
+   "arabic": "الكليما ما خدّاماش.",
+   "arabic_reviewed": true,
+   "tr": {
+    "en": "The AC doesn't work.",
+    "es": "El aire acondicionado no funciona.",
+    "fr": "La clim ne marche pas.",
+    "pt": "O ar condicionado não funciona.",
+    "de": "Die Klimaanlage funktioniert nicht."
+   },
+   "pron": {
+    "en": "el-klee-MA ma khed-DAA-mash.",
+    "es": "el-kli-MA ma jed-DÁ-mach.",
+    "fr": "el-kli-MA ma khèd-DA-mache.",
+    "pt": "el-kli-MA ma khed-DÁ-max.",
+    "de": "el-kli-MA ma ched-DAA-masch."
+   },
+   "reviewed": true,
+   "source": "youssef",
+   "pro": true
+  },
+  {
+   "id": "pro_hotel_towel",
+   "topic": "hotel",
+   "darija": "Bghit wahed l-fouta khra.",
+   "arabic": "بغيت واحد الفوطة خرى.",
+   "arabic_reviewed": true,
+   "tr": {
+    "en": "I'd like another towel.",
+    "es": "Quiero otra toalla.",
+    "fr": "Je voudrais une autre serviette.",
+    "pt": "Queria outra toalha.",
+    "de": "Ich hätte gern noch ein Handtuch."
+   },
+   "pron": {
+    "en": "b-GHEET WAA-hed el-FOO-ta KH-RA.",
+    "es": "b-RIT UA-jed el-FÚ-ta J-RA.",
+    "fr": "b-RHIT OUA-hed el-FOU-ta KH-RA.",
+    "pt": "b-RRÍT UA-hed el-FÚ-ta KH-RA.",
+    "de": "b-RHIT WAA-hed el-FU-ta CH-RA."
+   },
+   "reviewed": true,
+   "source": "youssef",
+   "pro": true
+  },
+  {
+   "id": "pro_hospital",
+   "topic": "emergency",
+   "darija": "Fin kayn s-sbitar?",
+   "arabic": "فين كاين السبيطار؟",
+   "arabic_reviewed": true,
+   "tr": {
+    "en": "Where is the hospital?",
+    "es": "¿Dónde está el hospital?",
+    "fr": "Où est l'hôpital ?",
+    "pt": "Onde é o hospital?",
+    "de": "Wo ist das Krankenhaus?"
+   },
+   "pron": {
+    "en": "FEEN KAYN es-sbee-TAAR?",
+    "es": "FIN KÁIN es-sbi-TAR?",
+    "fr": "FINE KAÏNE es-sbi-TAR ?",
+    "pt": "FÍN KÁIN es-sbi-TÁR?",
+    "de": "FIN KAIN es-sbi-TAAR?"
+   },
+   "reviewed": true,
+   "source": "youssef",
+   "pro": true
+  },
+  {
+   "id": "pro_headache",
+   "topic": "emergency",
+   "darija": "Kaderni rasi.",
+   "arabic": "كيضرني راسي.",
+   "arabic_reviewed": true,
+   "tr": {
+    "en": "I have a headache.",
+    "es": "Me duele la cabeza.",
+    "fr": "J'ai mal à la tête.",
+    "pt": "Dói-me a cabeça.",
+    "de": "Ich habe Kopfschmerzen."
+   },
+   "pron": {
+    "en": "ka-DER-nee RAA-see.",
+    "es": "ka-DÉR-ni RA-si.",
+    "fr": "ka-DÈR-ni RA-si.",
+    "pt": "ka-DÉR-ni RA-si.",
+    "de": "ka-DER-ni RAA-si."
+   },
+   "reviewed": true,
+   "source": "youssef",
+   "pro": true
+  },
+  {
+   "id": "pro_stomach",
+   "topic": "emergency",
+   "darija": "Kaderni kershi.",
+   "arabic": "كيضرني كرشي.",
+   "arabic_reviewed": true,
+   "tr": {
+    "en": "I have a stomach ache.",
+    "es": "Me duele el estómago.",
+    "fr": "J'ai mal au ventre.",
+    "pt": "Dói-me a barriga.",
+    "de": "Ich habe Bauchschmerzen."
+   },
+   "pron": {
+    "en": "ka-DER-nee KER-shee.",
+    "es": "ka-DÉR-ni KÉR-chi.",
+    "fr": "ka-DÈR-ni KÈR-chi.",
+    "pt": "ka-DÉR-ni KÉR-xi.",
+    "de": "ka-DER-ni KER-schi."
+   },
+   "reviewed": true,
+   "source": "youssef",
+   "pro": true
+  },
+  {
+   "id": "pro_fever",
+   "topic": "emergency",
+   "darija": "3endi s-skhana.",
+   "arabic": "عندي السخانة.",
+   "arabic_reviewed": true,
+   "tr": {
+    "en": "I have a fever.",
+    "es": "Tengo fiebre.",
+    "fr": "J'ai de la fièvre.",
+    "pt": "Tenho febre.",
+    "de": "Ich habe Fieber."
+   },
+   "pron": {
+    "en": "AN-dee es-SKHAA-na.",
+    "es": "ÁN-di es-SJA-na.",
+    "fr": "ANE-di es-SKHA-na.",
+    "pt": "ÁN-di es-SKHA-na.",
+    "de": "AN-di es-SCHAA-na."
+   },
+   "reviewed": true,
+   "source": "youssef",
+   "pro": true
+  },
+  {
+   "id": "pro_medicine",
+   "topic": "emergency",
+   "darija": "Bghit dwa dyal…",
+   "arabic": "بغيت دوا ديال…",
+   "arabic_reviewed": true,
+   "tr": {
+    "en": "I need medicine for…",
+    "es": "Necesito un medicamento para…",
+    "fr": "J'ai besoin d'un médicament pour…",
+    "pt": "Preciso de um medicamento para…",
+    "de": "Ich brauche ein Medikament gegen…"
+   },
+   "pron": {
+    "en": "b-GHEET d-WA dyal…",
+    "es": "b-RIT d-UA diál…",
+    "fr": "b-RHIT d-OUA diyal…",
+    "pt": "b-RRÍT d-UA diál…",
+    "de": "b-RHIT d-WA djal…"
+   },
+   "reviewed": true,
+   "source": "youssef",
+   "pro": true
+  },
+  {
+   "id": "pro_phone_stolen",
+   "topic": "emergency",
+   "darija": "Sreqo liya l-portable.",
+   "arabic": "سرقو ليا البورطابل.",
+   "arabic_reviewed": true,
+   "tr": {
+    "en": "My phone was stolen.",
+    "es": "Me han robado el móvil.",
+    "fr": "On m'a volé mon téléphone.",
+    "pt": "Roubaram-me o telemóvel.",
+    "de": "Mein Handy wurde gestohlen."
+   },
+   "pron": {
+    "en": "s-RE-qoo LEE-ya el-por-TAA-bl.",
+    "es": "s-RÉ-ku LÍ-ia el-por-TA-bl.",
+    "fr": "s-RÈ-kou LI-ya el-por-TA-bl.",
+    "pt": "s-RÉ-ku LÍ-ia el-por-TÁ-bl.",
+    "de": "s-RE-ku LI-ja el-por-TAA-bl."
+   },
+   "reviewed": true,
+   "source": "youssef",
+   "pro": true
+  },
+  {
+   "id": "pro_embassy",
+   "topic": "emergency",
+   "darija": "Bghit n3eyyet l-sefara dyali.",
+   "arabic": "بغيت نعيط للسفارة ديالي.",
+   "arabic_reviewed": true,
+   "tr": {
+    "en": "I want to call my embassy.",
+    "es": "Quiero llamar a mi embajada.",
+    "fr": "Je veux appeler mon ambassade.",
+    "pt": "Quero ligar para a minha embaixada.",
+    "de": "Ich möchte meine Botschaft anrufen."
+   },
+   "pron": {
+    "en": "b-GHEET n-AY-yet les-se-FAA-ra dya-LEE.",
+    "es": "b-RIT n-ÁI-iet les-se-FA-ra dia-LI.",
+    "fr": "b-RHIT n-AÏ-yèt lès-sè-FA-ra dia-LI.",
+    "pt": "b-RRÍT n-ÁI-iet les-se-FA-ra dia-LÍ.",
+    "de": "b-RHIT n-AI-jet les-se-FAA-ra dja-LI."
+   },
+   "reviewed": true,
+   "source": "youssef",
+   "pro": true
+  },
+  {
+   "id": "pro_weather_tomorrow",
+   "topic": "time",
+   "darija": "Kifash ghadi ykun l-jaw ghedda?",
+   "arabic": "كيفاش غادي يكون الجو غدا؟",
+   "arabic_reviewed": true,
+   "tr": {
+    "en": "What's the weather tomorrow?",
+    "es": "¿Qué tiempo hará mañana?",
+    "fr": "Il fera quel temps demain ?",
+    "pt": "Como vai estar o tempo amanhã?",
+    "de": "Wie wird das Wetter morgen?"
+   },
+   "pron": {
+    "en": "kee-FAASH GHAA-dee y-KOON el-JAW GHED-da?",
+    "es": "ki-FACH RA-di i-KUN el-YAU RÉD-da?",
+    "fr": "ki-FACHE RHA-di y-KOUN el-JAO RHÈD-da ?",
+    "pt": "ki-FAX RRA-di i-KÚN el-JÁU RRÉD-da?",
+    "de": "ki-FAASCH RHAA-di j-KUN el-DSCHAU RHED-da?"
+   },
+   "reviewed": true,
+   "source": "youssef",
+   "pro": true
+  },
+  {
+   "id": "pro_rain",
+   "topic": "time",
+   "darija": "Wash ghadi tsebb sh-shta?",
+   "arabic": "واش غادي تصب الشتا؟",
+   "arabic_reviewed": true,
+   "tr": {
+    "en": "Is it going to rain?",
+    "es": "¿Va a llover?",
+    "fr": "Il va pleuvoir ?",
+    "pt": "Vai chover?",
+    "de": "Wird es regnen?"
+   },
+   "pron": {
+    "en": "wash GHAA-dee t-SEBB esh-SHTA?",
+    "es": "uach RA-di t-SEB ech-CHTA?",
+    "fr": "ouach RHA-di t-SÈBB èch-CHTA ?",
+    "pt": "uax RRA-di t-SÉB ex-XTA?",
+    "de": "wasch RHAA-di t-SEBB esch-SCHTA?"
+   },
+   "reviewed": true,
+   "source": "youssef",
+   "pro": true
+  },
+  {
+   "id": "pro_hot",
+   "topic": "time",
+   "darija": "L-hal skhun bezzaf.",
+   "arabic": "الحال سخون بزاف.",
+   "arabic_reviewed": true,
+   "tr": {
+    "en": "It's very hot.",
+    "es": "Hace mucho calor.",
+    "fr": "Il fait très chaud.",
+    "pt": "Está muito calor.",
+    "de": "Es ist sehr heiß."
+   },
+   "pron": {
+    "en": "el-HAAL s-KHOON bez-ZAAF.",
+    "es": "el-JAL s-JUN bez-ZAF.",
+    "fr": "el-HAL s-KHOUN bez-ZAF.",
+    "pt": "el-HAL s-KHÚN bez-ZAF.",
+    "de": "el-HAAL s-CHUN bes-SAAF."
+   },
+   "reviewed": true,
+   "source": "youssef",
+   "pro": true
+  },
+  {
+   "id": "pro_cold",
+   "topic": "time",
+   "darija": "L-hal bared.",
+   "arabic": "الحال بارد.",
+   "arabic_reviewed": true,
+   "tr": {
+    "en": "It's cold.",
+    "es": "Hace frío.",
+    "fr": "Il fait froid.",
+    "pt": "Está frio.",
+    "de": "Es ist kalt."
+   },
+   "pron": {
+    "en": "el-HAAL BAA-red.",
+    "es": "el-JAL BA-red.",
+    "fr": "el-HAL BA-rèd.",
+    "pt": "el-HAL BA-red.",
+    "de": "el-HAAL BAA-red."
+   },
+   "reviewed": true,
+   "source": "youssef",
+   "pro": true
+  },
+  {
+   "id": "pro_first_morocco",
+   "topic": "greetings",
+   "darija": "Hadi awwel merra f l-Meghrib.",
+   "arabic": "هادي أول مرة فالمغرب.",
+   "arabic_reviewed": true,
+   "tr": {
+    "en": "It's my first time in Morocco.",
+    "es": "Es mi primera vez en Marruecos.",
+    "fr": "C'est ma première fois au Maroc.",
+    "pt": "É a minha primeira vez em Marrocos.",
+    "de": "Ich bin zum ersten Mal in Marokko."
+   },
+   "pron": {
+    "en": "HAA-dee AW-wel MER-ra fel-MEGH-rib.",
+    "es": "JA-di AU-uel MÉR-ra fel-MÉR-rib.",
+    "fr": "HA-di AO-ouel MÈR-ra fel-MÈRH-rib.",
+    "pt": "HA-di ÁU-uel MÉR-ra fel-MÉRR-rib.",
+    "de": "HAA-di AU-wel MER-ra fel-MERH-rib."
+   },
+   "reviewed": true,
+   "source": "youssef",
+   "pro": true
   }
  ]
 }
