@@ -488,6 +488,469 @@
    "reviewed": true,
    "source": "youssef",
    "pro": true
+  },
+  {
+   "id": "pro_cafe_nusnus",
+   "topic": "cafe",
+   "darija": "Qahwa nss nss, afak.",
+   "arabic": "قهوة نص نص، عافاك.",
+   "arabic_reviewed": true,
+   "tr": {
+    "en": "Coffee with half milk, please.",
+    "es": "Un café cortado (mitad leche), por favor.",
+    "fr": "Un café moitié lait, s'il vous plaît.",
+    "pt": "Um café meio de leite, por favor.",
+    "de": "Einen Kaffee halb mit Milch, bitte."
+   },
+   "pron": {
+    "en": "QAH-wa NOSS NOSS, AA-fak.",
+    "es": "KÁJ-ua NOS NOS, AA-fak.",
+    "fr": "KAH-oua NOSS NOSS, AA-fak.",
+    "pt": "KÁH-ua NÓS NÓS, AA-fak.",
+    "de": "KAH-wa NOSS NOSS, AA-fak."
+   },
+   "reviewed": true,
+   "source": "youssef",
+   "pro": true
+  },
+  {
+   "id": "pro_cafe_black",
+   "topic": "cafe",
+   "darija": "Qahwa kehla.",
+   "arabic": "قهوة كحلة.",
+   "arabic_reviewed": true,
+   "tr": {
+    "en": "Black coffee.",
+    "es": "Café solo.",
+    "fr": "Café noir.",
+    "pt": "Café simples (sem leite).",
+    "de": "Schwarzer Kaffee."
+   },
+   "pron": {
+    "en": "QAH-wa KEH-la.",
+    "es": "KÁJ-ua KÉJ-la.",
+    "fr": "KAH-oua KÈH-la.",
+    "pt": "KÁH-ua KÉH-la.",
+    "de": "KAH-wa KEH-la."
+   },
+   "reviewed": true,
+   "source": "youssef",
+   "pro": true
+  },
+  {
+   "id": "pro_cafe_oj",
+   "topic": "cafe",
+   "darija": "Wahed l-3assir dyal l-limun.",
+   "arabic": "واحد العصير ديال الليمون.",
+   "arabic_reviewed": true,
+   "tr": {
+    "en": "An orange juice.",
+    "es": "Un zumo de naranja.",
+    "fr": "Un jus d'orange.",
+    "pt": "Um sumo de laranja.",
+    "de": "Einen Orangensaft."
+   },
+   "pron": {
+    "en": "WAA-hed el-a-SEER dyal el-lee-MOON.",
+    "es": "UA-jed el-a-SIR diál el-li-MÚN.",
+    "fr": "OUA-hed el-a-SIR diyal el-li-MOUN.",
+    "pt": "UA-hed el-a-SÍR diál el-li-MÚN.",
+    "de": "WAA-hed el-a-SIR djal el-li-MUN."
+   },
+   "reviewed": true,
+   "source": "youssef",
+   "pro": true,
+   "note": {
+    "en": "In Morocco, “limun” means orange, not lemon.",
+    "es": "En Marruecos, “limun” es naranja, no limón.",
+    "fr": "Au Maroc, « limun » veut dire orange, pas citron.",
+    "pt": "Em Marrocos, “limun” é laranja, não limão.",
+    "de": "In Marokko heißt „limun“ Orange, nicht Zitrone."
+   }
+  },
+  {
+   "id": "pro_cafe_milk",
+   "topic": "cafe",
+   "darija": "Shwiya d l-hlib, afak.",
+   "arabic": "شوية د الحليب، عافاك.",
+   "arabic_reviewed": true,
+   "tr": {
+    "en": "A little milk, please.",
+    "es": "Un poco de leche, por favor.",
+    "fr": "Un peu de lait, s'il vous plaît.",
+    "pt": "Um pouco de leite, por favor.",
+    "de": "Ein bisschen Milch, bitte."
+   },
+   "pron": {
+    "en": "SHWEE-ya d-el-H-LEEB, AA-fak.",
+    "es": "CHUÍ-ia d-el-J-LIB, AA-fak.",
+    "fr": "CHOUI-ya d-el-H-LIB, AA-fak.",
+    "pt": "XUÍ-ia d-el-H-LÍB, AA-fak.",
+    "de": "SCHWI-ja d-el-H-LIB, AA-fak."
+   },
+   "reviewed": true,
+   "source": "youssef",
+   "pro": true
+  },
+  {
+   "id": "pro_cafe_noice",
+   "topic": "cafe",
+   "darija": "Bla t-telj, afak.",
+   "arabic": "بلا الثلج، عافاك.",
+   "arabic_reviewed": true,
+   "tr": {
+    "en": "No ice, please.",
+    "es": "Sin hielo, por favor.",
+    "fr": "Sans glaçons, s'il vous plaît.",
+    "pt": "Sem gelo, por favor.",
+    "de": "Ohne Eis, bitte."
+   },
+   "pron": {
+    "en": "b-LA et-TELJ, AA-fak.",
+    "es": "b-LA et-TELY, AA-fak.",
+    "fr": "b-LA et-TÈLJ, AA-fak.",
+    "pt": "b-LA et-TÉLJ, AA-fak.",
+    "de": "b-LA et-TELDSCH, AA-fak."
+   },
+   "reviewed": true,
+   "source": "youssef",
+   "pro": true
+  },
+  {
+   "id": "pro_food_table2",
+   "topic": "cafe",
+   "darija": "Bghit tabla l-jouj.",
+   "arabic": "بغيت طابلة لجوج.",
+   "arabic_reviewed": true,
+   "tr": {
+    "en": "A table for two.",
+    "es": "Una mesa para dos.",
+    "fr": "Une table pour deux.",
+    "pt": "Uma mesa para dois.",
+    "de": "Einen Tisch für zwei."
+   },
+   "pron": {
+    "en": "b-GHEET TAAB-la l-JOOJ.",
+    "es": "b-RIT TÁB-la l-YUY.",
+    "fr": "b-RHIT TAB-la l-JOUJ.",
+    "pt": "b-RRÍT TÁB-la l-JÚJ.",
+    "de": "b-RHIT TAAB-la l-DSCHUUDSCH."
+   },
+   "reviewed": true,
+   "source": "youssef",
+   "pro": true
+  },
+  {
+   "id": "pro_food_outside",
+   "topic": "cafe",
+   "darija": "Wash kayna shi blassa barra?",
+   "arabic": "واش كاينة شي بلاصة برا؟",
+   "arabic_reviewed": true,
+   "tr": {
+    "en": "Is there a seat outside?",
+    "es": "¿Hay sitio fuera?",
+    "fr": "Il y a une place en terrasse ?",
+    "pt": "Há lugar lá fora?",
+    "de": "Gibt es einen Platz draußen?"
+   },
+   "pron": {
+    "en": "wash KAY-na shee b-LAS-sa BAR-ra?",
+    "es": "uach KÁI-na chi b-LÁS-sa BÁR-ra?",
+    "fr": "ouach KAÏ-na chi b-LAS-sa BAR-ra ?",
+    "pt": "uax KÁI-na xi b-LÁS-sa BÁR-ra?",
+    "de": "wasch KAI-na schi b-LAS-sa BAR-ra?"
+   },
+   "reviewed": true,
+   "source": "youssef",
+   "pro": true
+  },
+  {
+   "id": "pro_food_recommend",
+   "topic": "cafe",
+   "darija": "Shnu katnsehni nakol?",
+   "arabic": "شنو كتنصحني ناكل؟",
+   "arabic_reviewed": true,
+   "tr": {
+    "en": "What do you recommend?",
+    "es": "¿Qué me recomienda?",
+    "fr": "Qu'est-ce que vous me conseillez ?",
+    "pt": "O que me recomenda?",
+    "de": "Was empfehlen Sie mir?"
+   },
+   "pron": {
+    "en": "SHNOO kat-n-SEH-nee NAA-kol?",
+    "es": "CHNU kat-n-SÉJ-ni NA-kol?",
+    "fr": "CHNOU kat-n-SÈH-ni NA-kol ?",
+    "pt": "XNU kat-n-SÉH-ni NA-kol?",
+    "de": "SCHNU kat-n-SEH-ni NAA-kol?"
+   },
+   "reviewed": true,
+   "source": "youssef",
+   "pro": true
+  },
+  {
+   "id": "pro_food_harira",
+   "topic": "cafe",
+   "darija": "Wash kayna l-harira?",
+   "arabic": "واش كاينة الحريرة؟",
+   "arabic_reviewed": true,
+   "tr": {
+    "en": "Do you have harira (soup)?",
+    "es": "¿Hay harira (sopa)?",
+    "fr": "Vous avez de la harira (soupe) ?",
+    "pt": "Há harira (sopa)?",
+    "de": "Gibt es Harira (Suppe)?"
+   },
+   "pron": {
+    "en": "wash KAY-na el-ha-REE-ra?",
+    "es": "uach KÁI-na el-ja-RI-ra?",
+    "fr": "ouach KAÏ-na el-ha-RI-ra ?",
+    "pt": "uax KÁI-na el-ha-RÍ-ra?",
+    "de": "wasch KAI-na el-ha-RI-ra?"
+   },
+   "reviewed": true,
+   "source": "youssef",
+   "pro": true
+  },
+  {
+   "id": "pro_food_msemmen",
+   "topic": "cafe",
+   "darija": "Wahed l-msemmen, afak.",
+   "arabic": "واحد المسمن، عافاك.",
+   "arabic_reviewed": true,
+   "tr": {
+    "en": "One msemmen (flatbread), please.",
+    "es": "Un msemmen (crepe), por favor.",
+    "fr": "Un msemmen (crêpe feuilletée), s'il vous plaît.",
+    "pt": "Um msemmen (crepe), por favor.",
+    "de": "Ein Msemmen (Fladenbrot), bitte."
+   },
+   "pron": {
+    "en": "WAA-hed el-m-SEM-men, AA-fak.",
+    "es": "UA-jed el-m-SÉM-men, AA-fak.",
+    "fr": "OUA-hed el-m-SÈM-mène, AA-fak.",
+    "pt": "UA-hed el-m-SÉM-men, AA-fak.",
+    "de": "WAA-hed el-m-SEM-men, AA-fak."
+   },
+   "reviewed": true,
+   "source": "youssef",
+   "pro": true
+  },
+  {
+   "id": "pro_food_bread",
+   "topic": "cafe",
+   "darija": "Shwiya d l-khobz, afak.",
+   "arabic": "شوية د الخبز، عافاك.",
+   "arabic_reviewed": true,
+   "tr": {
+    "en": "Some bread, please.",
+    "es": "Un poco de pan, por favor.",
+    "fr": "Un peu de pain, s'il vous plaît.",
+    "pt": "Um pouco de pão, por favor.",
+    "de": "Etwas Brot, bitte."
+   },
+   "pron": {
+    "en": "SHWEE-ya d-el-KHOBZ, AA-fak.",
+    "es": "CHUÍ-ia d-el-JOBZ, AA-fak.",
+    "fr": "CHOUI-ya d-el-KHOBZ, AA-fak.",
+    "pt": "XUÍ-ia d-el-KHÓBZ, AA-fak.",
+    "de": "SCHWI-ja d-el-CHOBS, AA-fak."
+   },
+   "reviewed": true,
+   "source": "youssef",
+   "pro": true
+  },
+  {
+   "id": "pro_food_nofish",
+   "topic": "cafe",
+   "darija": "Ma kanakoulsh l-hut.",
+   "arabic": "ما كناكلش الحوت.",
+   "arabic_reviewed": true,
+   "tr": {
+    "en": "I don't eat fish.",
+    "es": "No como pescado.",
+    "fr": "Je ne mange pas de poisson.",
+    "pt": "Não como peixe.",
+    "de": "Ich esse keinen Fisch."
+   },
+   "pron": {
+    "en": "ma ka-na-KOOLSH el-HOOT.",
+    "es": "ma ka-na-KULCH el-JUT.",
+    "fr": "ma ka-na-KOULCH el-HOUT.",
+    "pt": "ma ka-na-KÚLX el-HÚT.",
+    "de": "ma ka-na-KULSCH el-HUUT."
+   },
+   "reviewed": true,
+   "source": "youssef",
+   "pro": true
+  },
+  {
+   "id": "pro_food_allergy",
+   "topic": "cafe",
+   "darija": "3endi l-hassasiya mn…",
+   "arabic": "عندي الحساسية من…",
+   "arabic_reviewed": true,
+   "tr": {
+    "en": "I'm allergic to…",
+    "es": "Soy alérgico a…",
+    "fr": "Je suis allergique à…",
+    "pt": "Sou alérgico a…",
+    "de": "Ich bin allergisch gegen…"
+   },
+   "pron": {
+    "en": "AN-dee el-has-sa-SEE-ya men…",
+    "es": "ÁN-di el-jas-sa-SÍ-ia men…",
+    "fr": "ANE-di el-has-sa-SI-ya mène…",
+    "pt": "ÁN-di el-has-sa-SÍ-ia men…",
+    "de": "AN-di el-has-sa-SI-ja men…"
+   },
+   "reviewed": true,
+   "source": "youssef",
+   "pro": true
+  },
+  {
+   "id": "pro_food_notordered",
+   "topic": "cafe",
+   "darija": "Ma tlebtsh hadi.",
+   "arabic": "ما طلبتش هادي.",
+   "arabic_reviewed": true,
+   "tr": {
+    "en": "I didn't order this.",
+    "es": "No he pedido esto.",
+    "fr": "Je n'ai pas commandé ça.",
+    "pt": "Não pedi isto.",
+    "de": "Das habe ich nicht bestellt."
+   },
+   "pron": {
+    "en": "ma t-LEBTSH HAA-dee.",
+    "es": "ma t-LÉBCH JA-di.",
+    "fr": "ma t-LÈBTCH HA-di.",
+    "pt": "ma t-LÉBX HA-di.",
+    "de": "ma t-LEBTSCH HAA-di."
+   },
+   "reviewed": true,
+   "source": "youssef",
+   "pro": true
+  },
+  {
+   "id": "pro_food_cold",
+   "topic": "cafe",
+   "darija": "Had l-makla barda.",
+   "arabic": "هاد الماكلة باردة.",
+   "arabic_reviewed": true,
+   "tr": {
+    "en": "This food is cold.",
+    "es": "Esta comida está fría.",
+    "fr": "Ce plat est froid.",
+    "pt": "Esta comida está fria.",
+    "de": "Das Essen ist kalt."
+   },
+   "pron": {
+    "en": "HAAD el-MAAK-la BAR-da.",
+    "es": "JAD el-MÁK-la BÁR-da.",
+    "fr": "HAD el-MAK-la BAR-da.",
+    "pt": "HAD el-MÁK-la BÁR-da.",
+    "de": "HAAD el-MAAK-la BAR-da."
+   },
+   "reviewed": true,
+   "source": "youssef",
+   "pro": true
+  },
+  {
+   "id": "pro_food_washhands",
+   "topic": "cafe",
+   "darija": "Fin kayn l-lavabo?",
+   "arabic": "فين كاين اللافابو؟",
+   "arabic_reviewed": true,
+   "tr": {
+    "en": "Where can I wash my hands?",
+    "es": "¿Dónde puedo lavarme las manos?",
+    "fr": "Où est le lavabo ?",
+    "pt": "Onde posso lavar as mãos?",
+    "de": "Wo kann ich mir die Hände waschen?"
+   },
+   "pron": {
+    "en": "FEEN KAYN el-la-va-BOH?",
+    "es": "FIN KÁIN el-la-va-BÓ?",
+    "fr": "FINE KAÏNE el-la-va-BO ?",
+    "pt": "FÍN KÁIN el-la-va-BÔ?",
+    "de": "FIN KAIN el-la-wa-BOO?"
+   },
+   "reviewed": true,
+   "source": "youssef",
+   "pro": true
+  },
+  {
+   "id": "pro_food_takeaway",
+   "topic": "cafe",
+   "darija": "Bghit ndiha m3aya.",
+   "arabic": "بغيت نديها معايا.",
+   "arabic_reviewed": true,
+   "tr": {
+    "en": "I want it to take away.",
+    "es": "Para llevar, por favor.",
+    "fr": "C'est à emporter.",
+    "pt": "É para levar.",
+    "de": "Zum Mitnehmen, bitte."
+   },
+   "pron": {
+    "en": "b-GHEET n-DEE-ha m-AA-ya.",
+    "es": "b-RIT n-DÍ-ja m-Á-ia.",
+    "fr": "b-RHIT n-DI-ha m-A-ya.",
+    "pt": "b-RRÍT n-DÍ-ha m-Á-ia.",
+    "de": "b-RHIT n-DI-ha m-AA-ja."
+   },
+   "reviewed": true,
+   "source": "youssef",
+   "pro": true
+  },
+  {
+   "id": "pro_food_service",
+   "topic": "cafe",
+   "darija": "Wash s-servis dakhel?",
+   "arabic": "واش السيرفيس داخل؟",
+   "arabic_reviewed": true,
+   "tr": {
+    "en": "Is service included?",
+    "es": "¿El servicio está incluido?",
+    "fr": "Le service est compris ?",
+    "pt": "O serviço está incluído?",
+    "de": "Ist die Bedienung inbegriffen?"
+   },
+   "pron": {
+    "en": "wash es-ser-VEES DAA-khel?",
+    "es": "uach es-ser-VÍS DA-jel?",
+    "fr": "ouach es-sèr-VISS DA-khèl ?",
+    "pt": "uax es-ser-VÍS DA-khel?",
+    "de": "wasch es-ser-WIS DAA-chel?"
+   },
+   "reviewed": true,
+   "source": "youssef",
+   "pro": true
+  },
+  {
+   "id": "pro_food_alldelicious",
+   "topic": "cafe",
+   "darija": "Kolshi kan bnin, shukran!",
+   "arabic": "كلشي كان بنين، شكرا!",
+   "arabic_reviewed": true,
+   "tr": {
+    "en": "Everything was delicious, thanks!",
+    "es": "¡Todo estaba buenísimo, gracias!",
+    "fr": "Tout était délicieux, merci !",
+    "pt": "Estava tudo delicioso, obrigado!",
+    "de": "Alles war sehr lecker, danke!"
+   },
+   "pron": {
+    "en": "KOL-shee KAAN b-NEEN, SHOOK-ran!",
+    "es": "KÓL-chi KAN b-NIN, CHÚK-ran!",
+    "fr": "KOL-chi KANE b-NINE, CHOUK-rane !",
+    "pt": "KÓL-xi KÁN b-NÍN, XÚK-ran!",
+    "de": "KOL-schi KAAN b-NIN, SCHUK-ran!"
+   },
+   "reviewed": true,
+   "source": "youssef",
+   "pro": true
   }
  ]
 }
