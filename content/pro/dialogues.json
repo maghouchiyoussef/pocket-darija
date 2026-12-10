@@ -361,6 +361,172 @@
      }
     }
    ]
+  },
+  {
+   "id": "dlg_cafe",
+   "topic": "cafe",
+   "darija_reviewed": true,
+   "title": {
+    "en": "At the café",
+    "es": "En el café",
+    "fr": "Au café",
+    "pt": "No café",
+    "de": "Im Café"
+   },
+   "lines": [
+    {
+     "who": "local",
+     "darija": "Merhba! Shnu bghiti?",
+     "arabic": "مرحبا! شنو بغيتي؟",
+     "tr": {
+      "en": "Welcome! What would you like?",
+      "es": "¡Bienvenido! ¿Qué desea?",
+      "fr": "Bienvenue ! Vous désirez ?",
+      "pt": "Bem-vindo! O que deseja?",
+      "de": "Willkommen! Was möchten Sie?"
+     },
+     "pron": {
+      "en": "mer-HBA! SHNOO b-GHEE-tee?",
+      "es": "mer-HBA! CHNU b-RI-ti?",
+      "fr": "mer-HBA ! CHNOU b-RHI-ti ?",
+      "pt": "mer-HBA! XNU b-RRÍ-ti?",
+      "de": "mer-HBA! SCHNU b-RHI-ti?"
+     }
+    },
+    {
+     "who": "tourist",
+     "darija": "Wahed atay b n3na3, afak.",
+     "arabic": "واحد أتاي بالنعناع، عافاك.",
+     "tr": {
+      "en": "One mint tea, please.",
+      "es": "Un té con hierbabuena, por favor.",
+      "fr": "Un thé à la menthe, s'il vous plaît.",
+      "pt": "Um chá de menta, por favor.",
+      "de": "Einen Minztee, bitte."
+     },
+     "pron": {
+      "en": "WAA-hed a-TAAY b-na-NAA, AA-fak.",
+      "es": "UA-jed a-TÁI b-na-NÁ, AA-fak.",
+      "fr": "OUA-hed a-TAÏ b-na-NA, AA-fak.",
+      "pt": "UA-hed a-TÁI b-na-NÁ, AA-fak.",
+      "de": "WAA-hed a-TAAI b-na-NAA, AA-fak."
+     }
+    },
+    {
+     "who": "local",
+     "darija": "Bghiti shi haja takulha?",
+     "arabic": "بغيتي شي حاجة تاكلها؟",
+     "tr": {
+      "en": "Would you like something to eat?",
+      "es": "¿Quiere algo de comer?",
+      "fr": "Vous voulez manger quelque chose ?",
+      "pt": "Quer alguma coisa para comer?",
+      "de": "Möchten Sie etwas essen?"
+     },
+     "pron": {
+      "en": "b-GHEE-tee shee HAA-ja TAA-kul-ha?",
+      "es": "b-RI-ti chi JA-ya TA-kul-ja?",
+      "fr": "b-RHI-ti chi HA-ja TA-koul-ha ?",
+      "pt": "b-RRÍ-ti xi HA-ja TA-kul-ha?",
+      "de": "b-RHI-ti schi HAA-dscha TAA-kul-ha?"
+     }
+    },
+    {
+     "who": "tourist",
+     "darija": "Ah. Shnu kayn l-yum?",
+     "arabic": "آه. شنو كاين اليوم؟",
+     "tr": {
+      "en": "Yes. What do you have today?",
+      "es": "Sí. ¿Qué hay hoy?",
+      "fr": "Oui. Qu'est-ce qu'il y a aujourd'hui ?",
+      "pt": "Sim. O que há hoje?",
+      "de": "Ja. Was gibt es heute?"
+     },
+     "pron": {
+      "en": "aah. SHNOO KAYN el-YOOM?",
+      "es": "a. CHNU KÁIN el-YUM?",
+      "fr": "a. CHNOU KAÏNE el-YOUM ?",
+      "pt": "a. XNU KÁIN el-YÚM?",
+      "de": "aa. SCHNU KAIN el-JUUM?"
+     }
+    },
+    {
+     "who": "local",
+     "darija": "Kayn tajine d d-djaj w l-hut.",
+     "arabic": "كاين طاجين د الدجاج والحوت.",
+     "tr": {
+      "en": "There's chicken tajine and fish.",
+      "es": "Hay tajín de pollo y pescado.",
+      "fr": "Il y a un tajine au poulet et du poisson.",
+      "pt": "Há tajine de frango e peixe.",
+      "de": "Es gibt Hähnchen-Tajine und Fisch."
+     },
+     "pron": {
+      "en": "KAYN ta-JEEN d-ed-JAAJ wel-HOOT.",
+      "es": "KÁIN ta-YÍN d-ed-YAY uel-JUT.",
+      "fr": "KAÏNE ta-JINE d-ed-JAJ ouel-HOUT.",
+      "pt": "KÁIN ta-JÍN d-ed-JÁJ uel-HÚT.",
+      "de": "KAIN ta-DSCHIN d-ed-DSCHAADSCH wel-HUUT."
+     }
+    },
+    {
+     "who": "tourist",
+     "darija": "Tajine d d-djaj, bla harr, afak.",
+     "arabic": "طاجين د الدجاج، بلا حار، عافاك.",
+     "tr": {
+      "en": "Chicken tajine, not spicy, please.",
+      "es": "Tajín de pollo, sin picante, por favor.",
+      "fr": "Le tajine au poulet, pas épicé, s'il vous plaît.",
+      "pt": "Tajine de frango, sem picante, por favor.",
+      "de": "Hähnchen-Tajine, nicht scharf, bitte."
+     },
+     "pron": {
+      "en": "ta-JEEN d-ed-JAAJ, b-LA HARR, AA-fak.",
+      "es": "ta-YÍN d-ed-YAY, b-LA JARR, AA-fak.",
+      "fr": "ta-JINE d-ed-JAJ, b-LA HARR, AA-fak.",
+      "pt": "ta-JÍN d-ed-JÁJ, b-LA HARR, AA-fak.",
+      "de": "ta-DSCHIN d-ed-DSCHAADSCH, b-LA HARR, AA-fak."
+     }
+    },
+    {
+     "who": "local",
+     "darija": "Wakha, daba yji.",
+     "arabic": "واخا، دابا يجي.",
+     "tr": {
+      "en": "OK, it's coming.",
+      "es": "Vale, ahora viene.",
+      "fr": "D'accord, ça arrive.",
+      "pt": "Está bem, já vem.",
+      "de": "Okay, kommt sofort."
+     },
+     "pron": {
+      "en": "WAA-kha, DAA-ba YJEE.",
+      "es": "UA-ja, DA-ba IYÍ.",
+      "fr": "OUA-kha, DA-ba YJI.",
+      "pt": "UA-kha, DA-ba IJÍ.",
+      "de": "WAA-cha, DAA-ba JDSCHI."
+     }
+    },
+    {
+     "who": "tourist",
+     "darija": "… L-hsab, afak.",
+     "arabic": "… الحساب، عافاك.",
+     "tr": {
+      "en": "… The bill, please.",
+      "es": "… La cuenta, por favor.",
+      "fr": "… L'addition, s'il vous plaît.",
+      "pt": "… A conta, por favor.",
+      "de": "… Die Rechnung, bitte."
+     },
+     "pron": {
+      "en": "… el-h-SAAB, AA-fak.",
+      "es": "… el-j-SAB, AA-fak.",
+      "fr": "… el-h-SAB, AA-fak.",
+      "pt": "… el-h-SÁB, AA-fak.",
+      "de": "… el-h-SAAB, AA-fak."
+     }
+    }
+   ]
   }
  ]
 }
