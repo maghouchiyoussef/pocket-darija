@@ -1490,6 +1490,500 @@
     "pt": "Peça sempre autorização antes de fotografar alguém.",
     "de": "Fragen Sie immer, bevor Sie Menschen fotografieren."
    }
+  },
+  {
+   "id": "pro_goodnight",
+   "topic": "greetings",
+   "darija": "Tsbah 3la khir.",
+   "arabic": "تصبح على خير.",
+   "arabic_reviewed": true,
+   "tr": {
+    "en": "Good night.",
+    "es": "Buenas noches.",
+    "fr": "Bonne nuit.",
+    "pt": "Boa noite.",
+    "de": "Gute Nacht."
+   },
+   "pron": {
+    "en": "ts-BAH a-la KHEER.",
+    "es": "ts-BAJ a-la JIR.",
+    "fr": "ts-BAH a-la KHIR.",
+    "pt": "ts-BAH a-la KHÍR.",
+    "de": "ts-BAH a-la CHIR."
+   },
+   "reviewed": true,
+   "source": "youssef",
+   "pro": true
+  },
+  {
+   "id": "pro_family",
+   "topic": "greetings",
+   "darija": "Kidayrin l-familya?",
+   "arabic": "كيدايرين الفاميلا؟",
+   "arabic_reviewed": true,
+   "tr": {
+    "en": "How's the family?",
+    "es": "¿Qué tal la familia?",
+    "fr": "Comment va la famille ?",
+    "pt": "Como está a família?",
+    "de": "Wie geht es der Familie?"
+   },
+   "pron": {
+    "en": "kee-DAY-reen el-fa-MEEL-ya?",
+    "es": "ki-DÁI-rin el-fa-MÍL-ia?",
+    "fr": "ki-DAÏ-rine el-fa-MIL-ia ?",
+    "pt": "ki-DÁI-rin el-fa-MÍL-ia?",
+    "de": "ki-DAI-rin el-fa-MIL-ja?"
+   },
+   "reviewed": true,
+   "source": "youssef",
+   "pro": true,
+   "note": {
+    "en": "You can also say “l-3a2ila” or “d-dar”.",
+    "es": "También se dice “l-3a2ila” o “d-dar”.",
+    "fr": "On dit aussi « l-3a2ila » ou « d-dar ».",
+    "pt": "Também se diz “l-3a2ila” ou “d-dar”.",
+    "de": "Man sagt auch „l-3a2ila“ oder „d-dar“."
+   }
+  },
+  {
+   "id": "pro_where_stay",
+   "topic": "greetings",
+   "darija": "Fin saken?",
+   "arabic": "فين ساكن؟",
+   "arabic_reviewed": true,
+   "tr": {
+    "en": "Where are you staying?",
+    "es": "¿Dónde se aloja?",
+    "fr": "Vous logez où ?",
+    "pt": "Onde está hospedado?",
+    "de": "Wo wohnen Sie?"
+   },
+   "pron": {
+    "en": "FEEN SAA-ken?",
+    "es": "FIN SA-ken?",
+    "fr": "FINE SA-kène ?",
+    "pt": "FÍN SA-ken?",
+    "de": "FIN SAA-ken?"
+   },
+   "reviewed": true,
+   "source": "youssef",
+   "pro": true
+  },
+  {
+   "id": "pro_stay_week",
+   "topic": "greetings",
+   "darija": "Ana saken f Tanja simana.",
+   "arabic": "أنا ساكن فطنجة سيمانة.",
+   "arabic_reviewed": true,
+   "tr": {
+    "en": "I'm staying in Tangier for a week.",
+    "es": "Me quedo en Tánger una semana.",
+    "fr": "Je reste à Tanger une semaine.",
+    "pt": "Fico em Tânger uma semana.",
+    "de": "Ich bleibe eine Woche in Tanger."
+   },
+   "pron": {
+    "en": "A-na SAA-ken f-TAN-ja see-MAA-na.",
+    "es": "A-na SA-ken f-TÁN-ya si-MA-na.",
+    "fr": "A-na SA-kène f-TANE-ja si-MA-na.",
+    "pt": "A-na SA-ken f-TÁN-ja si-MA-na.",
+    "de": "A-na SAA-ken f-TAN-dscha si-MAA-na."
+   },
+   "reviewed": true,
+   "source": "youssef",
+   "pro": true
+  },
+  {
+   "id": "pro_speak_little",
+   "topic": "greetings",
+   "darija": "Kanhder shwiya d d-darija.",
+   "arabic": "كنهضر شوية د الدارجة.",
+   "arabic_reviewed": true,
+   "tr": {
+    "en": "I speak a little Darija.",
+    "es": "Hablo un poco de dariya.",
+    "fr": "Je parle un peu darija.",
+    "pt": "Falo um pouco de darija.",
+    "de": "Ich spreche ein bisschen Darija."
+   },
+   "pron": {
+    "en": "kan-HDER SHWEE-ya d-ed-DAA-ri-ja.",
+    "es": "kan-JDER CHUÍ-ia d-ed-DA-ri-ya.",
+    "fr": "kane-HDÈR CHOUI-ya d-ed-DA-ri-ja.",
+    "pt": "kan-HDÉR XUÍ-ia d-ed-DA-ri-ja.",
+    "de": "kan-HDER SCHWI-ja d-ed-DAA-ri-dscha."
+   },
+   "reviewed": true,
+   "source": "youssef",
+   "pro": true
+  },
+  {
+   "id": "pro_speak_spanish",
+   "topic": "greetings",
+   "darija": "Wash kathder s-sbanyoliya?",
+   "arabic": "واش كتهضر السبنيولية؟",
+   "arabic_reviewed": true,
+   "tr": {
+    "en": "Do you speak Spanish?",
+    "es": "¿Habla español?",
+    "fr": "Vous parlez espagnol ?",
+    "pt": "Fala espanhol?",
+    "de": "Sprechen Sie Spanisch?"
+   },
+   "pron": {
+    "en": "wash kat-HDER es-sban-yo-LEE-ya?",
+    "es": "uach kat-JDER es-sban-io-LÍ-ia?",
+    "fr": "ouach kat-HDÈR es-sbane-yo-LI-ya ?",
+    "pt": "uax kat-HDÉR es-sban-io-LÍ-ia?",
+    "de": "wasch kat-HDER es-sban-jo-LI-ja?"
+   },
+   "reviewed": true,
+   "source": "youssef",
+   "pro": true
+  },
+  {
+   "id": "pro_repeat",
+   "topic": "greetings",
+   "darija": "3awed, afak.",
+   "arabic": "عاود، عافاك.",
+   "arabic_reviewed": true,
+   "tr": {
+    "en": "Say it again, please.",
+    "es": "Repítalo, por favor.",
+    "fr": "Répétez, s'il vous plaît.",
+    "pt": "Repita, por favor.",
+    "de": "Noch einmal, bitte."
+   },
+   "pron": {
+    "en": "AA-wed, AA-fak.",
+    "es": "Á-ued, AA-fak.",
+    "fr": "A-ouèd, AA-fak.",
+    "pt": "Á-ued, AA-fak.",
+    "de": "AA-wed, AA-fak."
+   },
+   "reviewed": true,
+   "source": "youssef",
+   "pro": true
+  },
+  {
+   "id": "pro_speak_slowly",
+   "topic": "greetings",
+   "darija": "Hder beshwiya, afak.",
+   "arabic": "هضر بشوية، عافاك.",
+   "arabic_reviewed": true,
+   "tr": {
+    "en": "Speak slowly, please.",
+    "es": "Hable despacio, por favor.",
+    "fr": "Parlez lentement, s'il vous plaît.",
+    "pt": "Fale devagar, por favor.",
+    "de": "Sprechen Sie bitte langsam."
+   },
+   "pron": {
+    "en": "H-DER besh-WEE-ya, AA-fak.",
+    "es": "J-DER bech-UÍ-ia, AA-fak.",
+    "fr": "H-DÈR bèch-OUI-ya, AA-fak.",
+    "pt": "H-DÉR bex-UÍ-ia, AA-fak.",
+    "de": "H-DER besch-WI-ja, AA-fak."
+   },
+   "reviewed": true,
+   "source": "youssef",
+   "pro": true
+  },
+  {
+   "id": "pro_word_mean",
+   "topic": "greetings",
+   "darija": "Shnu kat3ni had l-kelma?",
+   "arabic": "شنو كتعني هاد الكلمة؟",
+   "arabic_reviewed": true,
+   "tr": {
+    "en": "What does this word mean?",
+    "es": "¿Qué significa esta palabra?",
+    "fr": "Ce mot veut dire quoi ?",
+    "pt": "O que quer dizer esta palavra?",
+    "de": "Was bedeutet dieses Wort?"
+   },
+   "pron": {
+    "en": "SHNOO kat-NEE HAAD el-KEL-ma?",
+    "es": "CHNU kat-NI JAD el-KÉL-ma?",
+    "fr": "CHNOU kat-NI HAD el-KÈL-ma ?",
+    "pt": "XNU kat-NÍ HAD el-KÉL-ma?",
+    "de": "SCHNU kat-NI HAAD el-KEL-ma?"
+   },
+   "reviewed": true,
+   "source": "youssef",
+   "pro": true
+  },
+  {
+   "id": "pro_how_say",
+   "topic": "greetings",
+   "darija": "Kifash katgulu … b d-darija?",
+   "arabic": "كيفاش كتقولو … بالدارجة؟",
+   "arabic_reviewed": true,
+   "tr": {
+    "en": "How do you say … in Darija?",
+    "es": "¿Cómo se dice … en dariya?",
+    "fr": "Comment on dit … en darija ?",
+    "pt": "Como se diz … em darija?",
+    "de": "Wie sagt man … auf Darija?"
+   },
+   "pron": {
+    "en": "kee-FAASH kat-GOO-loo … bed-DAA-ri-ja?",
+    "es": "ki-FACH kat-GU-lu … bed-DA-ri-ya?",
+    "fr": "ki-FACHE kat-GOU-lou … bèd-DA-ri-ja ?",
+    "pt": "ki-FAX kat-GÚ-lu … bed-DA-ri-ja?",
+    "de": "ki-FAASCH kat-GU-lu … bed-DAA-ri-dscha?"
+   },
+   "reviewed": true,
+   "source": "youssef",
+   "pro": true
+  },
+  {
+   "id": "pro_jumaa",
+   "topic": "culture",
+   "darija": "Jem3a mbarka.",
+   "arabic": "جمعة مباركة.",
+   "arabic_reviewed": true,
+   "tr": {
+    "en": "Blessed Friday.",
+    "es": "Bendito viernes.",
+    "fr": "Bon vendredi (béni).",
+    "pt": "Sexta-feira abençoada.",
+    "de": "Gesegneten Freitag."
+   },
+   "pron": {
+    "en": "JEM-a m-BAR-ka.",
+    "es": "YÉM-a m-BÁR-ka.",
+    "fr": "JÈM-a m-BAR-ka.",
+    "pt": "JÉM-a m-BÁR-ka.",
+    "de": "DSCHEM-a m-BAR-ka."
+   },
+   "reviewed": true,
+   "source": "youssef",
+   "pro": true
+  },
+  {
+   "id": "pro_eid",
+   "topic": "culture",
+   "darija": "3id mbarek.",
+   "arabic": "عيد مبارك.",
+   "arabic_reviewed": true,
+   "tr": {
+    "en": "Happy Eid.",
+    "es": "Feliz Eid.",
+    "fr": "Bonne fête de l'Aïd.",
+    "pt": "Feliz Eid.",
+    "de": "Frohes Eid-Fest."
+   },
+   "pron": {
+    "en": "EED m-BAA-rek.",
+    "es": "ID m-BÁ-rek.",
+    "fr": "ID m-BA-rèk.",
+    "pt": "ÍD m-BÁ-rek.",
+    "de": "ID m-BAA-rek."
+   },
+   "reviewed": true,
+   "source": "youssef",
+   "pro": true
+  },
+  {
+   "id": "pro_mosque",
+   "topic": "culture",
+   "darija": "Fin kayn l-jame3?",
+   "arabic": "فين كاين الجامع؟",
+   "arabic_reviewed": true,
+   "tr": {
+    "en": "Where is the mosque?",
+    "es": "¿Dónde está la mezquita?",
+    "fr": "Où est la mosquée ?",
+    "pt": "Onde fica a mesquita?",
+    "de": "Wo ist die Moschee?"
+   },
+   "pron": {
+    "en": "FEEN KAYN el-JAA-me?",
+    "es": "FIN KÁIN el-YÁ-me?",
+    "fr": "FINE KAÏNE el-JA-mè ?",
+    "pt": "FÍN KÁIN el-JÁ-me?",
+    "de": "FIN KAIN el-DSCHAA-me?"
+   },
+   "reviewed": true,
+   "source": "youssef",
+   "pro": true,
+   "note": {
+    "en": "Most mosques in Morocco are open only to Muslims. The Hassan II Mosque in Casablanca can be visited by non-Muslims outside prayer times.",
+    "es": "La mayoría de las mezquitas de Marruecos solo admiten a musulmanes. La mezquita Hassan II de Casablanca se puede visitar fuera de las horas de oración.",
+    "fr": "La plupart des mosquées au Maroc sont réservées aux musulmans. La mosquée Hassan II de Casablanca se visite en dehors des heures de prière.",
+    "pt": "A maioria das mesquitas em Marrocos só admite muçulmanos. A mesquita Hassan II, em Casablanca, pode ser visitada fora das horas de oração.",
+    "de": "Die meisten Moscheen in Marokko sind nur für Muslime offen. Die Hassan-II.-Moschee in Casablanca kann außerhalb der Gebetszeiten besichtigt werden."
+   }
+  },
+  {
+   "id": "pro_bless_parents",
+   "topic": "culture",
+   "darija": "Llah yrhem l-walidin.",
+   "arabic": "الله يرحم الواليدين.",
+   "arabic_reviewed": true,
+   "tr": {
+    "en": "(A warm “thank you”: God bless your parents.)",
+    "es": "(Un “gracias” muy cálido: Dios bendiga a sus padres.)",
+    "fr": "(Un « merci » chaleureux : que Dieu bénisse vos parents.)",
+    "pt": "(Um “obrigado” caloroso: Deus abençoe os seus pais.)",
+    "de": "(Ein herzliches „Danke“: Gott segne Ihre Eltern.)"
+   },
+   "pron": {
+    "en": "L-LAAH y-REHM el-waa-lee-DEEN.",
+    "es": "L-LÁ i-RÉJM el-ua-li-DÍN.",
+    "fr": "L-LAH y-RÈHM el-oua-li-DINE.",
+    "pt": "L-LÁ i-RÉHM el-ua-li-DÍN.",
+    "de": "L-LAAH j-REHM el-waa-li-DIN."
+   },
+   "reviewed": true,
+   "source": "youssef",
+   "pro": true
+  },
+  {
+   "id": "pro_bsehtek",
+   "topic": "culture",
+   "darija": "Bssehtek!",
+   "arabic": "بصحتك!",
+   "arabic_reviewed": true,
+   "tr": {
+    "en": "Enjoy it! (new clothes, a meal…)",
+    "es": "¡Que lo disfrute! (ropa nueva, comida…)",
+    "fr": "Profitez-en ! (vêtement neuf, repas…)",
+    "pt": "Aproveite! (roupa nova, refeição…)",
+    "de": "Viel Freude damit! (neue Kleidung, Essen…)"
+   },
+   "pron": {
+    "en": "b-SEH-tek!",
+    "es": "b-SÉJ-tek!",
+    "fr": "b-SÈH-tèk !",
+    "pt": "b-SÉH-tek!",
+    "de": "b-SEH-tek!"
+   },
+   "reviewed": true,
+   "source": "youssef",
+   "pro": true
+  },
+  {
+   "id": "pro_getwell",
+   "topic": "emergency",
+   "darija": "Llah yshafik.",
+   "arabic": "الله يشافيك.",
+   "arabic_reviewed": true,
+   "tr": {
+    "en": "Get well soon.",
+    "es": "Que se mejore.",
+    "fr": "Bon rétablissement.",
+    "pt": "As melhoras.",
+    "de": "Gute Besserung."
+   },
+   "pron": {
+    "en": "L-LAAH y-SHAA-feek.",
+    "es": "L-LÁ i-CHÁ-fik.",
+    "fr": "L-LAH y-CHA-fik.",
+    "pt": "L-LÁ i-XÁ-fik.",
+    "de": "L-LAAH j-SCHAA-fik."
+   },
+   "reviewed": true,
+   "source": "youssef",
+   "pro": true
+  },
+  {
+   "id": "pro_noproblem",
+   "topic": "greetings",
+   "darija": "Mashi mushkil.",
+   "arabic": "ماشي مشكل.",
+   "arabic_reviewed": true,
+   "tr": {
+    "en": "No problem.",
+    "es": "No pasa nada.",
+    "fr": "Pas de problème.",
+    "pt": "Não faz mal.",
+    "de": "Kein Problem."
+   },
+   "pron": {
+    "en": "MAA-shee mush-KEEL.",
+    "es": "MA-chi much-KIL.",
+    "fr": "MA-chi mouch-KIL.",
+    "pt": "MA-xi mux-KÍL.",
+    "de": "MAA-schi musch-KIL."
+   },
+   "reviewed": true,
+   "source": "youssef",
+   "pro": true
+  },
+  {
+   "id": "pro_bravo",
+   "topic": "culture",
+   "darija": "Tbarkallah 3lik!",
+   "arabic": "تبارك الله عليك!",
+   "arabic_reviewed": true,
+   "tr": {
+    "en": "Well done! / Bravo!",
+    "es": "¡Muy bien! / ¡Bravo!",
+    "fr": "Bravo !",
+    "pt": "Muito bem! / Bravo!",
+    "de": "Gut gemacht! / Bravo!"
+   },
+   "pron": {
+    "en": "t-bar-KAL-lah a-LEEK!",
+    "es": "t-bar-KÁL-la a-LIK!",
+    "fr": "t-bar-KAL-lah a-LIK !",
+    "pt": "t-bar-KÁL-la a-LÍK!",
+    "de": "t-bar-KAL-lah a-LIK!"
+   },
+   "reviewed": true,
+   "source": "youssef",
+   "pro": true
+  },
+  {
+   "id": "pro_see_later",
+   "topic": "greetings",
+   "darija": "Nshufek mn b3d.",
+   "arabic": "نشوفك من بعد.",
+   "arabic_reviewed": true,
+   "tr": {
+    "en": "See you later.",
+    "es": "Hasta luego.",
+    "fr": "À plus tard.",
+    "pt": "Até logo.",
+    "de": "Bis später."
+   },
+   "pron": {
+    "en": "n-SHOO-fek men BAD.",
+    "es": "n-CHÚ-fek men BAD.",
+    "fr": "n-CHOU-fèk mène BAD.",
+    "pt": "n-XÚ-fek men BÁD.",
+    "de": "n-SCHU-fek men BAD."
+   },
+   "reviewed": true,
+   "source": "youssef",
+   "pro": true
+  },
+  {
+   "id": "pro_god_help",
+   "topic": "culture",
+   "darija": "Llah y3awnek.",
+   "arabic": "الله يعاونك.",
+   "arabic_reviewed": true,
+   "tr": {
+    "en": "(Said to someone working: “God help you.”)",
+    "es": "(Se dice a quien trabaja: “Que Dios le ayude”.)",
+    "fr": "(À quelqu'un qui travaille : « Que Dieu vous aide ».)",
+    "pt": "(A quem trabalha: “Deus o ajude”.)",
+    "de": "(Zu jemandem, der arbeitet: „Gott helfe dir.“)"
+   },
+   "pron": {
+    "en": "L-LAAH y-AAW-nek.",
+    "es": "L-LÁ i-ÁU-nek.",
+    "fr": "L-LAH y-AOU-nèk.",
+    "pt": "L-LÁ i-ÁU-nek.",
+    "de": "L-LAAH j-AAW-nek."
+   },
+   "reviewed": true,
+   "source": "youssef",
+   "pro": true
   }
  ]
 }
