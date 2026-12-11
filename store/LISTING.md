@@ -1,4 +1,4 @@
-# Pocket Darija · Store listing (v1.0)
+# Pocket Darija · Store listing (v1.1)
 
 Package: `com.devfoxmy.pocketdarija` · Category: **Education** · Contains ads · Free · Developer: devfoxmy
 Privacy policy: https://maghouchiyoussef.github.io/pocket-darija/privacy-policy.html
@@ -15,18 +15,24 @@ Limits: name ≤ 30 · short ≤ 80 · full ≤ 4000.
 **App name:** Pocket Darija: Moroccan Arabic
 
 **Short description:**
-Speak Moroccan Arabic on your trip: 120+ phrases with audio, works offline.
+Speak Moroccan Arabic on your trip: 220+ phrases with audio, works offline.
 
 **Full description:**
 Going to Morocco? Pocket Darija helps you speak the local language, Moroccan Arabic (Darija), in a few minutes.
 
 Every phrase is written in simple Latin letters, with an easy "say it like" guide in your language and a clear audio recording. No Arabic alphabet needed.
 
-🗣️ 120+ USEFUL PHRASES
+🗣️ 220+ USEFUL PHRASES
 Greetings, saying no politely, the souk, prices, numbers, getting around, taxi, directions, café and food, hotel, emergencies, time and culture.
 
 🔊 HEAR EVERY PHRASE
 Tap "Listen" and hear how locals say it. All phrases were checked by a native speaker from Tangier.
+
+💬 REAL DIALOGUES
+5 short conversations (taxi, port, souk, café, a Moroccan home) with two voices. Tap a line to hear it, or play the whole dialogue.
+
+⭐ EXTRA PHRASES, FREE
+120+ phrases are open from the start. Unlock 100 more phrases and the dialogues for free by watching one short video per topic (optional). They stay unlocked on your phone.
 
 🚕 SHOW IT TO THE DRIVER
 One tap shows the phrase in big Arabic letters, so your taxi driver or shopkeeper can read it.
@@ -55,18 +61,24 @@ More travel tips: TangierInsider.com
 **App name:** Pocket Darija: árabe marroquí
 
 **Short description:**
-Habla árabe marroquí en tu viaje: más de 120 frases con audio y sin conexión.
+Habla árabe marroquí en tu viaje: más de 220 frases con audio y sin conexión.
 
 **Full description:**
 ¿Viajas a Marruecos? Pocket Darija te ayuda a hablar el idioma local, el árabe marroquí (darija), en pocos minutos.
 
 Cada frase está escrita en letras latinas sencillas, con una guía de pronunciación en español y una grabación clara. No necesitas el alfabeto árabe.
 
-🗣️ MÁS DE 120 FRASES ÚTILES
+🗣️ MÁS DE 220 FRASES ÚTILES
 Saludos, decir no con educación, el zoco, precios, números, moverse, taxi, direcciones, café y comida, hotel, emergencias, tiempo y cultura.
 
 🔊 ESCUCHA CADA FRASE
 Toca "Escuchar" y oye cómo lo dicen los marroquíes. Todas las frases las revisó un hablante nativo de Tánger.
+
+💬 DIÁLOGOS REALES
+5 conversaciones cortas (taxi, puerto, zoco, café, una casa marroquí) con dos voces. Toca una línea para escucharla o escucha todo el diálogo.
+
+⭐ FRASES EXTRA, GRATIS
+Más de 120 frases están abiertas desde el principio. Desbloquea 100 frases más y los diálogos gratis viendo un vídeo corto por tema (opcional). Quedan desbloqueadas en tu teléfono.
 
 🚕 ENSÉÑALA AL CONDUCTOR
 Con un toque, la frase aparece en letras árabes grandes para que tu taxista o el vendedor la lea.
@@ -95,18 +107,24 @@ Más consejos de viaje: TangierInsider.com
 **App name:** Pocket Darija: arabe marocain
 
 **Short description:**
-Parlez l'arabe marocain en voyage : plus de 120 phrases audio, sans internet.
+Parlez l'arabe marocain en voyage : plus de 220 phrases audio, sans internet.
 
 **Full description:**
 Vous partez au Maroc ? Pocket Darija vous aide à parler la langue locale, l'arabe marocain (darija), en quelques minutes.
 
 Chaque phrase est écrite en lettres latines simples, avec une prononciation facile en français et un enregistrement clair. Pas besoin de l'alphabet arabe.
 
-🗣️ PLUS DE 120 PHRASES UTILES
+🗣️ PLUS DE 220 PHRASES UTILES
 Salutations, dire non poliment, le souk, les prix, les nombres, se déplacer, le taxi, les directions, café et repas, l'hôtel, les urgences, le temps et la culture.
 
 🔊 ÉCOUTEZ CHAQUE PHRASE
 Touchez « Écouter » pour entendre comment les Marocains le disent. Toutes les phrases ont été vérifiées par un locuteur natif de Tanger.
+
+💬 VRAIS DIALOGUES
+5 courtes conversations (taxi, port, souk, café, une maison marocaine) à deux voix. Touchez une réplique pour l'écouter, ou écoutez tout le dialogue.
+
+⭐ PHRASES EN PLUS, GRATUITES
+Plus de 120 phrases sont ouvertes dès le départ. Débloquez 100 phrases de plus et les dialogues gratuitement en regardant une courte vidéo par thème (facultatif). Elles restent débloquées sur votre téléphone.
 
 🚕 MONTREZ-LA AU CHAUFFEUR
 En un geste, la phrase s'affiche en grandes lettres arabes pour que le chauffeur de taxi ou le vendeur puisse la lire.
@@ -135,18 +153,24 @@ Plus de conseils de voyage : TangierInsider.com
 **App name:** Pocket Darija: Guia Marrocos
 
 **Short description:**
-Fale árabe marroquino na viagem: mais de 120 frases com áudio, sem internet.
+Fale árabe marroquino na viagem: mais de 220 frases com áudio, sem internet.
 
 **Full description:**
 Vai a Marrocos? O Pocket Darija ajuda-o a falar a língua local, o árabe marroquino (darija), em poucos minutos.
 
 Cada frase está escrita em letras latinas simples, com um guia de pronúncia em português e uma gravação clara. Não precisa do alfabeto árabe.
 
-🗣️ MAIS DE 120 FRASES ÚTEIS
+🗣️ MAIS DE 220 FRASES ÚTEIS
 Cumprimentos, dizer não com educação, o souk, preços, números, deslocações, táxi, direções, café e comida, hotel, emergências, tempo e cultura.
 
 🔊 OUÇA CADA FRASE
 Toque em "Ouvir" e oiça como os marroquinos dizem. Todas as frases foram verificadas por um falante nativo de Tânger.
+
+💬 DIÁLOGOS REAIS
+5 conversas curtas (táxi, porto, souk, café, uma casa marroquina) com duas vozes. Toque numa fala para a ouvir, ou oiça o diálogo todo.
+
+⭐ FRASES EXTRA, GRÁTIS
+Mais de 120 frases estão abertas desde o início. Desbloqueie mais 100 frases e os diálogos grátis vendo um vídeo curto por tema (opcional). Ficam desbloqueadas no seu telemóvel.
 
 🚕 MOSTRE AO MOTORISTA
 Com um toque, a frase aparece em letras árabes grandes para o taxista ou o vendedor ler.
@@ -175,18 +199,24 @@ Mais dicas de viagem: TangierInsider.com
 **App name:** Pocket Darija: Marokkanisch
 
 **Short description:**
-Marokkanisch-Arabisch für die Reise: über 120 Sätze mit Audio, ganz offline.
+Marokkanisch-Arabisch für die Reise: über 220 Sätze mit Audio, ganz offline.
 
 **Full description:**
 Du reist nach Marokko? Pocket Darija hilft dir, in wenigen Minuten die Landessprache zu sprechen: Marokkanisch-Arabisch (Darija).
 
 Jeder Satz steht in einfachen lateinischen Buchstaben, mit einer leichten Aussprachehilfe auf Deutsch und einer klaren Aufnahme. Du brauchst kein arabisches Alphabet.
 
-🗣️ ÜBER 120 NÜTZLICHE SÄTZE
+🗣️ ÜBER 220 NÜTZLICHE SÄTZE
 Begrüßung, höflich Nein sagen, der Souk, Preise, Zahlen, unterwegs, Taxi, Wegbeschreibung, Café und Essen, Hotel, Notfälle, Zeit und Kultur.
 
 🔊 JEDEN SATZ ANHÖREN
 Tippe auf „Anhören" und hör, wie Einheimische es sagen. Alle Sätze wurden von einem Muttersprachler aus Tanger geprüft.
+
+💬 ECHTE DIALOGE
+5 kurze Gespräche (Taxi, Hafen, Souk, Café, ein marokkanisches Zuhause) mit zwei Stimmen. Tippe auf eine Zeile, um sie zu hören, oder spiel den ganzen Dialog ab.
+
+⭐ EXTRA-SÄTZE, KOSTENLOS
+Über 120 Sätze sind von Anfang an offen. Schalte 100 weitere Sätze und die Dialoge kostenlos frei, indem du ein kurzes Video pro Thema ansiehst (freiwillig). Sie bleiben auf deinem Handy freigeschaltet.
 
 🚕 DEM FAHRER ZEIGEN
 Mit einem Tipp erscheint der Satz in großer arabischer Schrift, damit Taxifahrer oder Händler ihn lesen können.
@@ -210,6 +240,13 @@ Mehr Reisetipps: TangierInsider.com
 
 ---
 
+## 📝 Release notes (v1.1)
+- en-US: New: 100 more phrases with audio and 5 real dialogues (taxi, port, souk, café, Moroccan home) with two voices. Unlock them for free with one short optional video per topic.
+- es-ES: Novedad: 100 frases más con audio y 5 diálogos reales (taxi, puerto, zoco, café, casa marroquí) con dos voces. Desbloquéalos gratis con un vídeo corto opcional por tema.
+- fr-FR : Nouveau : 100 phrases de plus avec audio et 5 vrais dialogues (taxi, port, souk, café, maison marocaine) à deux voix. Débloquez-les gratuitement avec une courte vidéo facultative par thème.
+- pt-PT: Novo: mais 100 frases com áudio e 5 diálogos reais (táxi, porto, souk, café, casa marroquina) com duas vozes. Desbloqueie-os grátis com um vídeo curto opcional por tema.
+- de-DE: Neu: 100 weitere Sätze mit Audio und 5 echte Dialoge (Taxi, Hafen, Souk, Café, marokkanisches Zuhause) mit zwei Stimmen. Kostenlos freischalten mit einem kurzen, freiwilligen Video pro Thema.
+
 ## 📝 Release notes (v1.0)
 - en-US: First release: 120+ Moroccan Darija phrases with audio, show to driver, price converter, quiz and flashcards, 5 languages, offline.
 - es-ES: Primera versión: más de 120 frases en darija con audio, enseñar al conductor, conversor de precios, quiz y tarjetas, 5 idiomas, sin conexión.
@@ -221,7 +258,7 @@ Mehr Reisetipps: TangierInsider.com
 
 ## 🛡️ App content answers (Play Console)
 - **Privacy policy:** https://maghouchiyoussef.github.io/pocket-darija/privacy-policy.html
-- **Ads:** Yes, the app contains ads (AdMob: banner, interstitial after a finished quiz, optional rewarded hint).
+- **Ads:** Yes, the app contains ads (AdMob: banner, interstitial after a finished quiz, opt-in rewarded videos for a quiz hint and to unlock the Pro phrases of a topic or a dialogue).
 - **App access:** All functionality is available without special access.
 - **Target audience:** 18+ only (travel app, not designed for children). Not appealing primarily to children.
 - **Content rating (IARC):** Category "Reference, News, or Educational". No violence, no sexual content, no gambling, no user interaction or chat, no location sharing. Users can share text via the system share sheet only.
@@ -230,6 +267,6 @@ Mehr Reisetipps: TangierInsider.com
   - Encrypted in transit: Yes. Deletion request: no account data is stored by the developer (favorites and progress stay on the device).
   - Data shared: Device IDs with Google AdMob for advertising.
 - **Government app:** No. **Financial features:** None. **Health:** No. **News app:** No.
-- **AI declaration:** The app uses AI-generated assets: phrase audio was generated with ElevenLabs (voice "Jawad") and checked by a native speaker; texts, translations and graphics were made with AI assistance.
+- **AI declaration:** The app uses AI-generated assets: phrase and dialogue audio was generated with ElevenLabs (voices "Jawad", "Yassine", "Loubna") and checked by a native speaker; texts, translations and graphics were made with AI assistance.
 - **Trader status:** Trader (devfoxmy). Terms: https://maghouchiyoussef.github.io/pocket-darija/terms.html
 - **Countries:** All countries (main markets: Spain, France, Portugal, Germany, UK, USA, Canada, Netherlands, Belgium, Italy).
